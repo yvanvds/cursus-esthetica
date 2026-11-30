@@ -1,0 +1,248 @@
+/* ────────────────────────────────────────────────────────────────────
+   Rangorde — Cursus Esthetica, hoofdstuk 08 "Wat verdient een schilderij?"
+
+   Het hoofdstuk loopt de rangorde van de onderwerpen af: het goddelijke
+   bovenaan, dan de mens en de mythe, het dagelijkse, de politiek. Daarna
+   breekt het die trap (het anti-onderwerp) en eindigt het bij vandaag:
+   alles. De hoofdstukpagina maakt die trap zichtbaar met koppen die
+   krimpen met hun rang (#133). Dit thema doet hetzelfde op het scherm van
+   de klas, zonder CSS met de pagina te delen.
+
+   Drie elementen:
+
+     de trap       op elke sectieslide (layouts/section.vue) staan rechts
+                   vier treden, van het goddelijke bovenaan tot de politiek
+                   onderaan. De trede van de beweging licht op in
+                   ultramarijn; de kop krimpt met haar rang. Buiten de
+                   rangorde staat de kop cursief naast de trap; vandaag
+                   ligt de trap plat en is de kop de grootste van het deck.
+     ultramarijn   #6f80f1, de accentColor van het hoofdstuk: het pigment
+                   dat alleen het waardigste onderwerp kreeg, de mantel van
+                   Maria. Ranglabels, opsommingstekens, de stemslides.
+     oud goud      #8a6d2f, de grond van het icoon. Alleen als band langs
+                   de rand van de sectieslide van rang 1, zoals de gouden
+                   grond naast de kolom op de pagina. Draagt geen tekst.
+
+   Fraunces op alle groottes, Inter voor lopende tekst, JetBrains Mono voor
+   de labels: dezelfde drie families als de site.
+   ──────────────────────────────────────────────────────────────────── */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* ── Palet ─────────────────────────────────────────────────────── */
+  --color-bg:            #16161a;   /* de grond van de site, een tikje blauw */
+  --color-bg-deep:       #0e0e11;
+  --color-bg-elevated:   #202027;
+  --color-surface:       #2a2a33;
+  --color-text:          #ecebe6;
+  --color-text-muted:    #c9c8c2;
+  --color-text-dim:      #9a99a2;
+  --color-text-quiet:    #7c7b86;
+  --color-border-subtle: #2e2e38;
+  --color-rule:          #34343f;   /* donker thema: verplicht, de fallback
+                                       is --color-text */
+
+  /* ── Ultramarijn ───────────────────────────────────────────────── */
+  --color-accent:      #6f80f1;                  /* accentColor hoofdstuk */
+  --color-accent-text: #8d9bf6;                  /* kleine tekst: 6,8:1 op
+                                                    de grond */
+  --color-accent-soft: rgba(111, 128, 241, 0.16);
+  --color-accent-line: rgba(111, 128, 241, 0.45);
+
+  /* ── Oud goud — de grond van het icoon, geen tekstkleur ────────── */
+  --color-gold-ground: #8a6d2f;
+
+  /* ── Typografie ────────────────────────────────────────────────── */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-serif:   'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans:    'Inter', -apple-system, system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', 'SF Mono', Menlo, ui-monospace, monospace;
+
+  /* Modulaire schaal (1.2) */
+  --step--1: 0.833rem;
+  --step-0:  1rem;
+  --step-1:  1.2rem;
+  --step-2:  1.44rem;
+  --step-3:  1.728rem;
+  --step-4:  2.488rem;
+  --step-5:  3.583rem;
+  --step-6:  4.8rem;
+
+  /* De trap: de kop van een sectieslide krimpt met haar rang. Vandaag
+     staat boven alles, ook boven de titel van het deck. */
+  --rank-1:     5.2rem;
+  --rank-2:     4.2rem;
+  --rank-3:     3.4rem;
+  --rank-4:     2.7rem;
+  --rank-out:   4.2rem;
+  --rank-today: 7.6rem;
+
+  /* Spacing */
+  --space-xs:  0.5rem;
+  --space-sm:  1rem;
+  --space-md:  1.5rem;
+  --space-lg:  2.5rem;
+  --space-xl:  4rem;
+  --space-2xl: 6rem;
+
+  --radius: 0;
+
+  /* Inzoomen (`magnify: true`): rustig, zoals een blik die naderbij komt. */
+  --magnify-duration: 420ms;
+  --magnify-easing: cubic-bezier(0.3, 0.7, 0.2, 1);
+
+  /* Slidev hooks */
+  --slidev-theme-primary: var(--color-accent);
+  --slidev-font-sans:  var(--font-sans);
+  --slidev-font-serif: var(--font-serif);
+  --slidev-font-mono:  var(--font-mono);
+}
+
+/* ── Basis ───────────────────────────────────────────────────────── */
+.slidev-layout {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  padding: var(--space-xl);
+  position: relative;
+  overflow: hidden;
+  font-feature-settings: "kern", "liga";
+}
+
+/* ── Koppen ──────────────────────────────────────────────────────── */
+.slidev-layout h1,
+.slidev-layout h2,
+.slidev-layout h3,
+.slidev-layout h4 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  color: var(--color-text);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+.slidev-layout h1 { font-size: var(--step-6); margin-bottom: var(--space-md); }
+.slidev-layout h2 { font-size: var(--step-4); margin-bottom: var(--space-md); }
+.slidev-layout h3 {
+  font-size: var(--step-2);
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+}
+.slidev-layout h4 { font-size: var(--step-1); font-weight: 600; }
+
+/* ── Lopende tekst ───────────────────────────────────────────────── */
+.slidev-layout p,
+.slidev-layout li {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: var(--step-1);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+.slidev-layout li + li { margin-top: 0.35em; }
+
+.slidev-layout strong { color: var(--color-text); font-weight: 500; }
+.slidev-layout em {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.1em;
+  color: var(--color-accent-text);
+}
+
+.slidev-layout a {
+  color: var(--color-accent-text);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-accent-line);
+}
+
+/* ── Citaat ──────────────────────────────────────────────────────── */
+.slidev-layout blockquote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 300;
+  font-size: var(--step-4);
+  line-height: 1.25;
+  color: var(--color-text);
+  background: none;
+  border: none;
+  border-left: 2px solid var(--color-accent);
+  padding: 0 0 0 var(--space-md);
+  margin: var(--space-lg) 0;
+}
+.slidev-layout blockquote p { font: inherit; color: inherit; }
+
+/* ── Lijsten — het opsommingsteken is een trede ──────────────────── */
+.slidev-layout ul { list-style: none; padding-left: 0; }
+.slidev-layout ul > li { position: relative; padding-left: 1.5em; }
+.slidev-layout ul > li::before {
+  content: '';
+  position: absolute;
+  left: 0.15em;
+  top: 0.78em;
+  width: 0.6em;
+  height: 2px;
+  background: var(--color-accent);
+}
+.slidev-layout ol { padding-left: 1.8em; }
+.slidev-layout ol > li::marker {
+  color: var(--color-accent-text);
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+}
+
+/* ── COVER ───────────────────────────────────────────────────────── */
+.slidev-layout.cover {
+  display: flex; flex-direction: column; justify-content: center;
+  padding: var(--space-xl) var(--space-2xl);
+}
+.slidev-layout.cover h1 {
+  font-size: var(--rank-1);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-lg);
+  max-width: 12em;
+}
+.slidev-layout.cover h1 + p {
+  font-weight: 300;
+  font-size: var(--step-2);
+  color: var(--color-text-muted);
+  max-width: 34em;
+}
+
+/* ── EINDE ───────────────────────────────────────────────────────── */
+.slidev-layout.end {
+  display: flex; flex-direction: column; justify-content: center;
+  padding-left: var(--space-2xl);
+}
+.slidev-layout.end h1 { font-size: var(--step-5); }
+.slidev-layout.end p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--step-3);
+  color: var(--color-text-muted);
+}
+
+/* ── Meta-regels — ranglabels, jaartallen, plaatsen ──────────────── */
+.slidev-layout .meta {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.12em;
+  color: var(--color-accent-text);
+}
+.slidev-layout .meta-quiet {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.12em;
+  color: var(--color-text-quiet);
+}
+
+/* ── Gecentreerde layout (Slidev ingebouwd) ──────────────────────── */
+.slidev-layout.center { text-align: center; }
+
+/* ── Beeldlayouts ────────────────────────────────────────────────── */
+.slidev-layout.quadrants .quadrant { background: var(--color-bg-elevated); }
+.slidev-layout.quadrants .quadrant h3 { color: var(--color-accent-text); }
+.slidev-layout.paired-reveal .paired-reveal-image img {
+  background: var(--color-bg-elevated);
+}
