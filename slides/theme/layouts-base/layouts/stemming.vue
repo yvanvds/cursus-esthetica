@@ -47,6 +47,16 @@
   presentator), waar geen `blur` op volgt. Gevolg: Wooclaps eigen sneltoetsen
   (Ctrl+Enter, Alt+C …) werken in de iframe niet; gebruik zijn knoppen.
 
+  Typen in de embed (#186): een pagina kan niet zien wat er in een iframe van
+  een andere site gebeurt, dus typen en navigeren zijn niet uit elkaar te
+  houden. Het terughalen maakt typen onmogelijk (een aanmeldscherm, een
+  zoekveld): na één teken is de cursor weg. Daarom staat er linksboven op de
+  live embed een knop met een toetsenbord. Aan: de focus blijft in de iframe en
+  een rand in de accentkleur zegt dat de clicker nu naar de embed gaat. Uit,
+  of zodra de slide niet meer live is: het terughalen werkt weer. De toestand
+  wordt niet bewaard. Na een klik op de knop gaat de focus naar het deck, niet
+  naar de knop: Slidev negeert zijn sneltoetsen zolang een knop de focus heeft.
+
   Geen eigen klikken, geen `v-click`: de layout registreert niets.
 -->
 <script setup lang="ts">
@@ -83,6 +93,19 @@ const options = computed(() =>
 
 const frame = ref<HTMLIFrameElement | null>(null)
 
+/** Typen in de embed: zolang dit aanstaat, haalt de slide de focus niet terug. */
+const typing = ref(false)
+
+/* Weg van de slide (of de link gewist): de knop staat weer uit. */
+watch(showEmbed, (on) => {
+  if (!on) typing.value = false
+})
+
+function toggleTyping(event: MouseEvent) {
+  typing.value = !typing.value
+  if (event.currentTarget instanceof HTMLElement) event.currentTarget.blur()
+}
+
 /* Zolang de embed live is: na een klik in de iframe de focus terughalen. */
 watch(
   showEmbed,
@@ -93,12 +116,13 @@ watch(
     function focusBack() {
       timer = undefined
       const el = frame.value
-      if (!el || document.activeElement !== el) return
+      if (typing.value || !el || document.activeElement !== el) return
       el.blur()
       window.focus()
     }
 
     function schedule() {
+      if (typing.value) return
       if (timer === undefined) timer = setTimeout(focusBack, FOCUS_BACK_MS)
     }
 
@@ -120,7 +144,10 @@ watch(
 </script>
 
 <template>
-  <div class="slidev-layout stemming" :class="src ? 'stemming--embed' : 'stemming--tekst'">
+  <div
+    class="slidev-layout stemming"
+    :class="[src ? 'stemming--embed' : 'stemming--tekst', { 'stemming--typen': showEmbed && typing }]"
+  >
     <template v-if="src">
       <iframe
         v-if="showEmbed"
@@ -131,6 +158,20 @@ watch(
         allow="fullscreen; clipboard-write"
         allowfullscreen
       />
+      <button
+        v-if="showEmbed"
+        type="button"
+        class="stemming-typen"
+        :aria-pressed="typing"
+        :title="typing ? 'Typen in de embed staat aan: klik om de clicker terug te geven' : 'Typen in de embed (bv. om aan te melden)'"
+        @click="toggleTyping"
+      >
+        <svg viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" focusable="false">
+          <rect x="2.5" y="6" width="19" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6" />
+          <path d="M6 9.5h1M9.5 9.5h1M13 9.5h1M16.5 9.5h1.5M6 12.5h1M9.5 12.5h1M13 12.5h1M16.5 12.5h1.5M8 15h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+        <span class="stemming-typen-label">{{ typing ? 'Typen aan · klik om te stoppen' : 'Typen' }}</span>
+      </button>
       <div v-else class="stemming-placeholder">
         <p class="stemming-placeholder-meta">stemming</p>
         <p v-if="vraag" class="stemming-placeholder-vraag">{{ vraag }}</p>
