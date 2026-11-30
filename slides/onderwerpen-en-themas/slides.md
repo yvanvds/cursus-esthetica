@@ -21,7 +21,8 @@ Cursus Esthetica &nbsp;·&nbsp; hoofdstuk 08 &nbsp;·&nbsp; 6e eeuw — 1658 —
 
 <!--
 Achtste les, de eerste van de module over betekenis en taal. Vandaag stemt de
-klas met de gsm: dertien keer, verspreid over de les.
+klas met de gsm: tien keer, verspreid over de les. Na elke stemming volgt
+een antwoordslide: de vraag klein bovenaan, het antwoord groot.
 
 Vóór de les: het tandwiel rechtsboven opent de lijst van stemslides. Plak per
 vraag de iframe-code uit Wooclap (drie puntjes bij de vraag, "Copy iFrame
@@ -71,11 +72,41 @@ onderwerpen komt vandaag voorbij, in een schilderij.
 
 In Wooclap is dit een Prioritisation: iedereen verdeelt punten over de acht.
 Laat ze niet lang nadenken: dit is buikgevoel. Toon het resultaat, lees de top
-drie en de onderste twee voor, en becommentarieer niets. Zeg alleen dat je
-erop terugkomt.
+drie en de onderste twee voor, en becommentarieer niets. De volgende slide
+geeft het antwoord van de academie; zeg dat je op hun eigen rangorde aan het
+eind terugkomt.
 
 Zonder Wooclap: laat ze op papier hun top drie noteren en hou het papier bij
 tot het eind.
+-->
+
+---
+layout: antwoord
+vraag: Wat verdient het meest een schilderij?
+---
+
+## Volgens de academie:<br>het historiestuk
+
+historie · portret · genrestuk · landschap · stilleven<br>
+de Académie in Parijs, 17e eeuw
+
+<!--
+Geef het antwoord meteen: zo weet de klas welke trap de les vandaag afdaalt.
+Bovenaan het historiestuk, onderaan het stilleven.
+
+Zeg erbij wat "historie" hier betekent: de oudheid, de Bijbel en de mythe.
+Niet de actualiteit. Precies dat breekt beweging 5 open.
+
+Leg hun resultaat er nog niet naast. Dat doet de slide Drie rangordes aan het
+eind.
+
+Bron, als iemand ernaar vraagt: André Félibien, in zijn voorwoord bij de
+Conférences de l'Académie royale de peinture et de sculpture over het jaar
+1667, gedrukt in 1668 (sommige bronnen geven 1669). Félibien noemt zelf geen
+genrestuk: hij klimt van bloemen, fruit en schelpen via het landschap en
+levende dieren naar de menselijke figuur, en bovenaan historie, fabel en
+allegorie. De vijf treden met het genrestuk zijn de schoolversie uit de
+handboeken.
 -->
 
 ---
@@ -125,8 +156,21 @@ opties:
 ---
 
 <!--
-Stem eerst, vertel daarna. Een Poll, zonder juist antwoord.
+Stem eerst, vertel daarna. Een Poll, zonder juist antwoord: vertel niets over
+wat Rivera deed voor het resultaat er staat. Dat doet de volgende slide.
+-->
 
+---
+layout: antwoord
+vraag: Rockefeller vraagt je Lenin weg te halen. Wat doe je?
+---
+
+## Rivera weigerde
+
+Lenin bleef staan. Volgens Rivera bood hij Lincoln aan als compromis.<br>
+Hij kreeg zijn honorarium en werd weggestuurd.
+
+<!--
 Wat Rivera deed: hij weigerde Lenin weg te halen. Volgens zijn eigen
 autobiografie (My Art, My Life, 1960) stelde hij als compromis voor om aan de
 andere kant van het fresco de nachtclubscène met de rijken te vervangen door
@@ -205,12 +249,13 @@ Spreek het nog niet tegen. Dat doet de volgende slide.
 -->
 
 ---
-layout: center
+layout: antwoord
+vraag: Waarom schilderde toen niemand een polder?
 ---
 
-## <s>Ze konden het nog niet.</s>
+## Ze konden het wel.<br>Ze wilden het niet.
 
-<div class="meta" style="margin-top: var(--space-lg);">een keuze, geen tekort</div>
+Een schilderij hoort het eeuwige te tonen: een keuze, geen tekort.
 
 <!--
 Draai het om. Wie denkt "ze konden nog niet beter", leest het verkeerd. De
@@ -263,9 +308,21 @@ opties:
 ---
 
 <!--
-De eerste van vijf keer "Wie betaalde dit?". Telkens dezelfde zes opties, en
-een juist antwoord.
+De eerste van vier keer "Wie betaalde dit?". Telkens dezelfde zes opties, en
+een juist antwoord. Stem eerst; het antwoord staat op de volgende slide.
+-->
 
+---
+layout: antwoord
+vraag: Wie betaalde de Geboorte van Venus?
+---
+
+## Een rijke familie: de Medici
+
+Zeer waarschijnlijk: vóór 1550 schreef niemand het op.<br>
+Dan ziet Vasari het in de Medici-villa van Castello.
+
+<!--
 Juist: een rijke familie, de Medici. Zeg het met de nuance van de Uffizi: zeer
 waarschijnlijk een lid van de familie, maar er is niets over opgeschreven
 vóór 1550. Dan beschrijft Vasari het in de Medici-villa van Castello.
@@ -334,6 +391,21 @@ opties:
 ---
 
 <!--
+Dezelfde zes opties als bij Botticelli. Stem eerst; het antwoord staat op de
+volgende slide.
+-->
+
+---
+layout: antwoord
+vraag: Wie betaalde het Gezicht op Haarlem?
+---
+
+## Een koopman
+
+Geen kerk of vorst meer: een burger koopt voor boven de eettafel.<br>
+Wie betaalt verandert, dus verandert waarvoor betaald wordt.
+
+<!--
 Juist: een koopman. Niet langer kerk of vorst, maar een burger in Amsterdam of
 Haarlem die boven zijn eettafel iets wil zien dat bij zijn eigen wereld past.
 
@@ -384,7 +456,8 @@ Madrid, 1814 · Parijs, 1850 · New York, 1934
 
 <!--
 Vijfde beweging, rang 4, de onderste trede. Het historiestuk toonde helden uit
-de oudheid of bijbelse veldslagen. Hier wordt de actualiteit onderwerp.
+de oudheid of bijbelse veldslagen: dat was de "historie" van de academie, bij
+het begin. Hier wordt de actualiteit onderwerp.
 -->
 
 ---
@@ -417,6 +490,21 @@ opties:
 ---
 
 <!--
+De derde keer dezelfde zes opties. Stem eerst; het antwoord staat op de
+volgende slide.
+-->
+
+---
+layout: antwoord
+vraag: Wie betaalde de 3 mei?
+---
+
+## De staat
+
+De nieuwe Spaanse regering, 1814:<br>
+de bezetter van zes jaar eerder aan de schandpaal.
+
+<!--
 Juist: de staat. De net aangetreden Spaanse regering. De Spaanse staat betaalt
 een schilder om de bezetter van zes jaar eerder, Napoleon, voor altijd aan de
 schandpaal te nagelen.
@@ -436,8 +524,7 @@ Jura breken stenen. Een oude man hurkt, een jonge tilt. Geen heldhaftigheid,
 geen verheven titel. Alleen werk.
 
 Het doek hing op het Salon van 1850–51 in Parijs en kreeg daar vijandige
-kritiek: zo'n onderwerp vond men een schilderij onwaardig. (Het hoofdstuk zegt
-nog dat het Salon het weigerde; dat klopt niet en wordt rechtgezet in #183.)
+kritiek: zo'n onderwerp vond men een schilderij onwaardig.
 
 Het schilderij bestaat niet meer: het werd in 1945 in Dresden vernietigd. Wat
 je ziet is een foto.
@@ -457,55 +544,58 @@ opties:
 ---
 
 <!--
-Juist: niemand. Courbet schilderde het zonder opdrachtgever, voor niemand in
-het bijzonder. Daarom kon hij het onderwerp kiezen dat niemand besteld zou
-hebben.
+De laatste keer dezelfde zes opties. Stem eerst; het antwoord staat op de
+volgende slide.
 -->
 
 ---
-layout: stemming
-stem: betaald-rivera
-vraag: Wie betaalde Man at the Crossroads?
-opties:
-  - De kerk
-  - Een vorst
-  - Een rijke familie
-  - Een koopman
-  - De staat
-  - Niemand
+layout: antwoord
+vraag: Wie betaalde de Steenbrekers?
+---
+
+## Niemand
+
+Geen opdrachtgever, dus een vrij onderwerp.<br>
+Op het Salon van 1850–51 vond de kritiek het een doek onwaardig.
+
+<!--
+Juist: niemand. Courbet schilderde het zonder opdrachtgever, voor niemand in
+het bijzonder. Daarom kon hij het onderwerp kiezen dat niemand besteld zou
+hebben. Bord bijwerken.
+-->
+
+---
+layout: image
+image: /cursus-esthetica/images/onderwerpen-en-themas/rivera-crossroads-bloch.jpg
+backgroundSize: contain
 ---
 
 <!--
-En hier komt Rivera terug. Juist: een rijke familie, de Rockefellers. Dit
-weten ze al uit de proloog; het gaat om het lijstje op het bord, dat nu
-volledig is.
+Terug naar de proloog: het fresco van Rivera, nog één keer, zoals Lucienne
+Bloch het in mei 1933 fotografeerde.
+
+Geen stemming hier. Wie dit betaalde, weten ze al. Vraag het toch hardop en
+laat de klas het antwoord geven voor je doorklikt.
+-->
+
+---
+layout: antwoord
+vraag: Wie betaalde Man at the Crossroads?
+---
+
+## Rockefeller
+
+Daarom kon Rivera niet schilderen wat hij wilde:<br>
+opdrachtgever en onderwerp stonden lijnrecht tegenover elkaar.
+
+<!--
+Nelson Rockefeller bestelde het fresco: bij de zes opties van daarnet is dat
+een rijke familie. Zet het op het bord; het lijstje is nu volledig.
 
 Lees het af: Goya kon zijn schilderij maken omdat het regime gewisseld was.
 Courbet kon het door geen opdrachtgever te nemen. Rivera kon het niet
 behouden, omdat zijn opdrachtgever en zijn onderwerp lijnrecht tegenover
 elkaar stonden.
--->
-
----
-layout: stemming
-stem: muur-rivera
-vraag: "Stelling: wie de muur bezit, mag het werk weghalen."
-opties:
-  - Helemaal eens
-  - Eerder eens
-  - Neutraal
-  - Eerder oneens
-  - Helemaal oneens
----
-
-<!--
-Een Poll met vijf standen. Geen juist antwoord.
-
-Hou het bij eigendom en het werk. Rockefeller bezat de muur en had betaald.
-Rivera had het werk gemaakt. Laat twee of drie mensen van beide kanten één
-zin zeggen.
-
-Bewaar het resultaat: dezelfde stelling komt aan het eind van de les terug.
 -->
 
 ---
@@ -522,27 +612,6 @@ Zesde beweging, buiten de rangorde. De trap verbleekt, de kop schuift eruit.
 -->
 
 ---
-layout: stemming
-stem: zwart-vierkant
-vraag: Waar hang je het Zwart Vierkant?
-opties:
-  - Midden op de wand, op ooghoogte
-  - Boven de deur
-  - Hoog in een hoek
-  - Laag, vlak boven de vloer
----
-
-<!--
-Een Find on image op een foto van een lege zaal (Museum Barberini, Potsdam).
-Iedereen tikt op de plek waar hij het schilderij zou hangen. Toon nog geen
-schilderij: ze weten alleen de titel.
-
-Zonder Wooclap: laat ze in dit lokaal aanwijzen waar ze het zouden hangen.
-
-Toon de klikken, en tel hoeveel er in een bovenhoek terechtkwamen.
--->
-
----
 layout: image
 image: /cursus-esthetica/images/onderwerpen-en-themas/malevich-zwart-vierkant.jpg
 backgroundSize: contain
@@ -555,19 +624,47 @@ Niets meer.
 Laat het even staan, zonder iets te zeggen. Vraag dan: wat is hier het
 onderwerp? Na duizend jaar uitbreiding van wat onderwerp kon zijn, weigert het
 schilderij iets af te beelden.
+
+Laat die vraag open. De stemming volgt nu: waar zou je dit ophangen?
 -->
 
 ---
-layout: image
-image: /cursus-esthetica/images/onderwerpen-en-themas/malevich-0-10.jpg
-backgroundSize: contain
+layout: stemming
+stem: zwart-vierkant
+vraag: Waar hang je het Zwart Vierkant?
+opties:
+  - Midden op de wand, op ooghoogte
+  - Boven de deur
+  - Hoog in een hoek
+  - Laag, vlak boven de vloer
 ---
 
 <!--
-Het antwoord op de vraag van daarnet. De tentoonstelling 0,10 in Petrograd,
-december 1915. Het Zwart Vierkant hangt in de bovenhoek, scheef over de twee
-wanden. In een Russisch huis is dat de hoek voor de icoon. Waar vroeger
-Christus hing, hangt nu dit. Of beter: hangt nu niets, geschilderd.
+Een Find on image op een foto van een lege zaal (Museum Barberini, Potsdam).
+Laat ze tikken op de plek waar ze het schilderij zouden hangen. Ze hebben het
+net gezien; zeg nog niets over waar Malevich het zelf hing.
+
+Zonder Wooclap: laat ze in dit lokaal aanwijzen waar ze het zouden hangen.
+
+Toon de klikken, en tel hoeveel er in een bovenhoek terechtkwamen.
+-->
+
+---
+layout: antwoord
+vraag: Waar hang je het Zwart Vierkant?
+image: /cursus-esthetica/images/onderwerpen-en-themas/malevich-0-10.jpg
+---
+
+## In de bovenhoek
+
+In een Russisch huis de hoek voor de icoon.<br>
+Waar vroeger Christus hing, hangt nu dit.
+
+<!--
+De foto: de tentoonstelling 0,10 in Petrograd, december 1915. Het Zwart
+Vierkant hangt in de bovenhoek, scheef over de twee wanden. Laat ze het
+zoeken voor je het aanwijst. Waar vroeger Christus hing, hangt nu dit. Of
+beter: hangt nu niets, geschilderd.
 
 Wijs terug naar de Pantocrator: de boog sluit hier.
 
@@ -683,8 +780,7 @@ layout: center
 Een gemaskerde figuur boent de verf weg terwijl twee agenten toekijken. Het
 beeld lost letterlijk op in zeepwater.
 
-Van de beitels in New York 1934 tot de hogedrukspuit in Londen 2025: dezelfde
-beweging, alleen het tempo is veranderd.
+Trek de lijn naar New York nog niet: eerst de stemming.
 -->
 
 ---
@@ -700,11 +796,30 @@ opties:
 ---
 
 <!--
-Dezelfde stelling als bij Rivera, dezelfde Poll. Wie verschuift?
+Een Poll met vijf standen. Geen juist antwoord.
 
-Leg de twee resultaten naast elkaar (het eerste staat nog in Wooclap). Het
-verschil is groot: Rockefeller had besteld en betaald, de muur in Londen is
-van de staat en niemand vroeg erom. Hou het bij eigendom en het werk.
+Hou het bij eigendom en het werk, niet bij de zaak zelf. Haal Rivera erbij:
+Rockefeller bezat de muur en had betaald, Rivera had het werk gemaakt. In
+Londen is de muur van de staat, en niemand vroeg erom. Geldt de stelling in
+beide gevallen even sterk? Laat twee of drie mensen van beide kanten één zin
+zeggen.
+-->
+
+---
+layout: antwoord
+vraag: "Stelling: wie de muur bezit, mag het werk weghalen."
+---
+
+## Geen juist antwoord,<br>wel een patroon
+
+New York 1934: beitels. Londen 2025: zeepwater.<br>
+Een onderwerp dat de macht niet wil zien, blijft niet hangen.
+
+<!--
+Op de stelling bestaat geen juist antwoord. Wat er met zulke werken gebeurt,
+volgt wel een patroon: van de beitels in New York 1934 tot de hogedrukspuit
+in Londen 2025, bijna een eeuw later dezelfde beweging. Alleen het tempo is
+veranderd.
 -->
 
 ---
@@ -739,25 +854,26 @@ layout: center
 <ol style="font-size: var(--step-2); margin-top: var(--space-sm);">
 <li>historie</li>
 <li>portret</li>
-<li>genre</li>
+<li>genrestuk</li>
 <li>landschap</li>
 <li>stilleven</li>
 </ol>
 </div>
 <div>
 <div class="meta">jullie, bij het begin</div>
-<p style="font-size: var(--step-2); margin-top: var(--space-sm);">stemming 1</p>
+<p style="font-size: var(--step-2); margin-top: var(--space-sm);">de eerste stemming</p>
 </div>
 <div>
 <div class="meta">jullie gsm</div>
-<p style="font-size: var(--step-2); margin-top: var(--space-sm);">stemming 13</p>
+<p style="font-size: var(--step-2); margin-top: var(--space-sm);">de laatste stemming</p>
 </div>
 </div>
 
 <!--
-Links de rangorde van de Franse Académie in de zeventiende eeuw: het
-historiestuk bovenaan (religie, mythologie, geschiedenis), dan het portret,
-het genrestuk, het landschap, en onderaan het stilleven.
+Links de rangorde van de Franse Académie in de zeventiende eeuw, die ze al
+van het begin kennen: het historiestuk bovenaan (religie, mythologie,
+geschiedenis), dan het portret, het genrestuk, het landschap, en onderaan het
+stilleven.
 
 Leg daar de twee stemmingen van de klas naast. De eerste staat nog in
 Wooclap: open hem kort opnieuw, of lees de top drie van het bord. Bij de gsm

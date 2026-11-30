@@ -14,17 +14,25 @@ stemt dan met de hand.
 |---|---|---|---|
 | 1 | `deelname` | deelnamescherm | 2 |
 | 2 | `rangorde-start` | Prioritisation | 3 |
-| 3 | `rockefeller` | Poll | 6 |
-| 4 | `polder` | Open question | 10 |
-| 5 | `betaald-botticelli` | MCQ | 14 |
-| 6 | `betaald-ruisdael` | MCQ | 18 |
-| 7 | `betaald-goya` | MCQ | 23 |
-| 8 | `betaald-courbet` | MCQ | 25 |
-| 9 | `betaald-rivera` | MCQ | 26 |
-| 10 | `muur-rivera` | Poll | 27 |
-| 11 | `zwart-vierkant` | Find on image | 29 |
-| 12 | `muur-banksy` | Poll | 38 |
-| 13 | `rangorde-gsm` | Prioritisation | 39 |
+| 3 | `rockefeller` | Poll | 7 |
+| 4 | `polder` | Open question | 12 |
+| 5 | `betaald-botticelli` | MCQ | 16 |
+| 6 | `betaald-ruisdael` | MCQ | 21 |
+| 7 | `betaald-goya` | MCQ | 27 |
+| 8 | `betaald-courbet` | MCQ | 30 |
+| 9 | `zwart-vierkant` | Find on image | 36 |
+| 10 | `muur-banksy` | Poll | 44 |
+| 11 | `rangorde-gsm` | Prioritisation | 46 |
+
+Na elke vraag volgt in het deck een antwoordslide (#188), zonder
+Wooclap-item.
+
+**Een event van vóór #188** heeft nog twee vragen die het deck niet meer
+gebruikt: `betaald-rivera` (Wie betaalde Man at the Crossroads?) en
+`muur-rivera` (de stelling over de muur, bij Rivera). In Wooclaps eigen
+nummering, die het deelnamescherm niet meetelt, zijn dat vragen 8 en 9. Ze
+blijven ongebruikt. De links die al in het tandwiel staan, blijven geldig: ze
+hangen aan de `stem`, niet aan het dianummer.
 
 ---
 
@@ -100,28 +108,7 @@ Geen juist antwoord.
 
 **Juist:** Niemand.
 
-## 9 · `betaald-rivera` — MCQ
-
-**Vraag:** Wie betaalde Man at the Crossroads?
-
-**Opties:** De kerk · Een vorst · **Een rijke familie** · Een koopman · De staat · Niemand
-
-**Juist:** Een rijke familie (de Rockefellers).
-
-## 10 · `muur-rivera` — Poll
-
-**Vraag:** Stelling: wie de muur bezit, mag het werk weghalen.
-
-**Opties:**
-- Helemaal eens
-- Eerder eens
-- Neutraal
-- Eerder oneens
-- Helemaal oneens
-
-Geen juist antwoord. Dezelfde vraag komt terug als nummer 12.
-
-## 11 · `zwart-vierkant` — Find on image
+## 9 · `zwart-vierkant` — Find on image
 
 **Vraag:** Waar hang je het Zwart Vierkant?
 
@@ -136,14 +123,20 @@ Het beeld verraadt het antwoord niet: geen iconen, geen hoekkast.
 Russisch huis). Wooclap vraagt minstens één zone; markeer de twee hoeken
 achteraan en eventueel de twee voorste.
 
-## 12 · `muur-banksy` — Poll
+## 10 · `muur-banksy` — Poll
 
 **Vraag:** Stelling: wie de muur bezit, mag het werk weghalen.
 
-**Opties:** dezelfde als nummer 10. Maak er een apart item van, zodat de twee
-resultaten naast elkaar blijven staan.
+**Opties:**
+- Helemaal eens
+- Eerder eens
+- Neutraal
+- Eerder oneens
+- Helemaal oneens
 
-## 13 · `rangorde-gsm` — Prioritisation
+Geen juist antwoord.
+
+## 11 · `rangorde-gsm` — Prioritisation
 
 **Vraag:** Scrol door je laatste 30 foto's. Wat staat er het meest op?
 
