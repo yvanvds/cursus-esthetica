@@ -158,6 +158,7 @@ hoofdstuk, niet die van de vorige les.
 | `penumbra` | licht-en-schaduw |
 | `pagina37` | graffiti-en-street-art |
 | `chronofoto` | beweging-en-dynamiek |
+| `rangorde` | onderwerpen-en-themas |
 
 Een nieuw deck betekent normaal een nieuw thema onder `slides/theme/<naam>/`:
 
