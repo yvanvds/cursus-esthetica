@@ -52,54 +52,21 @@ const src = computed(() => (props.image ? resolveAsset(props.image) : ''))
 <template>
   <div class="slidev-layout antwoord" :class="{ 'antwoord--beeld': src }">
     <div class="antwoord-body">
-      <p v-if="vraag" class="antwoord-vraag">{{ vraag }}</p>
+      <p v-if="vraag" class="rangorde-label">{{ vraag }}</p>
       <div class="antwoord-tekst">
         <slot />
       </div>
     </div>
 
-    <figure v-if="src" class="antwoord-beeld">
+    <figure v-if="src" class="rangorde-beeld">
       <img :src="src" alt="" />
     </figure>
   </div>
 </template>
 
 <style scoped>
-.slidev-layout.antwoord {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: minmax(0, 1fr);
-  align-items: center;
-  padding-left: var(--space-2xl);
-  padding-right: var(--space-2xl);
-}
-
-/* Met beeld: tekst links, het beeld rechts zo groot als de kolom toelaat.
-   Twee gelijke kolommen: smaller en de verantwoording loopt over drie
-   regels. */
-.slidev-layout.antwoord.antwoord--beeld {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  column-gap: var(--space-lg);
-  padding-right: var(--space-lg);
-}
-
-/* ── De vraag, en de trede eronder ──────────────────────────────── */
-.antwoord-vraag {
-  margin: 0;
-  font-family: var(--font-mono);
-  font-weight: 400;
-  font-size: var(--step--1);
-  letter-spacing: 0.12em;
-  line-height: 1.5;
-  color: var(--color-accent-text);
-}
-.antwoord-vraag::after {
-  content: '';
-  display: block;
-  width: var(--space-xl);
-  margin-top: var(--space-sm);
-  border-top: 4px solid var(--color-accent);
-}
+/* De grid, het label met zijn streep en het beeld deelt deze layout met
+   `begrip`: die staan in styles/layout.css. Hier alleen het antwoord. */
 
 /* ── Het antwoord en de verantwoording ──────────────────────────── */
 .antwoord-tekst :deep(h2) {
@@ -121,18 +88,4 @@ const src = computed(() => (props.image ? resolveAsset(props.image) : ''))
 
 .antwoord--beeld .antwoord-tekst :deep(h2) { font-size: var(--step-4); }
 .antwoord--beeld .antwoord-tekst :deep(p) { font-size: var(--step-1); }
-
-/* ── Het beeld ──────────────────────────────────────────────────── */
-.antwoord-beeld {
-  position: relative;
-  align-self: stretch;
-  margin: 0;
-}
-.antwoord-beeld img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
 </style>

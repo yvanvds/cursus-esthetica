@@ -14,18 +14,19 @@ stemt dan met de hand.
 |---|---|---|---|
 | 1 | `deelname` | deelnamescherm | 2 |
 | 2 | `rangorde-start` | Prioritisation | 3 |
-| 3 | `rockefeller` | Poll | 7 |
-| 4 | `polder` | Open question | 12 |
-| 5 | `betaald-botticelli` | MCQ | 16 |
-| 6 | `betaald-ruisdael` | MCQ | 21 |
-| 7 | `betaald-goya` | MCQ | 27 |
-| 8 | `betaald-courbet` | MCQ | 30 |
-| 9 | `zwart-vierkant` | Find on image | 36 |
-| 10 | `muur-banksy` | Poll | 44 |
-| 11 | `rangorde-gsm` | Prioritisation | 46 |
+| 3 | `rockefeller` | Poll | 8 |
+| 4 | `polder` | Open question | 16 |
+| 5 | `betaald-botticelli` | MCQ | 21 |
+| 6 | `betaald-ruisdael` | MCQ | 27 |
+| 7 | `betaald-goya` | MCQ | 36 |
+| 8 | `betaald-courbet` | MCQ | 39 |
+| 9 | `zwart-vierkant` | Find on image | 47 |
+| 10 | `muur-banksy` | Poll | 59 |
+| 11 | `rangorde-gsm` | Prioritisation | 61 |
 
 Na elke vraag volgt in het deck een antwoordslide (#188), zonder
-Wooclap-item.
+Wooclap-item. Ook de begrippenslides (#189) hebben geen Wooclap-item; ze
+schuiven alleen de dianummers op.
 
 **Een event van vóór #188** heeft nog twee vragen die het deck niet meer
 gebruikt: `betaald-rivera` (Wie betaalde Man at the Crossroads?) en
