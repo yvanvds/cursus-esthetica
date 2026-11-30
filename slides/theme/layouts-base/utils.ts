@@ -1,6 +1,6 @@
-import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
+import { computed, onBeforeUnmount, onMounted, readonly, ref, watch } from 'vue';
 import type { CSSProperties, Ref } from 'vue';
-import { useSlideContext } from '@slidev/client';
+import { useNav, useSlideContext } from '@slidev/client';
 
 const SITE_BASE = '/cursus-esthetica';
 
@@ -280,4 +280,185 @@ export function useMagnify(enabled: () => boolean, count: () => number) {
   );
 
   return { step, active, rootAttrs };
+}
+
+/* ── Stemming (#179) ────────────────────────────────────────────────────
+   `layout: stemming` toont per stemslide een embed (Wooclap, of elke andere
+   https-embed) of, zonder link, de vraag en de opties als tekst. De links
+   staan niet in het deck — het deck is publiek en hoort ook zonder account
+   bruikbaar te zijn — maar in `localStorage` van de browser waarin de les
+   gegeven wordt, per deck en per `stem`:
+
+     stemming:<deck-id>:<stem>  →  https://app.wooclap.com/events/…/questions/…
+
+   De docent plakt ze in `<StemmingConfig />` op de titelslide. Hieronder de
+   gedeelde stukken: de deck-id, het uitlezen van een geplakte embed, de
+   opslag, en wanneer een stemslide haar iframe mag laden. */
+
+/** Voorvoegsel van elke opslagsleutel van de stemming. */
+export const STEMMING_STORAGE = 'stemming';
+
+/**
+ * De id van dit deck: de mapnaam onder `slides/`, en dus de theme-id. Komt uit
+ * `__LAYOUTS_BASE_DECK_ID__`, dat `vite.config.ts` van dit addon in dev en in
+ * de build gelijk zet. Ontbreekt die constante toch (een deck dat buiten
+ * Slidevs gewone config-keten gebouwd wordt), dan de id uit de deploy-base
+ * `/cursus-esthetica/slides/<id>/`; in dev is die base `/`, en dan `deck`.
+ */
+export function deckId(): string {
+  if (typeof __LAYOUTS_BASE_DECK_ID__ === 'string' && __LAYOUTS_BASE_DECK_ID__)
+    return __LAYOUTS_BASE_DECK_ID__;
+  const match = /\/slides\/([^/]+)\/?$/.exec(import.meta.env.BASE_URL || '');
+  return match?.[1] ?? 'deck';
+}
+
+/** `stemming:<deck-id>:` — alle sleutels van dit deck, en alleen die. */
+export function stemmingPrefix(): string {
+  return `${STEMMING_STORAGE}:${deckId()}:`;
+}
+
+/**
+ * De `stem` van een stemslide, met een terugval op het dianummer als de
+ * frontmatter er geen heeft. Die terugval verschuift zodra er een slide
+ * bijkomt, dus `StemmingConfig` toont hem als waarschuwing: zet altijd `stem`.
+ */
+export function stemOf(stem: unknown, no: number): string {
+  const value = typeof stem === 'string' || typeof stem === 'number' ? String(stem).trim() : '';
+  return value || `dia-${no}`;
+}
+
+const HTML_ENTITIES: Record<string, string> = {
+  amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', '#39': "'", '#x27': "'",
+};
+
+/**
+ * De embed-URL uit wat de docent plakt: de iframe-code die Wooclap kopieert
+ * ("Copy iFrame code (embed)"), of de link zelf. Alleen `https:` komt erdoor
+ * (een protocol-relatief `//…` wordt https); al het andere — `http:`,
+ * `javascript:`, losse tekst — geeft `null`, en dan wordt er niets bewaard.
+ *
+ * Geen Wooclap-specifieke regels: elke https-embed werkt.
+ */
+export function extractEmbedSrc(input: string): string | null {
+  const raw = input.trim();
+  if (!raw) return null;
+
+  let candidate = raw;
+  if (/<iframe\b/i.test(raw)) {
+    const match = /\ssrc\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(raw);
+    if (!match) return null;
+    candidate = match[1] ?? match[2] ?? match[3] ?? '';
+  }
+  candidate = candidate
+    .trim()
+    .replace(/&(amp|quot|apos|lt|gt|#39|#x27);/g, (_, name: string) => HTML_ENTITIES[name] ?? '');
+  if (candidate.startsWith('//')) candidate = `https:${candidate}`;
+
+  try {
+    const url = new URL(candidate);
+    return url.protocol === 'https:' ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Alle bewaarde links van dit deck, per `stem`. Opnieuw gevalideerd bij het lezen. */
+function readStemmingLinks(): Record<string, string> {
+  const links: Record<string, string> = {};
+  try {
+    const prefix = stemmingPrefix();
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (!key || !key.startsWith(prefix)) continue;
+      const src = extractEmbedSrc(localStorage.getItem(key) ?? '');
+      if (src) links[key.slice(prefix.length)] = src;
+    }
+  } catch {
+    /* Geen opslag (geblokkeerd, privévenster): geen links, het deck valt terug op tekst. */
+  }
+  return links;
+}
+
+/* Eén gedeelde staat per pagina: de config op de titelslide en de stemslides
+   lezen dezelfde ref. Een ander venster van hetzelfde deck (de presentator
+   naast de projectie) volgt via het `storage`-event. */
+const stemmingLinks = ref<Record<string, string>>({});
+let stemmingLoaded = false;
+
+/**
+ * De bewaarde links van dit deck, reactief, met schrijven en wissen.
+ *
+ * `set` geeft `false` als `localStorage` weigert; de link geldt dan alleen tot
+ * de pagina herladen wordt. `clear` wist alleen de sleutels met het voorvoegsel
+ * van dít deck en geeft terug hoeveel.
+ */
+export function useStemmingLinks() {
+  if (!stemmingLoaded && typeof window !== 'undefined') {
+    stemmingLoaded = true;
+    stemmingLinks.value = readStemmingLinks();
+    window.addEventListener('storage', (event) => {
+      if (event.key === null || event.key.startsWith(stemmingPrefix()))
+        stemmingLinks.value = readStemmingLinks();
+    });
+  }
+
+  function set(stem: string, src: string | null): boolean {
+    const next = { ...stemmingLinks.value };
+    if (src) next[stem] = src;
+    else delete next[stem];
+    stemmingLinks.value = next;
+    try {
+      const key = stemmingPrefix() + stem;
+      if (src) localStorage.setItem(key, src);
+      else localStorage.removeItem(key);
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  function clear(): number {
+    stemmingLinks.value = {};
+    let removed = 0;
+    try {
+      const prefix = stemmingPrefix();
+      const keys: string[] = [];
+      for (let i = 0; i < localStorage.length; i++) {
+        const key = localStorage.key(i);
+        if (key?.startsWith(prefix)) keys.push(key);
+      }
+      for (const key of keys) {
+        localStorage.removeItem(key);
+        removed++;
+      }
+    } catch {
+      /* Niets te wissen als er geen opslag is. */
+    }
+    return removed;
+  }
+
+  return { links: readonly(stemmingLinks), set, clear };
+}
+
+/**
+ * Of deze instantie van een slide de echte, huidige slide is: de projectie
+ * (`slide`) of het hoofdbeeld van de presentator (`presenter`), op de pagina
+ * waar het deck nu staat, en niet bij het printen.
+ *
+ * Slidev rendert meer dan de huidige slide: de volgende staat al verborgen in
+ * de DOM (voorladen), de presentator toont haar als voorvertoning
+ * (`previewNext`), en de overview rendert alles. Een stemslide laadt haar
+ * iframe alleen waar dit `true` is, zodat geen van die kopieën een vraag kan
+ * laden of activeren. `StemmingConfig` toont zijn tandwiel onder dezelfde
+ * voorwaarde.
+ */
+export function useIsLiveSlide() {
+  const { $page, $renderContext } = useSlideContext();
+  const { currentSlideNo, isPrintMode } = useNav();
+  return computed(
+    () =>
+      !isPrintMode.value &&
+      ($renderContext.value === 'slide' || $renderContext.value === 'presenter') &&
+      $page.value === currentSlideNo.value,
+  );
 }

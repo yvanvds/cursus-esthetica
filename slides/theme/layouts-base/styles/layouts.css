@@ -9,7 +9,8 @@
      layout: breathe        (full-bleed beeld op een ademende grond)
      layout: scale          (beelden op één rij als schaal, met een as eronder)
      layout: spotlight      (één beeld, per klik licht een zone op)
-   plus het inzoomen per klik (`magnify: true`) dat triptych, compare,
+     layout: stemming       (een embed om te stemmen, of de vraag als tekst)
+   plus <StemmingConfig /> (het tandwiel op de titelslide) en het inzoomen per klik (`magnify: true`) dat triptych, compare,
    detail en thema-layouts delen — zie MAGNIFY onderaan.
 
    Geen kleuren of fonts hier — alleen layout. Het thema levert tokens:
@@ -639,6 +640,295 @@
   line-height: 1.4;
   color: var(--color-text);
   background: color-mix(in srgb, var(--color-bg) 85%, transparent);
+}
+
+/* ── STEMMING — een stemmoment (#179). Zie stemming.vue.
+     Met link (`stemming--embed`): de iframe over de volle slide, zonder
+     padding; op een slide die niet live is een stille placeholder.
+     Zonder link (`stemming--tekst`): de vraag in de kop van het thema, de
+     opties groot met A, B, C … ervoor — leesbaar achteraan in de klas.
+     De lijststijlen van het thema (tellers, bolletjes, marges) worden hier
+     geneutraliseerd: de letter ís de markering. ───────────────────────── */
+.slidev-layout.stemming {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-lg);
+}
+.slidev-layout.stemming.stemming--embed {
+  padding: 0;
+  gap: 0;
+}
+.slidev-layout.stemming .stemming-frame {
+  display: block;
+  flex: 1 1 auto;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  border: 0;
+  background: var(--color-bg);
+}
+.slidev-layout.stemming .stemming-placeholder {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin: var(--space-lg);
+  padding: var(--space-lg);
+  border: 1px dashed var(--color-rule, var(--color-text));
+  text-align: center;
+}
+/* Groot genoeg om in de voorvertoning van de presentator te lezen. */
+.slidev-layout.stemming .stemming-placeholder-meta {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--step-0, 1rem);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-text-quiet);
+}
+.slidev-layout.stemming .stemming-placeholder-vraag {
+  margin: 0;
+  max-width: 30ch;
+  font-size: var(--step-4, 2.5rem);
+  line-height: 1.2;
+  color: var(--color-text-quiet);
+}
+.slidev-layout.stemming .stemming-vraag {
+  margin: 0;
+}
+.slidev-layout.stemming .stemming-opties {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-sm) var(--space-xl);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: none;
+}
+.slidev-layout.stemming .stemming-opties.stemming-opties--twee {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.slidev-layout.stemming .stemming-opties > li {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-md);
+  margin: 0;
+  padding: 0;
+  font-size: var(--step-2, 1.6rem);
+  line-height: 1.25;
+  color: var(--color-text);
+}
+.slidev-layout.stemming .stemming-opties > li::before {
+  content: none;
+}
+.slidev-layout.stemming .stemming-opties > li::marker {
+  content: none;
+}
+.slidev-layout.stemming .stemming-optie-label {
+  flex: 0 0 auto;
+  min-width: 1.7em;
+  padding: 0.05em 0.3em;
+  border: 2px solid var(--color-accent);
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  color: var(--color-accent);
+}
+.slidev-layout.stemming .stemming-slot:empty {
+  display: none;
+}
+
+/* ── STEMMING-CONFIG — het tandwiel op de titelslide en zijn popup.
+     Zie components/StemmingConfig.vue. De laag ligt absoluut over de slide
+     en vangt zelf geen klikken; alleen het tandwiel en de popup doen dat.
+     De popup staat in de titelslide, dus de typografie van het thema
+     (`.slidev-layout h2`, `p`, `li`, `code`, tellers voor `ol`) grijpt er
+     ook in. De selectoren dragen daarom drie klassen, genoeg om ook
+     `.slidev-layout.cover …` voor te blijven, en zetten marge, maat en
+     lijststijl zelf. ─────────────────────────────────────────────────── */
+.stemming-config {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  font-size: var(--step-0, 1rem);
+  line-height: 1.4;
+  color: var(--color-text);
+}
+.stemming-config .stemming-config-toggle {
+  position: absolute;
+  top: var(--space-sm);
+  right: var(--space-sm);
+  display: block;
+  padding: var(--space-xs, 0.35rem);
+  border: 0;
+  background: none;
+  color: var(--color-text);
+  font-size: var(--step-1, 1.3rem);
+  line-height: 0;
+  opacity: 0.25;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: opacity 150ms ease;
+}
+.stemming-config .stemming-config-toggle:hover,
+.stemming-config .stemming-config-toggle:focus-visible,
+.stemming-config .stemming-config-toggle[aria-expanded="true"] {
+  opacity: 1;
+}
+.stemming-config .stemming-config-toggle:focus-visible,
+.stemming-config .stemming-config-popup button:focus-visible,
+.stemming-config .stemming-config-popup .stemming-config-field:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+.stemming-config .stemming-config-popup {
+  position: absolute;
+  top: calc(var(--space-sm) + 2.2em);
+  right: var(--space-sm);
+  width: min(38rem, calc(100% - 2 * var(--space-sm)));
+  max-height: calc(100% - 2 * var(--space-sm) - 2.2em);
+  overflow: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  border: 1px solid var(--color-rule, var(--color-text));
+  background: var(--color-bg);
+  box-shadow: 0 0.6rem 2rem color-mix(in srgb, var(--color-text) 22%, transparent);
+  text-align: left;
+  pointer-events: auto;
+}
+.stemming-config .stemming-config-popup .stemming-config-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+.stemming-config .stemming-config-popup .stemming-config-title,
+.stemming-config .stemming-config-popup .stemming-config-key,
+.stemming-config .stemming-config-popup .stemming-config-meta {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.stemming-config .stemming-config-popup .stemming-config-title {
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-text);
+}
+.stemming-config .stemming-config-popup .stemming-config-intro,
+.stemming-config .stemming-config-popup .stemming-config-empty,
+.stemming-config .stemming-config-popup .stemming-config-status {
+  margin: 0;
+  font-size: var(--step--1);
+  line-height: 1.45;
+  color: var(--color-text-quiet);
+}
+.stemming-config .stemming-config-popup code {
+  font-family: var(--font-mono);
+  font-size: 0.95em;
+  word-break: break-all;
+  color: var(--color-text);
+  background: none;
+  padding: 0;
+}
+.stemming-config .stemming-config-popup .stemming-config-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: none;
+}
+.stemming-config .stemming-config-popup .stemming-config-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs, 0.35rem);
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+  color: var(--color-text);
+}
+.stemming-config .stemming-config-popup .stemming-config-item::before,
+.stemming-config .stemming-config-popup .stemming-config-item::marker {
+  content: none;
+}
+.stemming-config .stemming-config-popup .stemming-config-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 var(--space-sm);
+}
+.stemming-config .stemming-config-popup .stemming-config-vraag {
+  font-weight: 600;
+  color: var(--color-text);
+}
+.stemming-config .stemming-config-popup .stemming-config-key,
+.stemming-config .stemming-config-popup .stemming-config-meta {
+  color: var(--color-text-quiet);
+  letter-spacing: 0.06em;
+  text-transform: none;
+}
+.stemming-config .stemming-config-popup .stemming-config-field {
+  width: 100%;
+  padding: var(--space-xs, 0.35rem) var(--space-sm);
+  border: 1px solid var(--color-rule, var(--color-text));
+  border-radius: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+}
+.stemming-config .stemming-config-popup .stemming-config-field[aria-invalid="true"] {
+  border-color: var(--color-accent);
+}
+.stemming-config .stemming-config-popup .stemming-config-status.is-problem {
+  padding-left: var(--space-sm);
+  border-left: 2px solid var(--color-accent);
+  color: var(--color-text);
+}
+/* De voet plakt onderaan de popup: met veel stemslides scrolt de lijst, en
+   "Alles wissen" blijft zichtbaar. De negatieve marge laat zijn grond ook de
+   padding van de popup bedekken, zodat er niets onder doorschemert. */
+.stemming-config .stemming-config-popup .stemming-config-footer {
+  position: sticky;
+  bottom: calc(-1 * var(--space-md));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin-bottom: calc(-1 * var(--space-md));
+  padding: var(--space-sm) 0 var(--space-md);
+  border-top: 1px solid var(--color-rule, var(--color-text));
+  background: var(--color-bg);
+}
+.stemming-config .stemming-config-popup .stemming-config-close,
+.stemming-config .stemming-config-popup .stemming-config-clear {
+  padding: var(--space-xs, 0.35rem) var(--space-sm);
+  border: 1px solid var(--color-rule, var(--color-text));
+  background: none;
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  line-height: 1.2;
+  cursor: pointer;
+}
+.stemming-config .stemming-config-popup .stemming-config-clear.is-confirming {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-bg);
 }
 
 /* ── MAGNIFY — per klik één beeld groot (`magnify: true`, #170) ───────
