@@ -220,6 +220,12 @@ Firefox, Safari en een incognitovenster blokkeren zo'n cookie waarschijnlijk;
 dan toont de embed het aanmeldscherm van Wooclap, net als wanneer je niet
 ingelogd bent. Wis in dat geval de links, en de slides vallen terug op tekst.
 
+**Log in in een gewone tab, niet in de embed:** open `https://app.wooclap.com`
+in hetzelfde profiel, meld je aan en herlaad het deck. Toont de embed daarna nog
+het aanmeldscherm, dan blokkeert de browser de cookie van derden: zet
+`[*.]wooclap.com` bij de sites die cookies van derden mogen gebruiken (in Edge
+ook een uitzondering bij *Tracering voorkomen*) en herlaad opnieuw.
+
 ### In de les
 
 - **Activeren.** Een Wooclap-vraag in de embed vraagt één klik ("klik op het
@@ -229,6 +235,12 @@ ingelogd bent. Wis in dat geval de links, en de slides vallen terug op tekst.
   "volgende vraag") in plaats van Slidev. Gevolg: Wooclaps eigen sneltoetsen
   (Ctrl+Enter, Alt+C, …) werken in de embed niet — gebruik de knoppen van zijn
   werkbalk met de muis.
+- **Typen in de embed** (aanmelden, een zoekveld) kan alleen met de knop
+  linksboven op de embed (een toetsenbord, #186). Het terughalen van de focus
+  maakt typen anders onmogelijk: na één teken is de cursor weg. Aan: de focus
+  blijft in de embed, en een rand in de accentkleur toont dat → en de clicker nu
+  naar Wooclap gaan. Zet hem weer uit voor je verder klikt; naar een andere
+  slide gaan zet hem ook uit.
 - **Alleen de huidige slide laadt een embed**, in de projectie en in het
   hoofdbeeld van de presentator. De volgende slide die Slidev vooraf laadt, de
   voorvertoning bij de presentator en de overview tonen een stille placeholder
