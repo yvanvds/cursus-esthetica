@@ -25,7 +25,8 @@ Elk hoofdstuk krijgt zijn **eigen visuele thema** onder `theme/` — het draagt 
 sfeer van dat hoofdstuk, niet die van de vorige les. Daarnaast trekt een deck het
 **`layouts-base`-addon** binnen voor de gedeelde extra layouts (`compare`,
 `duet`, `triptych`, `detail`, `paired-reveal`, `quadrants`, `breathe`, `scale`,
-`spotlight`, `rol`) en de videocomponenten:
+`spotlight`, `rol`, `stemming`), de videocomponenten en `StemmingConfig` (zie
+*Stemmen met Wooclap* hieronder):
 
 ```yaml
 ---
@@ -75,6 +76,7 @@ custom properties op `:root` definiëren wil het addon correct renderen:
 | `--breathe-from`, `--breathe-to` *(optioneel)* | begin- en eindkleur van de grond onder `layout: breathe`; optioneel `--breathe-via-1` / `--breathe-via-2` voor de tussenstanden en `--breathe-duration` (standaard 75s). Zonder deze tokens staat de grond stil op `--color-bg` — geen effect in plaats van een verkeerd effect |
 | `--rol-duration`, `--rol-easing`, `--rol-height` *(optioneel)* | `layout: rol`: hoe lang en hoe het brede beeld naar de volgende halte schuift (standaard 5s, ease-in-out) en hoe hoog het beeld in het podium staat (standaard 100%). De halte rechtsonder staat in `--color-accent` |
 | `--magnify-*` *(optioneel)* | de beweging en maat van het inzoomen (`magnify: true`, zie hieronder); zonder deze tokens een neutrale groei van 450 ms |
+| `--step-0` … `--step-4` *(met terugval)* | `layout: stemming`: de opties (`--step-2`) en de placeholder (`--step-4`); de popup van `StemmingConfig` (`--step-0`, `--step-1`). De letters A, B, C … en een waarschuwing in de popup staan in `--color-accent`, de popup zelf op `--color-bg` met een rand in `--color-rule` |
 
 ### Inzoomen per klik: `magnify: true`
 
@@ -139,6 +141,99 @@ zie `theme/manifest/styles/layout.css` als referentie-implementatie.
 Een deck bestaat zodra `slides/<theme-id>/slides.md` bestaat. De
 `slides →`-knop op de ThemeCard verschijnt automatisch zodra het bestand er
 staat (zie `src/lib/has-slides.ts`).
+
+## Stemmen met Wooclap
+
+De klas stemt met de gsm, en de vraag en de live resultaten staan in het deck
+zelf — geen tweede tab (#179). Twee stukken uit `layouts-base`: per stemmoment
+een slide met `layout: stemming`, en op de titelslide `<StemmingConfig />`, waar
+je de links invult. Er staat niets Wooclap-specifieks in behalve het uitlezen
+van de geplakte code: elke https-embed werkt.
+
+### De stemslide
+
+```yaml
+---
+layout: stemming
+stem: genres-rangorde        # uniek per deck: de sleutel van de link
+vraag: Welk genre stond bovenaan in de academie?
+opties:                      # optioneel, alleen voor de terugval
+  - Het historiestuk
+  - Het portret
+  - Het landschap
+  - Het stilleven
+---
+```
+
+- **Met een link** toont de slide de embed, zo groot als de slide toelaat.
+  Wooclap toont de vraag zelf, dus er staat geen kop boven; de `vraag` is het
+  `title`-attribuut van de iframe. Inhoud onder de frontmatter wordt dan niet
+  getoond.
+- **Zonder link** (de terugval) toont ze de `vraag` groot en de `opties` met
+  A, B, C … ervoor: de klas stemt met de hand. Inhoud onder de frontmatter —
+  een beeld bij de vraag — komt daaronder. Op de slide staat niet dat er geen
+  link is; dat zie je in het tandwiel. Zo blijft het deck bruikbaar zonder
+  account, op een andere school, of als de cookies niet meewerken.
+- **Zet altijd `stem`.** Zonder valt de sleutel terug op het dianummer
+  (`dia-7`), en die verschuift zodra er een slide bijkomt; het tandwiel toont
+  dat als waarschuwing, net als een `stem` die twee keer voorkomt.
+- **Een deelnameslide** (QR-code, eventcode, aantal deelnemers) is gewoon een
+  stemslide met een eigen `stem` (bv. `deelname`) en de link naar het
+  deelnamescherm van het event.
+
+### De links invullen
+
+De links staan niet in het deck — dat is publiek — maar in de browser waarmee
+je de les geeft.
+
+1. Zet `<StemmingConfig />` op de titelslide, als laatste element en op het
+   hoogste niveau: niet in een element met een eigen `position`, en niet vlak
+   na de `h1` (sommige thema's stylen `h1 + div`). Het tandwiel staat
+   rechtsboven, bijna doorzichtig tot je erover gaat.
+2. In Wooclap, in het event: de drie puntjes bij een vraag →
+   **Copy iFrame code (embed)**. De `src` heeft de vorm
+   `https://app.wooclap.com/events/<CODE>/questions/<id>`. In de embed zelf kan
+   je niet naar een andere vraag: één iframe per slide, zo is ze bedoeld.
+3. Open het deck en klik op het tandwiel. Er staat één veld per stemslide, in
+   deckvolgorde, met de `vraag` als label en `dia N · <stem>` erbij — de lijst
+   komt uit de frontmatter van de slides zelf. Plak de iframe-code of de link:
+   de `src` wordt eruit gehaald en meteen bewaard, en onder het veld staat wat
+   er bewaard is. Alleen `https:` wordt aanvaard; een veld leegmaken wist de
+   link.
+4. Esc, ✕ of het tandwiel sluit de popup. Typen in de popup verschuift het deck
+   niet.
+
+De opslag is `localStorage`, sleutel `stemming:<theme-id>:<stem>`. De theme-id
+is de mapnaam van het deck: `theme/layouts-base/vite.config.ts` zet die als
+constante (`__LAYOUTS_BASE_DECK_ID__`), want Slidev laadt de Vite-config van een
+addon mee en zet de Vite-`root` op de deckmap, in `slidev` en in `slidev build`.
+`BASE_URL` kon dat niet: die is `/` in dev. **Alles wissen** (twee klikken) wist
+alleen de sleutels van dít deck. Projectie en presentator in hetzelfde
+browserprofiel delen de links. De dev-server en de gedeployde site zijn twee
+origins en dus twee aparte opslagplaatsen: vul de links in waar je de les geeft.
+
+### Voorwaarde: cookies van derden
+
+De embed draait op je Wooclap-sessie, en voor het deck is dat een cookie van een
+derde. **Chrome en Edge, ingelogd bij Wooclap in hetzelfde profiel**: dat werkt.
+Firefox, Safari en een incognitovenster blokkeren zo'n cookie waarschijnlijk;
+dan toont de embed het aanmeldscherm van Wooclap, net als wanneer je niet
+ingelogd bent. Wis in dat geval de links, en de slides vallen terug op tekst.
+
+### In de les
+
+- **Activeren.** Een Wooclap-vraag in de embed vraagt één klik ("klik op het
+  geprojecteerde scherm"); daarna is ze actief en volgen de gsm's van de klas.
+- **Focus terug.** Na een klik in de embed gaat de focus na ~300 ms terug naar
+  het deck. Zonder dat zouden → en de clicker Wooclap aansturen (daar is →
+  "volgende vraag") in plaats van Slidev. Gevolg: Wooclaps eigen sneltoetsen
+  (Ctrl+Enter, Alt+C, …) werken in de embed niet — gebruik de knoppen van zijn
+  werkbalk met de muis.
+- **Alleen de huidige slide laadt een embed**, in de projectie en in het
+  hoofdbeeld van de presentator. De volgende slide die Slidev vooraf laadt, de
+  voorvertoning bij de presentator en de overview tonen een stille placeholder
+  met de vraag; die laden en activeren niets. Keer je terug naar een
+  stemslide, dan krijg je een verse embed en klik je opnieuw.
 
 ## Werken aan een deck
 

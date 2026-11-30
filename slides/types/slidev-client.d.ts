@@ -17,7 +17,7 @@
  * `useSlideContext()` is copied from what TypeScript infers for
  * `@slidev/client/context.ts` in Slidev 52.15. `$slidev` and `$nav` are left
  * out: their types exist only in that source. Does a layout need another
- * export (`onSlideEnter`, `useNav`, `$nav`), add it here; a missing export
+ * export (`onSlideEnter`, `$nav`), add it here; a missing export
  * fails the check loudly, so nothing slips through unnoticed.
  */
 import type { ClicksContext, RenderContext, SlideRoute } from '@slidev/types';
@@ -35,6 +35,39 @@ export interface SlideContext {
 }
 
 export function useSlideContext(): SlideContext;
+
+/**
+ * The part of `useNav()` the layouts use, with the types TypeScript infers
+ * for `@slidev/client/composables/useNav.ts` in Slidev 52.15 (the full return
+ * value has some forty members). `layout: stemming` and `StemmingConfig`
+ * need the list of slides, the current one and whether the deck is printing
+ * (#179). Add a member here when a layout needs it.
+ */
+export interface SlidevNav {
+  slides: Ref<SlideRoute[]>;
+  currentSlideNo: ComputedRef<number>;
+  isPrintMode: ComputedRef<boolean>;
+}
+
+export function useNav(): SlidevNav;
+
+declare module 'vue-router' {
+  /* Mirrors the `slide` member of Slidev's own augmentation in
+     `@slidev/client/shim-vue.d.ts` (52.15), which this check does not load.
+     Without it `SlideRoute['meta']['slide']` is `{}` here, and
+     `StemmingConfig` cannot read the frontmatter of the other slides (#179).
+     The other members of that augmentation (`layout`, `__clicksContext`, ...)
+     are left out until a layout needs them. */
+  interface RouteMeta {
+    slide?: Omit<import('@slidev/types').SlideInfo, 'source'> & {
+      noteHTML: string;
+      filepath: string;
+      start: number;
+      id: number;
+      no: number;
+    };
+  }
+}
 
 declare module 'vue' {
   /* Mirrors `@slidev/client/shim-vue.d.ts`: Slidev exposes the slide context
