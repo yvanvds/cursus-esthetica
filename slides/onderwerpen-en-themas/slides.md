@@ -133,16 +133,45 @@ backgroundSize: contain
 ---
 
 <!--
-Diego Rivera, Man at the Crossroads, in de lobby van het pas geopende RCA
-Building aan Rockefeller Plaza. Een fresco van bijna honderd vierkante meter:
-een arbeider op een kruispunt tussen kapitalisme en communisme. Besteld door
-Nelson Rockefeller.
+Diego Rivera, Man at the Crossroads. Deze foto maakte Rivera's assistente
+Lucienne Bloch in mei 1933, stiekem, met een kleine Leica. Het zijn de enige
+beelden die we van het werk hebben.
 
-Deze foto maakte Rivera's assistente Lucienne Bloch in mei 1933, stiekem, met
-een kleine Leica. Het zijn de enige beelden die we van het werk hebben.
+Laat ze eerst kijken, zonder uitleg. Een arbeider in het midden, op een
+kruispunt: kapitalisme links, communisme rechts. Vraag dan: wie herkennen
+ze? Laat ze zoeken voor je iets aanwijst. Rechts van het midden staat Lenin.
+Dat is het probleem.
 
-Laat ze zoeken voor je iets zegt: wie herkennen ze? Rechts van het midden staat
-Lenin. Dat is het probleem.
+Waar het hing en wie het bestelde, staat op de volgende slide.
+-->
+
+---
+layout: begrip
+---
+
+## *Man at the Crossroads*
+
+<v-clicks>
+
+- Rockefeller Center, New York · 1933–34
+- een fresco van bijna 100 m²
+- besteld door Nelson Rockefeller
+
+</v-clicks>
+
+<!--
+De feiten bij het beeld van daarnet, één per klik.
+
+[click] In de lobby van het pas geopende RCA Building aan Rockefeller Plaza.
+Rivera werkt er maandenlang aan.
+
+[click] Bijna honderd vierkante meter: geen doek aan de muur, de muur zelf.
+
+[click] Laat de laatste regel even staan: Nelson Rockefeller bestelde het
+werk, en Lenin staat erop.
+
+Zeg niet hoe het afloopt. Dat beslist de klas eerst zelf, in de stemming
+hierna.
 -->
 
 ---
@@ -196,9 +225,30 @@ Korte tijd later schildert Rivera het opnieuw, in het Palacio de Bellas Artes
 in Mexico-Stad, deze keer met Trotski, Marx en Engels erbij, en hernoemt het
 tot Man, Controller of the Universe. Dit is die versie.
 
-Dan de vraag van het hoofdstuk, en schrijf ze op het bord: niet wie er op een
-schilderij staat, maar wat er onderwerp mag zijn. En wie beslist welk
-onderwerp blijft hangen.
+De vraag die dit oproept, staat op de volgende slide.
+-->
+
+---
+layout: begrip
+---
+
+## Wat mag onderwerp zijn?
+
+<v-click>
+
+*En wie beslist welk onderwerp blijft hangen?*
+
+</v-click>
+
+<!--
+De vraag van het hoofdstuk. Niet wie er op een schilderij staat, maar wat er
+onderwerp mag zijn. Lees ze voor en laat ze staan.
+
+[click] Dan de tweede vraag, die de eerste scherper maakt. Denk aan de
+beitels van daarnet.
+
+Beantwoord geen van beide. De les loopt nu de trap af, trede per trede, en
+komt aan het eind op deze vraag terug.
 -->
 
 ---
@@ -224,14 +274,61 @@ backgroundSize: contain
 ---
 
 <!--
-De Pantocrator van Sinaï. Zesde eeuw, in hete was op een houten paneel. Het
-werk overleefde omdat het Sint-Catharinaklooster te ver weg lag voor de
-beeldenstormen die later in Constantinopel duizenden iconen vernielden. Het is
-het oudste icoon van Christus dat we nog hebben.
+De Pantocrator van Sinaï, zesde eeuw. Het oudste icoon van Christus dat we
+nog hebben.
 
-Vraag eerst: wat zie je? Christus. Geen verhaal, geen ruimte, geen landschap.
-Vraag dan: wat zie je níét? Laat ze opsommen: een boer, een rivier, een
-markt, een huiskamer. Die wereld bestond, maar ze was geen onderwerp.
+Vraag: wat zie je? Laat de klas het zeggen. Christus. Geen verhaal, geen
+ruimte, geen landschap. Het woord daarvoor staat op de volgende slide.
+-->
+
+---
+layout: begrip
+---
+
+## *icoon*
+
+het eeuwige: geen verhaal, geen ruimte
+
+<v-clicks>
+
+- hete was op hout
+- overleefde de beeldenstormen
+
+</v-clicks>
+
+<!--
+Het woord voor wat de klas net zag. Een icoon toont het eeuwige, en daarom
+geen verhaal en geen ruimte.
+
+[click] Hoe het gemaakt is: in hete was, op een houten paneel.
+
+[click] Waarom het er nog is: het Sint-Catharinaklooster lag te ver weg voor
+de beeldenstormen die later in Constantinopel duizenden iconen vernielden.
+-->
+
+---
+layout: begrip
+---
+
+## Wat je níét ziet
+
+<v-clicks>
+
+- een landschap
+- een gedekte tafel
+- een oorlog
+- een boer op het veld
+
+</v-clicks>
+
+<!--
+Vraag het eerst zonder te klikken: wat zie je níét op de Pantocrator? Laat
+ze opsommen, en klik dan pas, één regel per keer. Wat ze al noemden, vink je
+af.
+
+Die wereld bestond: de markten, de oogsten, de schepen van diezelfde
+eeuwen. Ze was alleen geen onderwerp. Zeg niet waarom: dat vraagt de
+stemming hierna.
 -->
 
 ---
@@ -277,6 +374,23 @@ Florence, rond 1485 · Rome, 1514
 
 <!--
 Derde beweging, rang 2. Eén trede lager: de kop is al kleiner.
+-->
+
+---
+layout: begrip
+label: Italië · eind 15e eeuw
+---
+
+## *Renaissance*
+
+de antieke goden mogen terug
+
+<!--
+Het woord voor wat er nu komt. Aan het einde van de vijftiende eeuw wordt in
+Italië iets opnieuw mogelijk wat lang ondenkbaar was: de goden van de
+oudheid mogen weer op het doek.
+
+Zeg nog niet welke god: dat toont de volgende slide.
 -->
 
 ---
@@ -327,7 +441,8 @@ Juist: een rijke familie, de Medici. Zeg het met de nuance van de Uffizi: zeer
 waarschijnlijk een lid van de familie, maar er is niets over opgeschreven
 vóór 1550. Dan beschrijft Vasari het in de Medici-villa van Castello.
 
-Hou het bord bij: wie betaalt, per werk. Dat lijstje groeit de hele les.
+Wie betaalt, vraagt de les nog vier keer. Na Rivera staan ze alle vijf op
+één slide.
 -->
 
 ---
@@ -346,6 +461,30 @@ Onthoud die zin; hij komt aan het eind van de les terug.
 
 Geen stemming hier: wie dit portret betaalde, zegt geen bron. Het doek bleef
 wel bij Castiglione en zijn familie.
+-->
+
+---
+layout: begrip
+---
+
+## De mens telt
+
+<v-clicks>
+
+- lichaam
+- kennis
+- status
+- verbeelding
+
+</v-clicks>
+
+<!--
+Venus en Castiglione samen: wat is er verschoven? Niet alleen God of het
+hiernamaals telt, ook de mens.
+
+Klik één woord per keer en laat de klas zeggen bij welk van de twee werken
+het hoort, voor je verder klikt. Er is geen fout antwoord: een woord mag bij
+allebei.
 -->
 
 ---
@@ -409,8 +548,7 @@ Wie betaalt verandert, dus verandert waarvoor betaald wordt.
 Juist: een koopman. Niet langer kerk of vorst, maar een burger in Amsterdam of
 Haarlem die boven zijn eettafel iets wil zien dat bij zijn eigen wereld past.
 
-Als wie betaalt verandert, verandert ook waarvoor betaald wordt. Zet het op
-het bord, naast de Medici.
+Als wie betaalt verandert, verandert ook waarvoor betaald wordt.
 -->
 
 ---
@@ -438,11 +576,54 @@ backgroundSize: contain
 Pieter Claesz, Vanitas-stilleven, 1630. Een schedel, een omgevallen glas, een
 oud boek, een pas gedoofde lamp. Geen mens te zien.
 
-Laat ze de voorwerpen opsommen en vraag wat ze samen zeggen: de tijd die
-verstrijkt. Dit is misschien het meest radicale moment van de trap: een
-schilderij met alleen dingen.
+Laat ze de voorwerpen opsommen en vraag wat ze samen zeggen. Laat de klas
+het antwoord vinden; het woord ervoor staat op de volgende slide. Dit is
+misschien het meest radicale moment van de trap: een schilderij met alleen
+dingen.
 
 Wie zette de schedel bij de eerste stemming bovenaan? Waarschijnlijk niemand.
+-->
+
+---
+layout: begrip
+---
+
+## *vanitas*
+
+de tijd die verstrijkt
+
+<!--
+Het woord voor wat de klas bij Claesz zelf vond. De schedel, het omgevallen
+glas, het oude boek, de pas gedoofde lamp: voorwerpen die in stilte over de
+tijd praten.
+
+Geef het woord pas als iemand "de tijd" of "vergankelijkheid" gezegd heeft.
+-->
+
+---
+layout: begrip
+---
+
+## Achtergrond wordt onderwerp
+
+<v-clicks>
+
+- *landschap* · Ruisdael
+- *genrestuk* · Vermeer
+- *stilleven* · Claesz
+
+</v-clicks>
+
+<!--
+Wat tot dan alleen achtergrond was, een rivier, een tafel, een kerkje in de
+verte, wordt het hele schilderij.
+
+Laat de klas bij elke klik eerst het werk noemen dat erbij hoort, dan pas
+zie je of ze gelijk hadden.
+
+Dit zijn de onderste drie treden van de academie van het begin (dia 4):
+genrestuk, landschap, stilleven. Hier krijgt elk ervan een eigen
+schilderij.
 -->
 
 ---
@@ -455,9 +636,32 @@ rang: 4
 Madrid, 1814 · Parijs, 1850 · New York, 1934
 
 <!--
-Vijfde beweging, rang 4, de onderste trede. Het historiestuk toonde helden uit
-de oudheid of bijbelse veldslagen: dat was de "historie" van de academie, bij
-het begin. Hier wordt de actualiteit onderwerp.
+Vijfde beweging, rang 4, de onderste trede. Hier wordt de actualiteit
+onderwerp.
+-->
+
+---
+layout: begrip
+---
+
+## *historiestuk*
+
+oudheid, Bijbel, mythe: helden op groot formaat
+
+<v-click>
+
+*tot Goya: de actualiteit*
+
+</v-click>
+
+<!--
+De bovenste trede van de academie van het begin, met haar naam. Tot ver in
+de achttiende eeuw was er maar één soort historiestuk: helden uit de oudheid
+die deugden tonen, of bijbelse veldslagen op groot formaat. Dat was de
+"historie" van de academie.
+
+[click] Tot Goya. Bij hem wordt de actualiteit onderwerp. Klik door naar het
+schilderij en zeg niet meer: wat er te zien is, vindt de klas zelf.
 -->
 
 ---
@@ -509,7 +713,7 @@ Juist: de staat. De net aangetreden Spaanse regering. De Spaanse staat betaalt
 een schilder om de bezetter van zes jaar eerder, Napoleon, voor altijd aan de
 schandpaal te nagelen.
 
-Goya kon dit schilderen omdat het regime gewisseld was. Bord bijwerken.
+Goya kon dit schilderen omdat het regime gewisseld was.
 -->
 
 ---
@@ -561,7 +765,24 @@ Op het Salon van 1850–51 vond de kritiek het een doek onwaardig.
 <!--
 Juist: niemand. Courbet schilderde het zonder opdrachtgever, voor niemand in
 het bijzonder. Daarom kon hij het onderwerp kiezen dat niemand besteld zou
-hebben. Bord bijwerken.
+hebben.
+-->
+
+---
+layout: begrip
+---
+
+## *realisme*
+
+werk en armoede als onderwerp
+
+<!--
+Het woord bij Courbet. Twee mannen die stenen breken: geen heldhaftigheid,
+geen verheven titel, alleen werk. Armoede als onderwerp, geschilderd voor
+niemand in het bijzonder.
+
+Leg de lijn naar Vermeer: daar kreeg het werk al een schilderij, maar in het
+licht van een Madonna. Hier niet.
 -->
 
 ---
@@ -590,12 +811,41 @@ opdrachtgever en onderwerp stonden lijnrecht tegenover elkaar.
 
 <!--
 Nelson Rockefeller bestelde het fresco: bij de zes opties van daarnet is dat
-een rijke familie. Zet het op het bord; het lijstje is nu volledig.
+een rijke familie.
 
-Lees het af: Goya kon zijn schilderij maken omdat het regime gewisseld was.
-Courbet kon het door geen opdrachtgever te nemen. Rivera kon het niet
+Het hele lijstje staat op de volgende slide.
+-->
+
+---
+layout: begrip
+---
+
+## Wie betaalde?
+
+- *De geboorte van Venus* · een rijke familie
+- *Gezicht op Haarlem* · een koopman
+- *De 3 mei* · de staat
+- *De steenbrekers* · niemand
+- *Man at the Crossroads* · Rockefeller
+
+<v-click>
+
+*Wat mag onderwerp zijn? Wat de besteller toestaat.*
+
+</v-click>
+
+<!--
+Het lijstje dat de les opbouwde, nu volledig. Lees het hardop af, werk per
+werk.
+
+Dan het patroon. Goya kon zijn schilderij maken omdat het regime gewisseld
+was. Courbet kon het door geen opdrachtgever te nemen. Rivera kon het niet
 behouden, omdat zijn opdrachtgever en zijn onderwerp lijnrecht tegenover
 elkaar stonden.
+
+[click] De vraag van het begin, met het antwoord van deze beweging: alleen
+wat de besteller toestaat. Laat het even staan. De volgende beweging breekt
+de trap.
 -->
 
 ---
@@ -622,10 +872,10 @@ Kazimir Malevich, Zwart Vierkant, 1915. Een zwart vierkant op een wit veld.
 Niets meer.
 
 Laat het even staan, zonder iets te zeggen. Vraag dan: wat is hier het
-onderwerp? Na duizend jaar uitbreiding van wat onderwerp kon zijn, weigert het
-schilderij iets af te beelden.
+onderwerp?
 
-Laat die vraag open. De stemming volgt nu: waar zou je dit ophangen?
+Laat die vraag open; na de stemming krijgt het antwoord een naam. De stemming
+volgt nu: waar zou je dit ophangen?
 -->
 
 ---
@@ -674,6 +924,24 @@ via Wikimedia Commons (0.10_Exhibition.jpg).
 -->
 
 ---
+layout: begrip
+label: 0,10 · Petrograd · december 1915
+---
+
+## *anti-onderwerp*
+
+het onderwerp is dat er geen onderwerp meer is
+
+<!--
+Het antwoord op de vraag die je bij het Zwart Vierkant openliet. Na duizend
+jaar uitbreiding van wat onderwerp kon zijn, weigert het schilderij iets af
+te beelden. Geen polder, geen heilige, geen burger, geen executie.
+
+Malevich zelf noemde zijn richting suprematisme. Dat woord staat bewust niet
+op de slide: noem het als iemand ernaar vraagt, en hou het daarbij.
+-->
+
+---
 layout: image
 image: /cursus-esthetica/images/onderwerpen-en-themas/kandinsky-compositie-viii.jpg
 backgroundSize: contain
@@ -683,9 +951,25 @@ backgroundSize: contain
 Kandinsky, Compositie VIII, 1923, in het Bauhaus van Weimar. Cirkels,
 driehoeken, lijnen die door elkaar zwieren.
 
-Kandinsky vergeleek schilderen graag met muziek: ritme, klank, accenten. Laat
-ze één vorm kiezen en zeggen welk geluid die maakt. Geen ding meer, alleen
-energie en spanning.
+Laat ze één vorm kiezen en zeggen welk geluid die maakt. Geen ding meer,
+alleen energie en spanning. Waarom je naar een geluid vraagt, staat op de
+volgende slide.
+-->
+
+---
+layout: begrip
+---
+
+## *abstractie*
+
+schilderen als muziek: ritme, klank, accent
+
+<!--
+Kandinsky vergeleek schilderen graag met muziek: ritme, klank, accenten. Hij
+wilde dat het oog hetzelfde zou voelen als het oor bij een symfonie.
+
+Wijs terug naar de geluiden die de klas net bij de vormen bedacht: dat is de
+vergelijking die hij zelf maakte.
 -->
 
 ---
@@ -749,6 +1033,34 @@ Vraag: wie had er op straat aangesproken kunnen worden? Jij.
 -->
 
 ---
+layout: begrip
+label: Kehinde Wiley
+---
+
+<v-clicks>
+
+- *ruiterportret* · David 1800 · Wiley 2005
+- *street casting* · het model komt van de straat
+- *staatsportret* · Obama, 2018
+
+</v-clicks>
+
+<!--
+Drie woorden voor de twee Wileys, één per klik. Laat de klas bij elk woord
+eerst zeggen bij welk werk het hoort.
+
+[click] Het ruiterportret: het genre van koningen en veldheren. Wiley neemt
+het formaat en de pose over, niet de ruiter.
+
+[click] Street casting: het model komt van de straat en kiest zelf de pose.
+Hoe Wiley dat doet, vertelde je bij de vergelijking.
+
+[click] Het staatsportret: het officiële portret van een president, in de
+National Portrait Gallery. Dezelfde schilder, dezelfde verf, hetzelfde
+formaat, voor de man op straat en voor de president.
+-->
+
+---
 layout: compare
 left: /cursus-esthetica/images/onderwerpen-en-themas/banksy-royal-courts.jpg
 right: /cursus-esthetica/images/onderwerpen-en-themas/banksy-removal.jpg
@@ -764,6 +1076,25 @@ Binnen enkele uren hangt er zwart plastic voor. Rechts: twee dagen later wordt
 de muur schoongemaakt.
 
 Hou het bij het werk en de muur, niet bij de zaak zelf.
+-->
+
+---
+layout: begrip
+---
+
+## *street art*
+
+op straat, op een muur die niet van de maker is
+
+<!--
+Het genre van wat ze net zagen: Banksy hoort bij street art. Het werk staat
+op straat, op een muur van iemand anders.
+
+Laat de regel staan en beantwoord niet wat eruit volgt: wat mag wie de muur
+bezit met het werk doen? Dat is de stelling straks.
+
+Het onderwerp komt terug in het hoofdstuk over graffiti en street art, later
+in de cursus. Hou het hier bij deze ene muur.
 -->
 
 ---
@@ -880,9 +1211,28 @@ Wooclap: open hem kort opnieuw, of lees de top drie van het bord. Bij de gsm
 staat de rangorde meestal op zijn kop: het portret (de selfie) en het
 stilleven (het eten) bovenaan, het historiestuk nergens.
 
-Slot: wat verdient een schilderij? Bijna alles. Een polder, een dienstmeid,
-een zwart vierkant, een voorbijganger op het paard van Napoleon, een rechter
-met een hamer. Wat moeilijker is: het beeld laten staan.
+Het slot staat op de volgende slide.
+-->
+
+---
+layout: begrip
+---
+
+## Wat verdient een schilderij?<br>Bijna alles.
+
+<v-click>
+
+*Wat moeilijker is: het beeld laten staan.*
+
+</v-click>
+
+<!--
+De vraag van de titel, nu met het antwoord van de les: bijna alles. Een
+polder, een dienstmeid, een zwart vierkant, een voorbijganger op het paard
+van Napoleon, een rechter met een hamer.
+
+[click] Wat moeilijker is: het beeld laten staan. Zeg er niets meer bij.
+Rivera en Banksy staan de klas nog voor ogen.
 -->
 
 ---
