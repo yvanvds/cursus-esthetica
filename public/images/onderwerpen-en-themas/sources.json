@@ -33,6 +33,14 @@
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg",
       "downloaded": "2026-05-10T15:07:16Z"
     },
+    "david-bonaparte-malmaison.jpg": {
+      "description": "Jacques-Louis David — Bonaparte franchissant le Grand-Saint-Bernard (eerste versie, Château de Malmaison, 1801)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-11-30T13:58:22Z"
+    },
     "goya-3-mei.jpg": {
       "description": "Francisco Goya — El 3 de mayo de 1808 en Madrid (Prado, 1814)",
       "source": "Wikimedia Commons",
@@ -97,14 +105,6 @@
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Jacob_van_Ruisdael_-_View_of_Haarlem_with_Bleaching_Grounds_-_155_-_Mauritshuis.jpg",
       "downloaded": "2026-05-10T15:06:38Z"
     },
-    "teamlab-borderless.jpg": {
-      "description": "teamLab — Borderless (Azabudai Hills Tokio, 2024)",
-      "source": "Wikimedia Commons",
-      "license": "Public domain",
-      "page_url": "https://commons.wikimedia.org/wiki/File:TeamLab_Borderless_Azabudai_Hills.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/TeamLab_Borderless_Azabudai_Hills.jpg",
-      "downloaded": "2026-05-10T15:33:13Z"
-    },
     "vermeer-melkmeisje.jpg": {
       "description": "Vermeer — Het Melkmeisje (Rijksmuseum, ca. 1658)",
       "source": "Wikimedia Commons",
@@ -112,6 +112,22 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg",
       "downloaded": "2026-05-10T15:06:31Z"
+    },
+    "wiley-napoleon.jpg": {
+      "description": "Kehinde Wiley — Napoleon Leading the Army over the Alps (Brooklyn Museum, 2005), met lijst",
+      "source": "Brooklyn Museum",
+      "license": "In Copyright",
+      "page_url": "https://www.brooklynmuseum.org/objects/169803",
+      "file_url": "https://d1lfxha3ugu3d4.cloudfront.net/images/opencollection/objects/size4/2015.53_framed_PS2.jpg",
+      "downloaded": "2026-11-30T13:58:22Z"
+    },
+    "wiley-obama.jpg": {
+      "description": "Kehinde Wiley — Barack Obama (National Portrait Gallery, 2018), persbeeld NPG",
+      "source": "Colossal (persbeeld National Portrait Gallery)",
+      "license": "In Copyright",
+      "page_url": "https://www.thisiscolossal.com/2018/02/official-portraits-barack-and-michelle-obama/",
+      "file_url": "https://www.thisiscolossal.com/wp-content/uploads/2018/02/PA_NPG_18_55-Obama-R-1-1397x2048.jpg",
+      "downloaded": "2026-11-30T13:58:23Z"
     }
   }
 }
