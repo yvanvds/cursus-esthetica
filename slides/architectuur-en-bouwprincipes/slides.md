@@ -1467,7 +1467,7 @@ layout: end
 
 # Volgende keer
 
-Leonardo da Vinci
+Wat zie je pas als je het tekent?
 
 <!--
 Volgende les: Leonardo da Vinci. Vandaag deelden architecten en ingenieurs het
