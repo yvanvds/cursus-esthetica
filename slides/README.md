@@ -11,7 +11,8 @@ slides/
   theme/
     manifest/  contrapunctus/  aigles/           # één Slidev-thema per hoofdstuk
     oculus/    penumbra/       pagina37/
-    legering/  chronofoto/
+    legering/  chronofoto/     rangorde/
+    kettinglijn/
     layouts-base/                        # gedeeld addon met extra layouts
   <theme-id>/slides.md            # één map per deck
   build-all.mjs                   # bouwt alle decks naar dist/slides/<id>/
