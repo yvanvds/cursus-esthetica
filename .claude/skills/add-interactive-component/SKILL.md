@@ -61,6 +61,17 @@ src/components/interactive/
   <ComponentName>.module.css
 ```
 
+### Component that also runs in a slide deck
+
+The site uses React, the decks use Vue. A model that has to work in both is written once, without a framework, in `src/lib/models/<name>-model.ts` (#192):
+
+- `<name>Markup()` returns the initial state as HTML, so the site renders it on the server.
+- `monteer<Name>(root, opties)` attaches the behaviour and returns a cleanup function. Decks pass `{ inDeck: true }`, so arrow keys and the clicker keep working.
+- Styles go in `src/lib/models/modellen.css`, with `mdl-` classes and only tokens that both sides define.
+- The `.tsx` in the chapter folder is a thin layer around it (see `Kettingmodel.tsx`); the deck has an equally thin Vue layer.
+
+Use this only when a deck really needs the component.
+
 ## The Astro wrapper (`<ComponentName>.astro`)
 
 Keep it minimal. The wrapper exists to load the React island with the correct hydration directive.
