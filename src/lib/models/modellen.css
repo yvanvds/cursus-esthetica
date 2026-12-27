@@ -56,6 +56,28 @@
 .mdl .mdl-zak { fill: var(--color-surface); stroke: var(--color-text); stroke-width: 1.5; }
 .mdl .mdl-zakje:hover .mdl-zak { fill: var(--color-accent-soft); }
 
+/* ── De parametrische toren ─────────────────────────────────────────── */
+.mdl .mdl-toren { max-height: 26rem; }
+.mdl .mdl-verdiepingen path {
+  fill: var(--color-surface);
+  fill-opacity: 0.6;
+  stroke: var(--color-accent);
+  stroke-width: 1.3;
+  stroke-linejoin: round;
+}
+.mdl .mdl-regelaar {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr) 3rem;
+  align-items: center;
+  gap: var(--space-xs);
+  padding-block: 0.35rem;
+  font-size: var(--step-0);
+  color: var(--color-text-muted);
+}
+.mdl .mdl-regelaar input { width: 100%; margin: 0; accent-color: var(--color-accent); cursor: pointer; }
+.mdl .mdl-regelaar output { font-family: var(--font-mono); font-size: var(--step--1); text-align: right; color: var(--color-text); }
+.mdl .mdl-bediening .mdl-status { margin-top: var(--space-sm); }
+
 /* In een smalle kolom loopt de statusregel over drie regels; hou de plaats
    vrij, anders springen de knoppen. */
 @media (max-width: 75rem) {
@@ -65,5 +87,5 @@
   .mdl .mdl-om, .mdl .mdl-lijn { transition: none; }
 }
 @media print {
-  .mdl .mdl-knoppen, .mdl .mdl-status { display: none; }
+  .mdl .mdl-knoppen, .mdl .mdl-status, .mdl .mdl-bediening { display: none; }
 }
