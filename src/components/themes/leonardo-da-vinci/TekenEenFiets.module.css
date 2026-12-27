@@ -1,0 +1,229 @@
+/* Teken een fiets (#199). Een licht blad op de donkere pagina, met de rook van
+   het hoofdstuk als klok. `--font-notitie` komt uit leonardo-da-vinci.css. */
+.root {
+  --inkt: var(--color-bg);
+  --papier: var(--color-text);
+  /* De accent, donker genoeg om op papier te lezen. */
+  --accent-inkt: color-mix(in srgb, var(--color-accent) 62%, var(--color-bg));
+
+  /* Naast de zwevende notitie van Leonardo zou het blad smal worden. */
+  clear: both;
+  margin-block: var(--space-lg);
+  font-family: var(--font-sans);
+  scroll-margin-top: var(--space-xl);
+}
+
+.titel {
+  margin: 0 0 var(--space-sm);
+  font-family: var(--font-serif);
+  font-size: var(--step-2);
+  line-height: 1.25;
+  color: var(--color-text);
+}
+.titel:focus { outline: none; }
+
+.blad {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 800 / 520;
+  background: var(--papier);
+  border-radius: var(--radius);
+}
+
+.leeg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  padding: var(--space-sm);
+}
+
+.spiegel {
+  margin: 0;
+  font-family: var(--font-notitie);
+  font-style: italic;
+  font-size: var(--step-3);
+  line-height: 1.2;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--accent-inkt);
+  transform: rotateY(180deg);
+  transition: transform 700ms ease;
+}
+.leeg:focus-within .spiegel { transform: none; }
+@media (hover: hover) {
+  .leeg:hover .spiegel { transform: none; }
+}
+
+.vlak {
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.potlood path {
+  fill: none;
+  stroke: var(--inkt);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ── De klok ─────────────────────────────────────────────────────── */
+.rook {
+  height: 0.9rem;
+  margin-top: var(--space-xs);
+  background:
+    radial-gradient(ellipse 34% 46% at 34% 50%, var(--color-accent), transparent),
+    radial-gradient(ellipse 46% 34% at 56% 56%, var(--color-accent), transparent);
+  filter: blur(4px);
+  transform-origin: 0 50%;
+  transition: transform 1s linear;
+}
+
+.balk {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+}
+.tijd {
+  margin-right: auto;
+  font-family: var(--font-serif);
+  font-size: var(--step-4);
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-accent);
+}
+
+/* ── Knoppen ─────────────────────────────────────────────────────── */
+.knop, .knopStil, .keuze {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius);
+  background: var(--color-accent);
+  color: var(--color-bg);
+  font: 600 var(--step-0) / 1.2 var(--font-sans);
+  cursor: pointer;
+}
+.knopStil, .keuze {
+  border-color: var(--color-border);
+  background: transparent;
+  color: var(--color-text);
+  font-weight: 400;
+}
+.leeg .knop {
+  border-color: var(--accent-inkt);
+  background: var(--accent-inkt);
+  color: var(--papier);
+}
+.knop:hover { filter: brightness(1.12); }
+.knopStil:hover:enabled, .keuze:hover { border-color: var(--color-accent); }
+.knopStil:disabled { color: var(--color-text-quiet); cursor: default; }
+.keuze { min-width: 3.5rem; padding-inline: 0.8rem; }
+.keuze[aria-pressed='true'] { border-color: var(--color-accent); background: var(--color-accent-soft); color: var(--color-accent); }
+
+.link {
+  padding: 0.35rem 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+.root :is(button, input):focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+.leeg .knop:focus-visible { outline-color: var(--accent-inkt); }
+
+.klein { margin: var(--space-sm) 0 var(--space-xs); font-size: var(--step-0); line-height: 1.5; color: var(--color-text-dim); }
+
+/* ── In woorden ──────────────────────────────────────────────────── */
+.vragen { display: grid; gap: var(--space-md); justify-items: start; }
+.vragen fieldset { margin: 0; padding: 0; border: 0; }
+.vragen legend { margin-bottom: var(--space-xs); padding: 0; font-weight: 600; color: var(--color-text); }
+.vragen label { display: flex; align-items: center; gap: 0.7rem; min-height: 2.75rem; color: var(--color-text-muted); cursor: pointer; }
+.vragen input { width: 1.15rem; height: 1.15rem; margin: 0; accent-color: var(--color-accent); }
+
+/* ── Naast elkaar ────────────────────────────────────────────────── */
+.paar { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md); }
+.enkel { max-width: 32rem; }
+.figuur { margin: 0; }
+/* Niet onder de vaste kop van de site als `toon` erheen scrolt. */
+.anker { scroll-margin-block: var(--space-xl); }
+.figuur figcaption {
+  margin-top: 0.35rem;
+  font-family: var(--font-notitie);
+  font-style: italic;
+  font-size: var(--step-2);
+  line-height: 1.2;
+  color: var(--color-accent);
+}
+
+.rest *, .deel * { fill: none; stroke: var(--inkt); stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; transition: stroke 200ms, opacity 200ms; }
+.rest .band { stroke-width: 7; }
+.rest .spaak { stroke-width: 1.5; opacity: 0.45; }
+.rest .dik { stroke-width: 15; }
+.deel * { stroke: var(--accent-inkt); }
+.gedimd .rest, .gedimd .deel { opacity: 0.28; }
+.gedimd .deelActief { opacity: 1; }
+.deelActief * { stroke-width: 13; }
+.nummer circle { fill: var(--accent-inkt); }
+.nummer text { fill: var(--papier); font: 600 24px var(--font-sans); text-anchor: middle; dominant-baseline: central; }
+.gedimd .nummer { opacity: 0.35; }
+.gedimd .nummerActief { opacity: 1; }
+
+.punten { margin: var(--space-md) 0 0; padding: 0; list-style: none; counter-reset: punt; }
+.punten > li {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.4rem var(--space-sm);
+  align-items: center;
+  margin: 0;
+  padding: var(--space-sm) 0 var(--space-sm) 2.4rem;
+  counter-increment: punt;
+}
+.punten > li::before {
+  content: counter(punt);
+  position: absolute;
+  left: 0;
+  top: 1.15rem;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: var(--color-surface);
+  color: var(--color-accent);
+  font-weight: 600;
+  line-height: 1.6rem;
+  text-align: center;
+}
+.punten > .puntActief::before { background: var(--color-accent); color: var(--color-bg); }
+.punt { margin: 0; color: var(--color-text); line-height: 1.4; }
+.janee { display: flex; gap: var(--space-xs); }
+.antwoord, .antwoordFout, .uitleg { grid-column: 1 / -1; margin: 0; font-size: var(--step-0); line-height: 1.5; color: var(--color-text-muted); }
+.antwoord { color: var(--color-accent); }
+.uitleg .link { padding: 0; }
+
+.slot { text-wrap: balance; margin: var(--space-xs) 0 var(--space-md); font-family: var(--font-serif); font-size: var(--step-1); line-height: 1.4; color: var(--color-text); }
+.slot:empty { margin: 0 0 var(--space-xs); }
+
+.verborgen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+@media (max-width: 40rem) {
+  .paar { grid-template-columns: 1fr; }
+  .spiegel { font-size: var(--step-2); }
+  .potlood path { stroke-width: 8; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spiegel, .rook { transition: none; }
+}
+@media print {
+  .root { display: none; }
+}
