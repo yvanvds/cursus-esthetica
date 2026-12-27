@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "images": {
+    "botticelli-1.jpg": {
+      "description": "Sandro Botticelli — ideaalportret van een dame, ca. 1480",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_(Portrait_of_Simonetta_Vespucci_as_Nymph)_-_Google_Art_Project.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_%28Portrait_of_Simonetta_Vespucci_as_Nymph%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:48:37Z"
+    },
+    "botticelli-2.jpg": {
+      "description": "Sandro Botticelli — ideaalportret van een dame, uitsnede van de mond",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_(Portrait_of_Simonetta_Vespucci_as_Nymph)_-_Google_Art_Project.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Sandro_Botticelli_-_Idealized_Portrait_of_a_Lady_%28Portrait_of_Simonetta_Vespucci_as_Nymph%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:53:55Z"
+    },
+    "coitus-1.jpg": {
+      "description": "Leonardo da Vinci — doorsnede van een vrijend paar, ca. 1490-92",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Coition_of_a_Hemisected_Man_and_Woman_Luc_Viatour.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Da_Vinci_Coition_of_a_Hemisected_Man_and_Woman_Luc_Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:32:28Z"
+    },
+    "durer-neushoorn.jpg": {
+      "description": "Albrecht Dürer — Rhinocerus, 1515",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer%27s_Rhinoceros,_1515.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/D%C3%BCrer%27s_Rhinoceros%2C_1515.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:30:48Z"
+    },
+    "fasciculo-1.jpg": {
+      "description": "Anatomische les, Fasciculo di medicina, Venetië 1493/94",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Woodcut_of_anatomical_dissection._Wellcome_M0011499.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Woodcut_of_anatomical_dissection._Wellcome_M0011499.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:31:26Z"
+    },
+    "fiets-1.jpg": {
+      "description": "De fiets in de Codex Atlanticus, f. 133v",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Leonardo_Folio_133v_Bicycle.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Leonardo_Folio_133v_Bicycle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:33:26Z"
+    },
+    "foetus-1.jpg": {
+      "description": "Leonardo da Vinci — foetus in de baarmoeder, ca. 1511",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Studies_of_the_foetus_in_the_womb.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Leonardo_da_Vinci_-_Studies_of_the_foetus_in_the_womb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:32:10Z"
+    },
+    "galilei-1.jpg": {
+      "description": "Galileo Galilei — tekeningen van de maan, 1609",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei,_Disegni_originali_delle_Lune,_1609,_Biblioteca_Nazionale_Centrale,_Firenze.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Galileo_Galilei%2C_Disegni_originali_delle_Lune%2C_1609%2C_Biblioteca_Nazionale_Centrale%2C_Firenze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:52:55Z"
+    },
+    "goodsell-1.jpg": {
+      "description": "David S. Goodsell — SARS-CoV-2 and Neutralizing Antibodies, 2020",
+      "source": "pdb101.rcsb.org",
+      "license": "CC BY 4.0",
+      "page_url": "https://pdb101.rcsb.org/sci-art/goodsell-gallery/sars-cov-2-and-neutralizing-antibodies",
+      "file_url": "https://cdn.rcsb.org/pdb101/goodsell/tif/sars-cov-2-and-neutralizing-antibodies.tif",
+      "downloaded": "2026-12-27T14:35:30Z"
+    },
+    "harriot-1.jpg": {
+      "description": "Thomas Harriot — de maan, 26 juli 1609",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Lune_Grand_Palais_-_La_Lune_observ%C3%A9e_%C3%A0_la_lunette_-_Thomas_Harriot.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Lune_Grand_Palais_-_La_Lune_observ%C3%A9e_%C3%A0_la_lunette_-_Thomas_Harriot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:33:52Z"
+    },
+    "harriot-2.jpg": {
+      "description": "Thomas Harriot — kaart van de volle maan",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Harriot_Lunar_Map.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Harriot_Lunar_Map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:52:37Z"
+    },
+    "hart-1.jpg": {
+      "description": "Leonardo da Vinci — de aortaklep, ca. 1512-13",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_919082,_The_aortic_valve_c.1512-13.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Leonardo_da_Vinci_-_RCIN_919082%2C_The_aortic_valve_c.1512-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:32:38Z"
+    },
+    "honderdjarige-1.jpg": {
+      "description": "Leonardo da Vinci — notities over de dood van een honderdjarige, ca. 1508",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_919027,_Verso_Notes_on_the_death_of_a_centenarian_c.1508.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Leonardo_da_Vinci_-_RCIN_919027%2C_Verso_Notes_on_the_death_of_a_centenarian_c.1508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:31:37Z"
+    },
+    "monalisa-mond.jpg": {
+      "description": "Leonardo da Vinci — Mona Lisa, uitsnede van de mond",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:53:55Z"
+    },
+    "neushoorn-foto.jpg": {
+      "description": "Indische neushoorn, Kaziranga, 2006",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Rhinoceros_unicornis,_Kaziranga_(2006).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Rhinoceros_unicornis%2C_Kaziranga_%282006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:31:02Z"
+    },
+    "schouder-1.jpg": {
+      "description": "Leonardo da Vinci — spieren van de schouder, ca. 1510-11",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_919003,_Verso_The_muscles_of_the_shoulder_c.1510-11.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Leonardo_da_Vinci_-_RCIN_919003%2C_Verso_The_muscles_of_the_shoulder_c.1510-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:31:48Z"
+    },
+    "schouder-2.jpg": {
+      "description": "Leonardo da Vinci — spieren van schouder en arm, ca. 1510-11",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_919013,_Recto_The_muscles_of_the_shoulder_and_arm.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Leonardo_da_Vinci_-_RCIN_919013%2C_Recto_The_muscles_of_the_shoulder_and_arm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:31:56Z"
+    },
+    "velocipedia-1.jpg": {
+      "description": "Gianluca Gimini — Velocipedia",
+      "source": "www.booooooom.com",
+      "license": "In Copyright",
+      "page_url": "https://www.booooooom.com/2016/05/09/bicycles-built-based-on-peoples-attempts-to-draw-them-from-memory/",
+      "file_url": "https://cdn.booooooom.com/wp-content/uploads/2016/05/Velocipedia1.jpg",
+      "downloaded": "2026-12-27T14:36:24Z"
+    },
+    "velocipedia-10.jpg": {
+      "description": "Gianluca Gimini — Velocipedia",
+      "source": "www.booooooom.com",
+      "license": "In Copyright",
+      "page_url": "https://www.booooooom.com/2016/05/09/bicycles-built-based-on-peoples-attempts-to-draw-them-from-memory/",
+      "file_url": "https://cdn.booooooom.com/wp-content/uploads/2016/05/Velocipedia10.jpg",
+      "downloaded": "2026-12-27T14:36:45Z"
+    },
+    "velocipedia-11.jpg": {
+      "description": "Gianluca Gimini — Velocipedia",
+      "source": "www.booooooom.com",
+      "license": "In Copyright",
+      "page_url": "https://www.booooooom.com/2016/05/09/bicycles-built-based-on-peoples-attempts-to-draw-them-from-memory/",
+      "file_url": "https://cdn.booooooom.com/wp-content/uploads/2016/05/Velocipedia11.jpg",
+      "downloaded": "2026-12-27T14:36:55Z"
+    },
+    "velocipedia-12.jpg": {
+      "description": "Gianluca Gimini — Velocipedia",
+      "source": "www.booooooom.com",
+      "license": "In Copyright",
+      "page_url": "https://www.booooooom.com/2016/05/09/bicycles-built-based-on-peoples-attempts-to-draw-them-from-memory/",
+      "file_url": "https://cdn.booooooom.com/wp-content/uploads/2016/05/Velocipedia12.jpg",
+      "downloaded": "2026-12-27T14:37:00Z"
+    },
+    "velocipedia-13.jpg": {
+      "description": "Gianluca Gimini — Velocipedia",
+      "source": "www.booooooom.com",
+      "license": "In Copyright",
+      "page_url": "https://www.booooooom.com/2016/05/09/bicycles-built-based-on-peoples-attempts-to-draw-them-from-memory/",
+      "file_url": "https://cdn.booooooom.com/wp-content/uploads/2016/05/Velocipedia13.jpg",
+      "downloaded": "2026-12-27T14:37:05Z"
+    },
+    "velocipedia-8.jpg": {
+      "description": "Gianluca Gimini — Velocipedia",
+      "source": "www.booooooom.com",
+      "license": "In Copyright",
+      "page_url": "https://www.booooooom.com/2016/05/09/bicycles-built-based-on-peoples-attempts-to-draw-them-from-memory/",
+      "file_url": "https://cdn.booooooom.com/wp-content/uploads/2016/05/Velocipedia8.jpg",
+      "downloaded": "2026-12-27T14:36:34Z"
+    },
+    "vesalius-1.jpg": {
+      "description": "Andreas Vesalius — vierde spierman, De humani corporis fabrica, 1543",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Fourth_muscle_man,_by_Vesalius._Wellcome_L0001647.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Fourth_muscle_man%2C_by_Vesalius._Wellcome_L0001647.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:33:41Z"
+    },
+    "vitruvius-1.jpg": {
+      "description": "Leonardo da Vinci — Vitruviusman, ca. 1490",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Da_Vinci_Vitruve_Luc_Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:48:17Z"
+    },
+    "vliegmachine-1.jpg": {
+      "description": "Leonardo da Vinci — ontwerp met slaande vleugels",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ailes_battantes_Luc_Viatour.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ailes_battantes_Luc_Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:33:24Z"
+    },
+    "water-1.jpg": {
+      "description": "Leonardo da Vinci — waterstudies, ca. 1510-12",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_912660,_v,_Studies_of_water_c.1510-12.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Leonardo_da_Vinci_-_RCIN_912660%2C_v%2C_Studies_of_water_c.1510-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloaded": "2026-12-27T14:33:19Z"
+    }
+  }
+}
