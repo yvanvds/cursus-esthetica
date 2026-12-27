@@ -1,0 +1,91 @@
+/* De interactieve modellen (src/lib/models), op de site en in de slidedecks.
+   Alleen tokens die beide kennen: de kleur komt van de pagina of het deck.
+   Gewone klassen met `mdl-` ervoor in plaats van CSS Modules, omdat dezelfde
+   markup in React én in Vue gebruikt wordt. */
+
+.mdl { font-family: var(--font-sans); color: var(--color-text); }
+.mdl .mdl-tekening { display: block; width: 100%; height: auto; overflow: visible; }
+
+.mdl .mdl-status {
+  margin: var(--space-xs) 0 var(--space-sm);
+  min-height: 3em;
+  max-width: none;
+  font-size: var(--step-0);
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+.mdl .mdl-knoppen { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.mdl .mdl-knoppen button {
+  padding: 0.55rem 0.9rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  line-height: 1.3;
+  color: var(--color-text);
+  background: transparent;
+  border: 1px solid var(--color-accent);
+  border-radius: 0;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+.mdl .mdl-knoppen button:hover { background: var(--color-accent-soft); }
+.mdl :focus-visible { outline: 2px solid var(--color-text); outline-offset: 3px; }
+
+/* ── Het kettingmodel ───────────────────────────────────────────────── */
+.mdl .mdl-om {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+  transition: transform 1.2s cubic-bezier(0.6, 0, 0.2, 1);
+}
+.mdl .mdl-omgeklapt .mdl-om { transform: scaleY(-1); }
+.mdl .mdl-lijn {
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  transition: stroke-width 0.6s ease 0.8s;
+}
+.mdl .mdl-omgeklapt .mdl-lijn { stroke-width: 8; }
+.mdl .mdl-haak, .mdl .mdl-knoop { fill: var(--color-accent); }
+.mdl .mdl-raak { fill: none; stroke: transparent; stroke-width: 40; pointer-events: stroke; cursor: copy; }
+.mdl .mdl-zakje { cursor: grab; touch-action: none; }
+.mdl .mdl-zakje:active { cursor: grabbing; }
+.mdl .mdl-zakje:focus:not(:focus-visible) { outline: none; }
+.mdl .mdl-greep { fill: transparent; }
+.mdl .mdl-touw { fill: none; stroke: var(--color-text-muted); stroke-width: 1.5; }
+.mdl .mdl-zak { fill: var(--color-surface); stroke: var(--color-text); stroke-width: 1.5; }
+.mdl .mdl-zakje:hover .mdl-zak { fill: var(--color-accent-soft); }
+
+/* ── De parametrische toren ─────────────────────────────────────────── */
+.mdl .mdl-toren { max-height: 26rem; }
+.mdl .mdl-verdiepingen path {
+  fill: var(--color-surface);
+  fill-opacity: 0.6;
+  stroke: var(--color-accent);
+  stroke-width: 1.3;
+  stroke-linejoin: round;
+}
+.mdl .mdl-regelaar {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr) 3rem;
+  align-items: center;
+  gap: var(--space-xs);
+  padding-block: 0.35rem;
+  font-size: var(--step-0);
+  color: var(--color-text-muted);
+}
+.mdl .mdl-regelaar input { width: 100%; margin: 0; accent-color: var(--color-accent); cursor: pointer; }
+.mdl .mdl-regelaar output { font-family: var(--font-mono); font-size: var(--step--1); text-align: right; color: var(--color-text); }
+.mdl .mdl-bediening .mdl-status { margin-top: var(--space-sm); }
+
+/* In een smalle kolom loopt de statusregel over drie regels; hou de plaats
+   vrij, anders springen de knoppen. */
+@media (max-width: 75rem) {
+  .mdl .mdl-status { min-height: 4.5em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mdl .mdl-om, .mdl .mdl-lijn { transition: none; }
+}
+@media print {
+  .mdl .mdl-knoppen, .mdl .mdl-status, .mdl .mdl-bediening { display: none; }
+}
