@@ -92,3 +92,84 @@
 .slidev-layout.end p { font-family: var(--font-display); font-size: var(--step-3); }
 
 .slidev-layout .meta-quiet { font-family: var(--font-mono); font-size: var(--step--1); color: var(--color-text-quiet); }
+.slidev-layout.end p { color: var(--color-accent-text); }
+.slidev-layout.center { text-align: center; }
+
+/* ── Lijsten — het opsommingsteken is de haak van de ketting ─────── */
+.slidev-layout ul { list-style: none; padding-left: 0; }
+.slidev-layout ul > li { position: relative; margin-left: 0; padding-left: 1.4em; }
+.slidev-layout ul > li::before {
+  content: '';
+  position: absolute;
+  left: 0.1em;
+  top: 0.5em;
+  width: 0.62em;
+  height: 0.46em;
+  background: var(--color-accent);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+.slidev-layout li + li { margin-top: 0.35em; }
+.slidev-layout em { font-style: italic; color: var(--color-accent-text); }
+
+/* ── Begrip en antwoord ──────────────────────────────────────────────
+   Tekst links, optioneel een beeld rechts. Onder het label hangt de korte
+   kettinglijn van de hoofdstukpagina, als masker zodat de kleur een token
+   blijft. */
+.slidev-layout.begrip, .slidev-layout.antwoord {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  align-items: center;
+  padding: var(--space-md) var(--space-2xl);
+}
+.slidev-layout.kl--beeld {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  column-gap: var(--space-lg);
+  padding: var(--space-md) var(--space-md) var(--space-md) var(--space-xl);
+}
+.slidev-layout .kl-label {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  line-height: 1.5;
+  color: var(--color-accent-text);
+}
+.slidev-layout .kl-label::after {
+  content: '';
+  display: block;
+  width: 9rem;
+  height: 1.35rem;
+  margin-top: 0.5rem;
+  background: var(--color-accent);
+  --lijn: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 22.5'%3E%3Cpath d='M5 6Q75 36 145 6' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3Cpath d='M1 0H9L5 6ZM141 0H149L145 6Z'/%3E%3C/svg%3E");
+  -webkit-mask: var(--lijn) left top / 100% 100% no-repeat;
+          mask: var(--lijn) left top / 100% 100% no-repeat;
+}
+.slidev-layout .kl-tekst h2 { margin: var(--space-sm) 0 0; font-size: var(--step-6); }
+.slidev-layout .kl-tekst h2 em { color: var(--color-text); }
+.slidev-layout .kl-tekst p:not(.kl-label) { margin: var(--space-md) 0 0; font-size: var(--step-2); line-height: 1.4; text-wrap: pretty; }
+.slidev-layout .kl-tekst ul { margin: var(--space-md) 0 0; }
+.slidev-layout .kl-tekst li { font-size: var(--step-2); line-height: 1.4; }
+.slidev-layout.kl--beeld .kl-tekst h2 { font-size: var(--step-5); }
+.slidev-layout.kl--beeld .kl-tekst p:not(.kl-label),
+.slidev-layout.kl--beeld .kl-tekst li { font-size: 1.3rem; }
+
+.slidev-layout .kl-beeld { position: relative; align-self: stretch; margin: 0; }
+.slidev-layout .kl-beeld img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 1.4s cubic-bezier(0.6, 0, 0.2, 1);
+}
+.slidev-layout .kl-beeld--om img { transform: scaleY(-1); }
+@media (prefers-reduced-motion: reduce) { .slidev-layout .kl-beeld img { transition: none; } }
+
+/* ── Gedeelde beeldlayouts ───────────────────────────────────────── */
+.slidev-layout.quadrants .quadrant,
+.slidev-layout.paired-reveal .paired-reveal-image img { background: var(--color-bg-elevated); }
+
+/* Een open vraag zonder opties staat alleen op de slide: dan mag ze groot. */
+.slidev-layout.stemming--tekst .stemming-vraag { font-size: var(--step-5); }
+.slidev-layout.stemming--tekst .stemming-vraag:has(+ .stemming-opties) { font-size: var(--step-4); }

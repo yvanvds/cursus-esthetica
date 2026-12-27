@@ -1,11 +1,9 @@
 <!--
   Een ketting van vaste lengte tussen twee haken, met zakjes loodhagel eraan.
 
-  De vorm is uitgerekend, niet getekend. Een ketting onder verticale lasten
-  volgt het momentenverloop van een balk met diezelfde lasten: y(x) = M(x) / H.
-  H volgt uit de lengte: de ketting rekt niet uit, dus wordt H zo gekozen dat
-  de lijn telkens even lang is. Hang er een zakje bij en alles verschuift,
-  zoals in Gaudí's model.
+  De vorm is uitgerekend, niet getekend: dezelfde rekenkern als het
+  interactieve model op de site (src/lib/models/kettingvorm.ts). Hang er een
+  zakje bij en alles verschuift.
 
     zakjes    plaatsen (0 … 1) langs de overspanning, met een gewicht
     eigen     eigen gewicht van de ketting; 0 geeft rechte stukken tussen de
@@ -17,15 +15,12 @@
 -->
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref, watch } from 'vue'
-
-export interface Zakje {
-  x: number
-  gewicht: number
-}
+import { kettingvorm, stukVan, STUKKEN } from '../../../../src/lib/models/kettingvorm'
+import type { Gewicht } from '../../../../src/lib/models/kettingvorm'
 
 const props = withDefaults(
   defineProps<{
-    zakjes?: Zakje[]
+    zakjes?: Gewicht[]
     eigen?: number
     lengte?: number
     om?: boolean
@@ -35,37 +30,10 @@ const props = withDefaults(
   { zakjes: () => [], eigen: 0, lengte: 1.3, om: false, breedte: 800, hoogte: 300 },
 )
 
-const N = 120
+const N = STUKKEN
 const RAND = 14
 
-function vorm(): number[] {
-  const last = new Array<number>(N + 1).fill(props.eigen / N)
-  for (const z of props.zakjes) last[Math.round(z.x * N)] += z.gewicht
-  const totaalMoment = last.reduce((s, w, i) => s + w * (1 - i / N), 0)
-  const m: number[] = []
-  for (let i = 0; i <= N; i++) {
-    let v = totaalMoment * (i / N)
-    for (let j = 0; j < i; j++) v -= last[j] * ((i - j) / N)
-    m.push(v)
-  }
-  const lang = (k: number) => {
-    let s = 0
-    for (let i = 1; i <= N; i++) s += Math.hypot(1 / N, k * (m[i] - m[i - 1]))
-    return s
-  }
-  if (Math.max(...m) < 1e-9) return m.map(() => 0)
-  let lo = 0
-  let hi = 1
-  while (lang(hi) < props.lengte) hi *= 2
-  for (let i = 0; i < 40; i++) {
-    const mid = (lo + hi) / 2
-    if (lang(mid) < props.lengte) lo = mid
-    else hi = mid
-  }
-  return m.map(v => v * lo)
-}
-
-const doel = computed(vorm)
+const doel = computed(() => kettingvorm(props.zakjes, props.eigen, props.lengte))
 const y = ref<number[]>(doel.value)
 let frame = 0
 
@@ -95,7 +63,7 @@ const py = (i: number) => RAND + y.value[i] * span.value
 const pad = computed(() => y.value.map((_, i) => `${i ? 'L' : 'M'}${px(i).toFixed(1)} ${py(i).toFixed(1)}`).join(''))
 const hangers = computed(() =>
   props.zakjes.map((z) => {
-    const i = Math.round(z.x * N)
+    const i = stukVan(z.x)
     const s = 5 + 5 * Math.sqrt(z.gewicht)
     return { x: px(i), y: py(i), s }
   }),

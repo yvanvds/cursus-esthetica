@@ -13,9 +13,9 @@ import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import { useOwnClicks } from '../../layouts-base/utils'
 import Ketting from '../parts/Ketting.vue'
-import type { Zakje } from '../parts/Ketting.vue'
+import type { Gewicht } from '../../../../src/lib/models/kettingvorm'
 
-interface Stap { label: string; zakjes?: Zakje[]; om?: boolean }
+interface Stap { label: string; zakjes?: Gewicht[]; om?: boolean }
 
 const props = withDefaults(defineProps<{ stappen?: Stap[] }>(), { stappen: () => [] })
 const { $clicks } = useSlideContext()

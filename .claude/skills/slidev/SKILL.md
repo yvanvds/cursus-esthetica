@@ -159,6 +159,7 @@ hoofdstuk, niet die van de vorige les.
 | `pagina37` | graffiti-en-street-art |
 | `chronofoto` | beweging-en-dynamiek |
 | `rangorde` | onderwerpen-en-themas |
+| `kettinglijn` | architectuur-en-bouwprincipes |
 
 Een nieuw deck betekent normaal een nieuw thema onder `slides/theme/<naam>/`:
 
@@ -220,6 +221,9 @@ Wat er nu is in `slides/theme/layouts-base/layouts/`:
 | `<StemmingConfig />` *(component, geen layout)* | op de titelslide, als laatste element: een tandwiel rechtsboven dat een popup opent met één veld per `layout: stemming` van het deck, in deckvolgorde, uit hun eigen frontmatter. Plak iframe-code of link; alleen https, meteen bewaard. "Alles wissen" wist alleen de sleutels van dit deck. De theme-id in de sleutel is de mapnaam van het deck, gezet door `layouts-base/vite.config.ts` |
 | `antwoord` *(thema-eigen: `rangorde`)* | de antwoordslide na een stemming (#188): `vraag:` klein bovenaan, de kop in de slot is het antwoord, de alinea eronder de verantwoording (één of twee regels), optioneel `image:` rechts (`object-fit: contain`). Geen klikken. Staat in `slides/theme/rangorde/layouts/`, niet in `layouts-base`: alleen een deck met `theme: ../theme/rangorde` vindt hem |
 | `begrip` *(thema-eigen: `rangorde`)* | een begrip of context zichtbaar voor de klas (#189): optioneel `label:` klein bovenaan (plaats, tijd), met dezelfde korte streep als `antwoord` (ook zonder label); de kop in de slot is de term of de vraag, een term cursief (`## *icoon*`) en iets groter; daaronder één regel (`p`) en/of een korte lijst. Klikken zet je in de slot met `<v-clicks>` of `<v-click>`: de layout stapt zelf niet op `$clicks`, dus geen `useOwnClicks`. Optioneel `image:` rechts (`object-fit: contain`). Geen alinea's: het verhaal staat in de notitie. Grid, label en beeld deelt hij met `antwoord` via `rangorde/styles/layout.css`. Alleen een deck met `theme: ../theme/rangorde` vindt hem |
+| `antwoord`, `begrip` *(thema-eigen: `kettinglijn`)* | hetzelfde gebruik als in `rangorde`, met een hangende ketting in plaats van een streep onder het label. `antwoord` kent ook `omklappen: true`: één klik zet het beeld ondersteboven (het kettingmodel van Gaudí wordt de kerk) |
+| `model` *(thema-eigen: `kettinglijn`)* | een interactief model van de hoofdstukpagina op een slide: `model: ketting` of `model: toren`, de slot is de kop. Dezelfde code als op de site (`src/lib/models/`, zie `add-interactive-component`), met `inDeck: true`. De stand loopt niet mee tussen presentator en projectie: bedien het model in het projectievenster en zet dat in de notitie |
+| `ketting`, `bol`, `stuklijst` *(thema-eigen: `kettinglijn`)* | een ketting in standen per klik (`stappen:` met `label`, `zakjes`, `om`); de schalen van Sydney uit één bol, in vier standen; een overzichtstabel met één rij per klik (`kolommen:`, `rijen:`) |
 | `magnify: true` *(sleutel, geen layout)* | op `triptych`, `compare`, `detail` en thema-layouts die `parts/MagnifyLayer.vue` gebruiken (legering: `vitrine`, `tussenstand`, `boven-beneden`): klik 1 … n zet beeld k zo groot als de slide toelaat, zonder bijschrift, de rest als strook aan de rand; klik n + 1 terug naar het overzicht. Vervangt `reveal`. Niet `zoom:` — die sleutel is van Slidev zelf. Beweging uit `--magnify-*`-tokens van het thema; zie `slides/README.md` (#170) |
 
 Vraagt een beweging om iets anders — een tijdlijn, een detail dat in het geheel
