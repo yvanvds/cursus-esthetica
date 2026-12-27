@@ -1,0 +1,142 @@
+/* src/styles/themes/leonardo-da-vinci.css
+
+   Het notitieboek (#198). Leonardo schreef van rechts naar links, in
+   spiegelschrift, en liet licht en schaduw in elkaar overgaan "als rook".
+   Drie elementen:
+
+     spiegelschrift  bij elke beweging een notitie van Leonardo, gespiegeld,
+                     die omdraait bij hover, focus of een tik
+                     (Spiegelschrift.astro)
+     rook            onder elke h2 een rand die uitloopt in plaats van een
+                     lijn: sfumato, "zonder streken of randen"
+     grijsgroen      de accent #5fa8a3, naar de verte achter de Mona Lisa.
+                     Staat in `accentColor:` in de frontmatter. Contrast
+                     (WCAG) op de grond #1a1a1a: 6.3.
+
+   Eén eigen letter, alleen voor de notities: Cormorant Garamond cursief, naar
+   een zestiende-eeuwse Garamond.
+
+   Elke regel staat onder `html[data-theme="leonardo-da-vinci"]`: dit bestand
+   zit in de CSS-bundel van élke hoofdstukpagina (ThemeLayout, #120) en mag
+   alleen hier gelden. Een `:root`-blok is verboden, `npm run check:chapters`
+   meldt het. */
+
+/* De declaratie staat woordelijk ook in meerstemmigheid.css. Dat is bewust:
+   dit hoofdstuk mag niet afhangen van de stylesheet van een ander. Beide
+   wijzen naar hetzelfde bestand, dus Vite levert het één keer uit. */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('../../assets/fonts/cormorant-garamond-latin-400-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+html[data-theme="leonardo-da-vinci"] {
+  --font-notitie: 'Cormorant Garamond', Garamond, Georgia, serif;
+}
+
+/* ---- De rook ----
+   Twee over elkaar liggende verlopen, breed en dun, met een blur erover: geen
+   enkele rand is aanwijsbaar. Niet bij Bronnen (de laatste h2): daar is niets
+   te zien, alleen na te lezen. */
+
+html[data-theme="leonardo-da-vinci"] .theme-body > h2 {
+  position: relative;
+  padding-bottom: 0.7rem;
+}
+
+html[data-theme="leonardo-da-vinci"] .theme-body > h2::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: min(24rem, 100%);
+  height: 0.9rem;
+  background:
+    radial-gradient(ellipse 30% 45% at 32% 50%, var(--color-accent), transparent),
+    radial-gradient(ellipse 42% 32% at 54% 58%, var(--color-accent), transparent);
+  opacity: 0.45;
+  filter: blur(5px);
+  pointer-events: none;
+}
+
+html[data-theme="leonardo-da-vinci"] .theme-body > h2:last-of-type::after {
+  content: none;
+}
+
+/* ---- Het spiegelschrift ----
+   Op desktop drijft de notitie rechts in de tekstkolom en loopt de tekst eromheen;
+   op een telefoon staat ze op een eigen regel. De knop zelf spiegelt niet, alleen
+   de tekst erin, zodat het focuskader en het klikvlak op hun plaats blijven. */
+
+html[data-theme="leonardo-da-vinci"] .spiegel {
+  margin: 0 0 var(--space-md);
+}
+
+html[data-theme="leonardo-da-vinci"] .spiegel__blad {
+  display: block;
+  width: 100%;
+  padding: var(--space-xs) 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  perspective: 40rem;
+}
+
+html[data-theme="leonardo-da-vinci"] .spiegel__blad:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+html[data-theme="leonardo-da-vinci"] .spiegel__tekst {
+  display: block;
+  font-family: var(--font-notitie);
+  font-size: 1.45rem;
+  font-style: italic;
+  line-height: 1.25;
+  color: var(--color-accent);
+  text-wrap: pretty;
+  transform: rotateY(180deg);
+  transition: transform 700ms ease;
+}
+
+html[data-theme="leonardo-da-vinci"] .spiegel__blad:focus-visible .spiegel__tekst,
+html[data-theme="leonardo-da-vinci"] .spiegel__blad[aria-pressed="true"] .spiegel__tekst {
+  transform: rotateY(0deg);
+}
+
+/* Alleen waar een echte muis is: op een aanraakscherm blijft `:hover` na een
+   tik hangen, en dan zou de tweede tik de notitie niet meer terugdraaien. */
+@media (hover: hover) {
+  html[data-theme="leonardo-da-vinci"] .spiegel__blad:hover .spiegel__tekst {
+    transform: rotateY(0deg);
+  }
+}
+
+@media (min-width: 640px) {
+  html[data-theme="leonardo-da-vinci"] .spiegel {
+    float: right;
+    width: 13rem;
+    margin: 0.3rem 0 var(--space-sm) var(--space-md);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme="leonardo-da-vinci"] .spiegel__tekst {
+    transition: none;
+  }
+}
+
+/* ---- Afdruk ---- Op papier kan je niets omdraaien: de notitie staat recht. */
+@media print {
+  html[data-theme="leonardo-da-vinci"] .spiegel__tekst {
+    transform: none;
+    color: inherit;
+  }
+
+  html[data-theme="leonardo-da-vinci"] .theme-body > h2::after {
+    content: none;
+  }
+}

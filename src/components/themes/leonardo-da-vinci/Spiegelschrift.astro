@@ -1,0 +1,30 @@
+---
+// src/components/themes/leonardo-da-vinci/Spiegelschrift.astro
+//
+// Een notitie van Leonardo in de marge, in spiegelschrift (#198). Ze draait om
+// bij hover, bij focus en bij een tik; een tweede tik draait haar terug.
+//
+// De tekst staat gewoon leesbaar in de DOM en wordt alleen door CSS gespiegeld,
+// dus een schermlezer, de zoekfunctie en de afdruk krijgen de rechte tekst.
+// De vormgeving staat in src/styles/themes/leonardo-da-vinci.css.
+interface Props {
+  tekst: string;
+}
+
+const { tekst } = Astro.props;
+---
+
+<aside class="spiegel" aria-label="Notitie van Leonardo">
+  <button type="button" class="spiegel__blad" aria-pressed="false">
+    <span class="spiegel__tekst" lang="nl">{tekst}</span>
+  </button>
+</aside>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.spiegel__blad').forEach((blad) => {
+    blad.addEventListener('click', () => {
+      const open = blad.getAttribute('aria-pressed') === 'true';
+      blad.setAttribute('aria-pressed', String(!open));
+    });
+  });
+</script>
