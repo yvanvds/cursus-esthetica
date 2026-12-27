@@ -160,6 +160,7 @@ hoofdstuk, niet die van de vorige les.
 | `chronofoto` | beweging-en-dynamiek |
 | `rangorde` | onderwerpen-en-themas |
 | `kettinglijn` | architectuur-en-bouwprincipes |
+| `sfumato` | leonardo-da-vinci |
 
 Een nieuw deck betekent normaal een nieuw thema onder `slides/theme/<naam>/`:
 
@@ -224,6 +225,10 @@ Wat er nu is in `slides/theme/layouts-base/layouts/`:
 | `antwoord`, `begrip` *(thema-eigen: `kettinglijn`)* | hetzelfde gebruik als in `rangorde`, met een hangende ketting in plaats van een streep onder het label. `antwoord` kent ook `omklappen: true`: één klik zet het beeld ondersteboven (het kettingmodel van Gaudí wordt de kerk) |
 | `model` *(thema-eigen: `kettinglijn`)* | een interactief model van de hoofdstukpagina op een slide: `model: ketting` of `model: toren`, de slot is de kop. Dezelfde code als op de site (`src/lib/models/`, zie `add-interactive-component`), met `inDeck: true`. De stand loopt niet mee tussen presentator en projectie: bedien het model in het projectievenster en zet dat in de notitie |
 | `ketting`, `bol`, `stuklijst` *(thema-eigen: `kettinglijn`)* | een ketting in standen per klik (`stappen:` met `label`, `zakjes`, `om`); de schalen van Sydney uit één bol, in vier standen; een overzichtstabel met één rij per klik (`kolommen:`, `rijen:`) |
+| `antwoord`, `begrip` *(thema-eigen: `sfumato`)* | hetzelfde gebruik als in `rangorde`, met rook in plaats van een streep onder het label |
+| `section` *(thema-eigen: `sfumato`)* | de sectieslide met `laag:` (1 … 7, hoeveel bergen er in de verte staan) en `notitie:` (een zin van Leonardo in spiegelschrift, die één klik omdraait) |
+| `tekenklok` *(thema-eigen: `sfumato`)* | een tekenopdracht in de slot met een klok van `seconden:`; één klik start haar, terug naar klik 0 zet haar op het begin, `klaar:` staat er als de tijd om is |
+| `middelpunten`, `lagen`, `klep` *(thema-eigen: `sfumato`)* | de Vitruviusman met zijn vierkant en cirkel per klik, op het beeld gelegd; een bol van omtrek naar dertig doorschijnende lagen (`stappen:` met `lagen`, `label`); een schema van de aortaklep in vier stappen |
 | `magnify: true` *(sleutel, geen layout)* | op `triptych`, `compare`, `detail` en thema-layouts die `parts/MagnifyLayer.vue` gebruiken (legering: `vitrine`, `tussenstand`, `boven-beneden`): klik 1 … n zet beeld k zo groot als de slide toelaat, zonder bijschrift, de rest als strook aan de rand; klik n + 1 terug naar het overzicht. Vervangt `reveal`. Niet `zoom:` — die sleutel is van Slidev zelf. Beweging uit `--magnify-*`-tokens van het thema; zie `slides/README.md` (#170) |
 
 Vraagt een beweging om iets anders — een tijdlijn, een detail dat in het geheel

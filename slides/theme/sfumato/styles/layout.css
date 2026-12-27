@@ -1,0 +1,256 @@
+/* ────────────────────────────────────────────────────────────────────
+   Sfumato — Cursus Esthetica, hoofdstuk 11
+   "Wat zie je pas als je het tekent?"
+
+   Familie van de hoofdstukpagina (#198): grijsgroen op donker, naar de verte
+   achter de Mona Lisa. Twee motieven:
+     rook            geen lijnen, alleen randen die uitlopen: onder een label,
+                     onder de klok, en in de verte achter de titels, die er per
+                     beweging een laag bij krijgt (parts/Verte.vue)
+     spiegelschrift  de titel en een notitie van Leonardo per beweging; een
+                     klik draait ze om (parts/Spiegel.vue)
+
+   Fraunces voor de koppen, Inter voor de tekst, zoals op de site. Cormorant
+   Garamond cursief alleen voor wat Leonardo zelf schrijft.
+   ──────────────────────────────────────────────────────────────────── */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=JetBrains+Mono:wght@400;700&display=swap');
+
+:root {
+  --color-bg:            #1a1a1a;
+  --color-bg-elevated:   #222423;
+  --color-text:          #f2f1ec;
+  --color-text-muted:    #c9cbc6;
+  --color-text-quiet:    #969b97;
+  --color-rule:          #3c4442;
+
+  --color-accent:      #5fa8a3;   /* accentColor hoofdstuk */
+  --color-accent-text: #83c2bd;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-serif:   'Fraunces', Georgia, serif;
+  --font-sans:    'Inter', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', Menlo, ui-monospace, monospace;
+  --font-notitie: 'Cormorant Garamond', Garamond, Georgia, serif;
+
+  --step--1: 0.833rem;
+  --step-0:  1rem;
+  --step-1:  1.2rem;
+  --step-2:  1.5rem;
+  --step-3:  1.9rem;
+  --step-4:  2.5rem;
+  --step-5:  3.3rem;
+  --step-6:  4.2rem;
+
+  --space-xs:  0.5rem;
+  --space-sm:  1rem;
+  --space-md:  1.5rem;
+  --space-lg:  2.5rem;
+  --space-xl:  4rem;
+  --space-2xl: 6rem;
+
+  /* Inzoomen: het beeld trekt op uit de rook. */
+  --magnify-duration: 700ms;
+  --magnify-fade-duration: 500ms;
+
+  /* Een rand die uitloopt. */
+  --rook:
+    radial-gradient(ellipse 34% 46% at 34% 50%, var(--color-accent), transparent),
+    radial-gradient(ellipse 46% 32% at 54% 56%, var(--color-accent), transparent);
+
+  --slidev-theme-primary: var(--color-accent);
+  --slidev-font-sans:  var(--font-sans);
+  --slidev-font-serif: var(--font-serif);
+  --slidev-font-mono:  var(--font-mono);
+}
+
+.slidev-layout {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  padding: var(--space-xl);
+  position: relative;
+  overflow: hidden;
+}
+.slidev-layout h1, .slidev-layout h2, .slidev-layout h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  color: var(--color-text);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.slidev-layout h1 { font-size: var(--step-6); }
+.slidev-layout h2 { font-size: var(--step-4); margin-bottom: var(--space-md); }
+.slidev-layout p, .slidev-layout li { font-size: var(--step-1); line-height: 1.5; color: var(--color-text-muted); }
+.slidev-layout em { font-style: italic; }
+.slidev-layout .meta-quiet { font-family: var(--font-mono); font-size: var(--step--1); color: var(--color-text-quiet); }
+.slidev-layout.center { text-align: center; }
+
+.slidev-layout ul { list-style: none; padding-left: 0; }
+.slidev-layout ul > li { margin-left: 0; padding-left: 0; }
+.slidev-layout li + li { margin-top: 0.5em; }
+
+/* De grond achter het beeld van image-left is van Slidev, niet van de layout. */
+.slidev-page { background: var(--color-bg); }
+
+/* ── Spiegelschrift ──────────────────────────────────────────────── */
+.slidev-layout .spiegel {
+  margin: 0;
+  font-family: var(--font-notitie);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 2.05rem;
+  line-height: 1.2;
+  color: var(--color-accent-text);
+  text-wrap: balance;
+  transform: rotateY(180deg);
+  transition: transform 1.1s ease;
+}
+.slidev-layout .spiegel--open { transform: none; }
+
+/* ── Titel, secties en slot ──────────────────────────────────────── */
+.slidev-layout.cover, .slidev-layout.section, .slidev-layout.end { padding: 0; }
+.slidev-layout .cover-tekst { position: absolute; inset: var(--space-lg) var(--space-xl) auto; }
+.slidev-layout.cover h1 {
+  margin: 0;
+  font-style: italic;
+  font-size: 4.7rem;
+  line-height: 1.02;
+  transform: rotateY(180deg);
+  transition: transform 1.4s ease;
+}
+.slidev-layout.cover--open h1 { transform: none; }
+.slidev-layout.cover h1 + p { margin: var(--space-md) 0 0; font-size: var(--step-2); opacity: 0; transition: opacity 0.8s ease 1s; }
+.slidev-layout.cover--open h1 + p { opacity: 1; }
+/* Het tandwiel hangt aan de slide, niet aan het tekstblok. */
+.slidev-layout.cover .stemming-config { inset: calc(-1 * var(--space-lg)) calc(-1 * var(--space-xl)) auto; height: 552px; }
+
+.slidev-layout .section-kop { position: absolute; left: var(--space-xl); top: var(--space-xl); width: 27rem; }
+.slidev-layout.section h1 { margin: 0; font-size: 3.6rem; }
+.slidev-layout.section .section-kop p { margin: var(--space-sm) 0 0; font-size: var(--step-1); }
+.slidev-layout.section .spiegel { position: absolute; right: var(--space-xl); top: 4.4rem; width: 19rem; }
+
+.slidev-layout .end-tekst { position: absolute; left: var(--space-xl); top: var(--space-xl); right: var(--space-xl); }
+.slidev-layout.end h1 { margin: 0; font-size: var(--step-3); color: var(--color-text-muted); }
+.slidev-layout.end p { margin: var(--space-sm) 0 0; max-width: 9em; font-family: var(--font-display); font-style: italic; font-size: var(--step-6); line-height: 1.05; color: var(--color-text); }
+
+/* ── Begrip en antwoord ──────────────────────────────────────────── */
+.slidev-layout.begrip, .slidev-layout.antwoord {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  align-items: center;
+  padding: var(--space-md) var(--space-2xl);
+}
+.slidev-layout.sf--beeld {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  column-gap: var(--space-lg);
+  padding: var(--space-md) var(--space-md) var(--space-md) var(--space-xl);
+}
+.slidev-layout .sf-label {
+  position: relative;
+  margin: 0;
+  padding-bottom: 1rem;
+  font-size: var(--step-0);
+  line-height: 1.5;
+  color: var(--color-accent-text);
+}
+.slidev-layout .sf-label::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 15rem;
+  height: 0.8rem;
+  background: var(--rook);
+  opacity: 0.7;
+  filter: blur(4px);
+}
+.slidev-layout .sf-tekst h2 { margin: var(--space-sm) 0 0; font-size: var(--step-6); }
+.slidev-layout .sf-tekst p:not(.sf-label), .slidev-layout .sf-tekst li { font-size: var(--step-2); line-height: 1.4; }
+.slidev-layout .sf-tekst p:not(.sf-label), .slidev-layout .sf-tekst ul { margin: var(--space-md) 0 0; text-wrap: pretty; }
+.slidev-layout.sf--beeld .sf-tekst h2 { font-size: 2.9rem; }
+.slidev-layout.sf--beeld .sf-tekst p:not(.sf-label), .slidev-layout.sf--beeld .sf-tekst li { font-size: 1.3rem; }
+.slidev-layout .sf-beeld { position: relative; align-self: stretch; margin: 0; }
+.slidev-layout .sf-beeld img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+
+/* ── Tekenklok ───────────────────────────────────────────────────── */
+.slidev-layout.tekenklok { display: flex; flex-direction: column; justify-content: center; }
+.slidev-layout.tekenklok h2 { margin: 0; font-size: var(--step-6); }
+.slidev-layout.tekenklok p:not(.klok-tijd) { margin: var(--space-sm) 0 0; font-size: var(--step-2); }
+.slidev-layout .klok-tijd {
+  margin: var(--space-md) 0 0;
+  font-family: var(--font-display);
+  font-size: 9rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-accent-text);
+}
+.slidev-layout .klok-tijd--om { font-style: italic; font-size: 5.6rem; line-height: 9rem; }
+.slidev-layout .klok-rook { width: 100%; height: 1.4rem; background: var(--rook); filter: blur(6px); opacity: 0.8; transform-origin: 0 50%; }
+
+/* ── Middelpunten ────────────────────────────────────────────────── */
+.slidev-layout.middelpunten { display: grid; grid-template-columns: 26rem minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); column-gap: var(--space-lg); align-items: center; padding: var(--space-sm) var(--space-lg) var(--space-sm) var(--space-md); }
+.slidev-layout .mp-podium { position: relative; align-self: stretch; }
+.slidev-layout .mp-podium img { width: 100%; height: 100%; object-fit: contain; }
+.slidev-layout .mp-podium svg { position: absolute; }
+.slidev-layout .mp-vorm { opacity: 0; transition: opacity 0.6s ease; --vorm: #0b5f5a; }
+.slidev-layout .mp-vorm--cirkel { --vorm: #b0300f; }
+.slidev-layout .mp-vorm.aan { opacity: 1; }
+.slidev-layout .mp-vorm > * { fill: none; stroke: var(--vorm); stroke-width: 11; }
+.slidev-layout .mp-vorm > .mp-punt { fill: var(--vorm); stroke: #f2e2b8; stroke-width: 6; }
+.slidev-layout .mp-tekst h2 { margin: 0; }
+.slidev-layout .mp-regel { margin: var(--space-md) 0 0; padding-left: 1.6rem; position: relative; font-size: var(--step-2); line-height: 1.35; opacity: 0; transition: opacity 0.6s ease; }
+.slidev-layout .mp-regel.aan { opacity: 1; }
+.slidev-layout .mp-regel::before { content: ''; position: absolute; left: 0; top: 0.42em; width: 0.8rem; height: 0.8rem; background: #2f9a92; }
+.slidev-layout .mp-regel--cirkel::before { border-radius: 50%; background: #dc5a35; }
+
+/* ── Lagen ───────────────────────────────────────────────────────── */
+.slidev-layout.lagen { display: grid; grid-template-columns: 27rem minmax(0, 1fr); align-items: center; column-gap: var(--space-lg); padding: var(--space-md) var(--space-xl); }
+.slidev-layout .lagen-lijn { fill: none; stroke: var(--color-text); stroke-width: 4; }
+.slidev-layout .lagen-licht { fill: #e2d2ae; }
+.slidev-layout .lagen-laag { fill: var(--color-bg); }
+.slidev-layout .lagen-dun .lagen-laag { filter: blur(6px); }
+.slidev-layout .lagen-tekst h2 { margin: 0; }
+.slidev-layout .lagen-tekst p { margin: var(--space-md) 0 0; font-size: var(--step-2); }
+
+/* ── De klep ─────────────────────────────────────────────────────── */
+.slidev-layout.klep { display: grid; grid-template-columns: 28rem minmax(0, 1fr); align-items: center; column-gap: var(--space-lg); padding: 0 var(--space-lg) 0 var(--space-md); }
+.slidev-layout.klep svg { height: 552px; width: 100%; }
+.slidev-layout .klep-wand { fill: none; stroke: var(--color-text-muted); stroke-width: 7; stroke-linecap: round; }
+.slidev-layout .klep-vlies { fill: #d9b98a; transition: d 0.9s ease-in-out; }
+.slidev-layout .klep-stroom path { fill: none; stroke: var(--color-accent); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 26 34; animation: stromen 1.1s linear infinite; }
+.slidev-layout .klep-stroom, .slidev-layout .klep-wervel { opacity: 0; transition: opacity 0.6s ease, transform 0.9s ease-in-out; }
+.slidev-layout .klep-stroom.aan, .slidev-layout .klep-wervel.aan { opacity: 1; }
+.slidev-layout .klep-wervel { transform: translate(172px, 292px) scale(0.92); }
+.slidev-layout .klep-wervel.duwt { transform: translate(186px, 276px) scale(1.25); }
+.slidev-layout .klep-wervel path { fill: none; stroke: var(--color-accent-text); stroke-width: 4.5; stroke-linecap: round; animation: draaien 2.6s linear infinite; }
+@keyframes stromen { to { stroke-dashoffset: -60; } }
+@keyframes draaien { to { transform: rotate(-360deg); } }
+.slidev-layout .klep-tekst h2 { margin: 0; }
+.slidev-layout .klep-tekst ol { list-style: none; margin: var(--space-md) 0 0; padding: 0; }
+.slidev-layout .klep-tekst li { margin: 0 0 0.6em; padding: 0; font-size: 1.35rem; line-height: 1.35; color: var(--color-text-quiet); transition: color 0.5s ease, opacity 0.5s ease; }
+.slidev-layout .klep-tekst li.nu { color: var(--color-text); }
+.slidev-layout .klep-tekst li.later { opacity: 0; }
+
+/* ── Gedeelde layouts ────────────────────────────────────────────── */
+.slidev-layout.quadrants .quadrant, .slidev-layout.paired-reveal .paired-reveal-image img { background: var(--color-bg-elevated); }
+/* `div.` erbij: layouts-base laadt na het thema, met dezelfde specificiteit. */
+div.slidev-layout.spotlight { padding: var(--space-sm) var(--space-md); }
+/* De bladen zijn smal: het label mag naast het beeld staan. */
+div.slidev-layout.spotlight .spotlight-frame { overflow: visible; }
+div.slidev-layout.triptych .triptych-panel img { flex: 0 1 auto; }
+div.slidev-layout.triptych .triptych-panel figcaption { font-family: var(--font-sans); font-size: var(--step-0); color: var(--color-text-muted); }
+div.slidev-layout.spotlight .spotlight-label { font-family: var(--font-sans); font-size: 1.1rem; letter-spacing: 0; text-transform: none; }
+.slidev-layout.stemming--tekst .stemming-vraag { font-size: var(--step-5); }
+.slidev-layout.stemming--tekst .stemming-vraag:has(+ .stemming-opties) { font-size: var(--step-4); }
+/* Een vraag bij een beeld, zonder link: vraag links, beeld rechts. */
+.slidev-layout.stemming--tekst:has(.stem-beeld) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: center; padding: var(--space-md) var(--space-md) var(--space-md) var(--space-lg); }
+.slidev-layout.stemming--tekst:has(.stem-beeld) .stemming-vraag { font-size: 2.4rem; }
+.slidev-layout.stemming .stem-beeld { height: 500px; background: center / contain no-repeat; }
+
+@media (prefers-reduced-motion: reduce) {
+  .slidev-layout .spiegel, .slidev-layout.cover h1, .slidev-layout .klep-vlies { transition: none; }
+  .slidev-layout .klep-stroom path, .slidev-layout .klep-wervel path { animation: none; }
+}
