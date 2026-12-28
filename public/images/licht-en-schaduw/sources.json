@@ -135,6 +135,13 @@
     "sainte-chapelle-3.png": {
       "description": "Sainte-Chapelle, Parijs, Roosvenster",
       "page_url": "https://www.meisterdrucke.be/fijne-kunsten-afdruk/French-School/439925/Roosvenster-met-negentiende-eeuws-glas-naar-een-middeleeuws-ontwerp.html"
+    },
+    "background.png": {
+      "description": "Rembrandt van Rijn, Belshazzar’s feast, 1636 — sterk verdonkerde bewerking (zie rembrandt-2.png), achtergrond van het hoofdstuk",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Belshazzar%E2%80%99s_feast,_by_Rembrandt.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Belshazzar%E2%80%99s_feast%2C_by_Rembrandt.jpg"
     }
   }
 }

@@ -168,6 +168,116 @@
       "page_url": "https://www.kunsthal.nl",
       "file_url": "https://www.kunsthal.nl/media/filer_public/85/85/85856562-c258-4baa-b6f5-e5fae9f54063/1988_jean_tinguely_last_collaboration_yves_klein.jpg",
       "downloaded": "2026-06-10T17:26:57Z"
+    },
+    "duchamp-2.png": {
+      "description": "J.F. Griswold, The Rude Descending a Staircase (Rush Hour at the Subway), The New York Evening Sun, 20 maart 1913",
+      "source": "Art in Context",
+      "license": "Public domain (VS, gepubliceerd in 1913)",
+      "page_url": "https://artincontext.org/nude-descending-a-staircase/",
+      "file_url": "https://artincontext.org/wp-content/uploads/2022/05/Nude-Descending-a-Staircase-No-2.jpg"
+    },
+    "pollock-1.png": {
+      "description": "Jackson Pollock, Number 18, 1950 — Solomon R. Guggenheim Museum, New York",
+      "source": "The Art History Project (Obelisk)",
+      "license": "In Copyright (© Pollock-Krasner Foundation / ARS, New York)",
+      "page_url": "https://www.arthistoryproject.com/artists/jackson-pollock/number-18/",
+      "file_url": "https://arthistoryproject.com/site/assets/files/22070/jackson_pollock-number_18-1950-trivium-art-history-1.jpg"
+    },
+    "muybridge-frames/frame-01.jpg": {
+      "description": "Eadweard Muybridge — The Horse in Motion (1878), opname 1 van 12, uitsnede uit de plaat (zie muybridge-1.jpg)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Eadweard Muybridge",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Horse_in_Motion_high_res.jpg"
+    },
+    "muybridge-frames/frame-02.jpg": {
+      "description": "Eadweard Muybridge — The Horse in Motion (1878), opname 2 van 12, uitsnede uit de plaat (zie muybridge-1.jpg)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Eadweard Muybridge",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Horse_in_Motion_high_res.jpg"
+    },
+    "muybridge-frames/frame-03.jpg": {
+      "description": "Eadweard Muybridge — The Horse in Motion (1878), opname 3 van 12, uitsnede uit de plaat (zie muybridge-1.jpg)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Eadweard Muybridge",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Horse_in_Motion_high_res.jpg"
+    },
+    "muybridge-frames/frame-04.jpg": {
+      "description": "Eadweard Muybridge — The Horse in Motion (1878), opname 4 van 12, uitsnede uit de plaat (zie muybridge-1.jpg)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Eadweard Muybridge",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Horse_in_Motion_high_res.jpg"
+    },
+    "muybridge-frames/frame-05.jpg": {
+      "description": "Eadweard Muybridge — The Horse in Motion (1878), opname 5 van 12, uitsnede uit de plaat (zie muybridge-1.jpg)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Eadweard Muybridge",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Horse_in_Motion_high_res.jpg"
+    },
+    "muybridge-frames/frame-06.jpg": {
+      "description": "Eadweard Muybridge — The Horse in Motion (1878), opname 6 van 12, uitsnede uit de plaat (zie muybridge-1.jpg)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Eadweard Muybridge",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Horse_in_Motion_high_res.jpg"
+    },
+    "muybridge-frames/frame-07.jpg": {
+      "description": "Eadweard Muybridge — The Horse in Motion (1878), opname 7 van 12, uitsnede uit de plaat (zie muybridge-1.jpg)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Eadweard Muybridge",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Horse_in_Motion_high_res.jpg"
+    },
+    "muybridge-frames/frame-08.jpg": {
+      "description": "Eadweard Muybridge — The Horse in Motion (1878), opname 8 van 12, uitsnede uit de plaat (zie muybridge-1.jpg)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Eadweard Muybridge",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Horse_in_Motion_high_res.jpg"
+    },
+    "muybridge-frames/frame-09.jpg": {
+      "description": "Eadweard Muybridge — The Horse in Motion (1878), opname 9 van 12, uitsnede uit de plaat (zie muybridge-1.jpg)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Eadweard Muybridge",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Horse_in_Motion_high_res.jpg"
+    },
+    "muybridge-frames/frame-10.jpg": {
+      "description": "Eadweard Muybridge — The Horse in Motion (1878), opname 10 van 12, uitsnede uit de plaat (zie muybridge-1.jpg)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Eadweard Muybridge",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Horse_in_Motion_high_res.jpg"
+    },
+    "muybridge-frames/frame-11.jpg": {
+      "description": "Eadweard Muybridge — The Horse in Motion (1878), opname 11 van 12, uitsnede uit de plaat (zie muybridge-1.jpg)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Eadweard Muybridge",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Horse_in_Motion_high_res.jpg"
+    },
+    "muybridge-frames/frame-12.jpg": {
+      "description": "Eadweard Muybridge — The Horse in Motion (1878), opname 12 van 12, uitsnede uit de plaat (zie muybridge-1.jpg)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Eadweard Muybridge",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Horse_in_Motion_high_res.jpg"
     }
   }
 }

@@ -40,6 +40,142 @@
       "page_url": "https://www.philamuseum.org/collection/object/51449",
       "file_url": "https://iiif.micr.io/CjRvz/full/max/0/default.jpg",
       "downloaded": "2026-09-07T13:40:16Z"
+    },
+    "demoiselles.png": {
+      "description": "Pablo Picasso, Les Demoiselles d’Avignon, 1907 — Museum of Modern Art, New York",
+      "source": "Wikipedia (en)",
+      "license": "In Copyright (Picasso † 1973); en.wikipedia markeert het bestand als PD-US",
+      "page_url": "https://en.wikipedia.org/wiki/File:Les_Demoiselles_d%27Avignon.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/en/4/4c/Les_Demoiselles_d%27Avignon.jpg"
+    },
+    "herpen-1.png": {
+      "description": "Iris van Herpen met een model op de catwalk",
+      "source": "Het Parool",
+      "license": "In Copyright",
+      "page_url": "https://www.parool.nl/kunst-media/modeontwerpster-iris-van-herpen-succes-moet-je-niet-teveel-nastreven~b75ae378"
+    },
+    "herpen-2.png": {
+      "description": "Iris van Herpen, couture herfst/winter 2022 (foto Daniele Oberrauch / Gorunway.com)",
+      "source": "Vogue Nederland",
+      "license": "In Copyright",
+      "page_url": "https://www.vogue.nl/fashion/fashion-nieuws/iris-van-herpen-interview-herfst-winter-2022-show/",
+      "file_url": "https://www.vogue.nl/wp-content/uploads/2022/07/iris-van-herpen-920x1380.jpg"
+    },
+    "herpen-3.png": {
+      "description": "Iris van Herpen, Look 16",
+      "source": "Iris van Herpen",
+      "license": "In Copyright",
+      "page_url": "https://www.irisvanherpen.com/"
+    },
+    "image.png": {
+      "description": "Hans Haacke, Shapolsky et al. Manhattan Real Estate Holdings, 1971 — identiek aan smaak-klasse-macht/haacke.png; ongebruikt",
+      "source": "Places Journal",
+      "license": "In Copyright",
+      "page_url": "https://placesjournal.org/article/hans-haacke-a-system-is-not-imagined/"
+    },
+    "klint-1.png": {
+      "description": "Hilma af Klint – The Ten Largest, Moderna Museet, Stockholm, 2022 — zaalzicht (foto Åsa Lundén / Moderna Museet)",
+      "source": "Moderna Museet",
+      "license": "In Copyright (© Stiftelsen Hilma af Klints Verk; foto Moderna Museet)",
+      "page_url": "https://www.modernamuseet.se/stockholm/en/exhibitions/hilma-af-klint-de-tio-storsta-2022/",
+      "file_url": "https://www.modernamuseet.se/app/uploads/stockholm/2022/07/hilma-af-klint_de-tio-strsta_installationsvy_2022_f_sa-lundn_2.jpg"
+    },
+    "klint-2.png": {
+      "description": "Hilma af Klint, De tio största, nr 7, 1907 (foto Albin Dahlström / Moderna Museet)",
+      "source": "Moderna Museet",
+      "license": "Werk publiek domein (af Klint † 1944); de bron vermeldt © Stiftelsen Hilma af Klints Verk",
+      "page_url": "https://www.modernamuseet.se/stockholm/en/exhibitions/hilma-af-klint-de-tio-storsta-2022/",
+      "file_url": "https://www.modernamuseet.se/app/uploads/stockholm/2022/07/af-klint-hilma_grupp-iv-nr-7-de-tio-storsta-mannaaldern_1907_f_albin-dahlstrom_2.jpg"
+    },
+    "klint-3.png": {
+      "description": "Hilma af Klint, De tio största, nr 1, 1907 (foto Albin Dahlström / Moderna Museet)",
+      "source": "Moderna Museet",
+      "license": "Werk publiek domein (af Klint † 1944); de bron vermeldt © Stiftelsen Hilma af Klints Verk",
+      "page_url": "https://www.modernamuseet.se/stockholm/en/exhibitions/hilma-af-klint-de-tio-storsta-2022/",
+      "file_url": "https://www.modernamuseet.se/app/uploads/stockholm/2022/07/af-klint-hilma_grupp-iv-nr-1-de-tio-storsta-barnaaldern_1907_f_albin-dahlstrom.jpg"
+    },
+    "maesta.png": {
+      "description": "Cimabue, Maestà di Santa Trinita, rond 1290 — Uffizi, Firenze",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Cimabue_Trinita_Madonna.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Cimabue_Trinita_Madonna.jpg"
+    },
+    "pozzo-1.png": {
+      "description": "Sant’Ignazio di Loyola, Rome — schip en schijnkoepel van Andrea Pozzo, 1685",
+      "source": "Turismo Roma",
+      "license": "In Copyright",
+      "page_url": "https://turismoroma.it/en/places/church-st-ignatius-loyola",
+      "file_url": "https://turismoroma.it/sites/default/files/129_turismo_1.jpg"
+    },
+    "pozzo-2.png": {
+      "description": "Andrea Pozzo, schijnkoepel in Sant’Ignazio di Loyola, Rome, 1685",
+      "source": "Corvinus",
+      "license": "In Copyright",
+      "page_url": "https://corvinus.nl/2019/10/14/rome-santignazio-di-loyola-2/",
+      "file_url": "https://i0.wp.com/corvinus.nl/wp-content/uploads/2019/10/SantIgnazio-di-Loyola.jpg?ssl=1"
+    },
+    "pozzo-3.png": {
+      "description": "Andrea Pozzo, schijnkoepel in Sant’Ignazio di Loyola, Rome — gezien vanuit het schip",
+      "source": "Ciao tutti",
+      "license": "In Copyright",
+      "page_url": "https://ciaotutti.nl/reizen-door-italie/rome/gezichtsbedrog/",
+      "file_url": "https://ciaotutti.nl/wp-content/uploads/2024/02/sant-ignazio-koepel-rome-gezichtsbedrog-5.jpg"
+    },
+    "riley-1.png": {
+      "description": "Bridget Riley, Movement in Squares, 1961 — uitsnede; het bijschrift van het museum noemt een studie voor het werk",
+      "source": "Hammer Museum, Los Angeles",
+      "license": "In Copyright (© Bridget Riley)",
+      "page_url": "https://hammer.ucla.edu/exhibitions/2023/bridget-riley-drawings-artists-studio",
+      "file_url": "https://hammer.ucla.edu/sites/default/files/styles/hero_r_large/public/2022-11/BR_Movement-in-Squares_FR0178_Photo_PC_web-header.jpg?h=e2e956aa&itok=ru2KzFmf"
+    },
+    "riley-2.png": {
+      "description": "Bridget Riley, Fall, 1963",
+      "source": "Tate",
+      "license": "In Copyright",
+      "page_url": "https://www.tate.org.uk/art/artworks/riley-fall-t00616"
+    },
+    "riley-3.png": {
+      "description": "Bridget Riley, Hesitate, 1964",
+      "source": "Tate",
+      "license": "In Copyright",
+      "page_url": "https://www.tate.org.uk/art/artworks/riley-hesitate-t04132"
+    },
+    "rothko-1.png": {
+      "description": "Mark Rothko, Black in Deep Red, 1957",
+      "source": "The New Yorker",
+      "license": "In Copyright (© Kate Rothko Prizel & Christopher Rothko / ARS, New York)",
+      "page_url": "https://www.newyorker.com/magazine/2016/12/19/the-dark-final-years-of-mark-rothko",
+      "file_url": "https://media.newyorker.com/photos/59097c77c14b3c606c109661/master/w_2560,c_limit/161219_r29215.jpg"
+    },
+    "rothko-2.png": {
+      "description": "Mark Rothko, Red on Maroon, 1959",
+      "source": "Tate",
+      "license": "In Copyright",
+      "page_url": "https://www.tate.org.uk/art/artworks/rothko-red-on-maroon-t01165"
+    },
+    "rothko-3.png": {
+      "description": "Mark Rothko, No. 14, 1960 — zaalzicht",
+      "source": "Anna Manukyan (blog)",
+      "license": "In Copyright",
+      "page_url": "https://annamanukyan.com/blogs/art-blog/mark-rothko-the-depths-of-silence-and-light"
+    },
+    "skyspace-1.png": {
+      "description": "James Turrell, Skyspace, Tremenheere Sculpture Garden — het beeld staat niet op de bronpagina uit het hoofdstuk",
+      "source": "onbekend",
+      "license": "In Copyright"
+    },
+    "skyspace-2.png": {
+      "description": "James Turrell, Skyspace, Rocky Mountains",
+      "source": "Dezeen",
+      "license": "In Copyright",
+      "page_url": "https://www.dezeen.com/2022/07/01/james-turrell-skyspace-installation-rocky-mountains/"
+    },
+    "skyspace-3.png": {
+      "description": "James Turrell, Twilight Epiphany Skyspace, Houston",
+      "source": "Tripadvisor",
+      "license": "In Copyright",
+      "page_url": "https://www.tripadvisor.com/Attraction_Review-g56003-d3870345-Reviews-or20-James_Turrell_s_Twilight_Epiphany_Skyscape-Houston_Texas.html"
     }
   }
 }

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "images": {
+    "attitudes.png": {
+      "description": "When Attitudes Become Form, Kunsthalle Bern, 1969 — zaalzicht met werk van Mario Merz, Robert Morris, Barry Flanagan en Bruce Nauman",
+      "source": "Beaux Arts Magazine",
+      "license": "In Copyright",
+      "page_url": "https://www.beauxarts.com/grand-format/quand-les-attitudes-deviennent-formes-1969-et-lart-conceptuel-fait-scandale/",
+      "file_url": "https://media.beauxarts.com/uploads/2020/06/wabf_exhibition-view_4.jpg"
+    },
+    "cattelan-parody.png": {
+      "description": "Een banaan met tape in een keuken, parodie op Cattelans Comedian",
+      "source": "onbekend",
+      "license": "onbekend — citaatrecht"
+    },
+    "duchamp.png": {
+      "description": "Marcel Duchamp, Fountain, 1917 (replica) — museumopname; het beeld staat niet op de bronpagina uit het hoofdstuk (Tate)",
+      "source": "onbekend",
+      "license": "In Copyright"
+    },
+    "haacke.png": {
+      "description": "Hans Haacke, Shapolsky et al. Manhattan Real Estate Holdings, 1971",
+      "source": "Places Journal",
+      "license": "In Copyright",
+      "page_url": "https://placesjournal.org/article/hans-haacke-a-system-is-not-imagined/"
+    },
+    "hipster.png": {
+      "description": "Man met baard, zonnebril en sjaal — illustratie bij een artikel over hipsterstijl",
+      "source": "Real Men Real Style",
+      "license": "In Copyright",
+      "page_url": "https://www.realmenrealstyle.com/hipster-style/",
+      "file_url": "https://9f8e62d4.delivery.rocketcdn.me/wp-content/uploads/2023/09/man_with_amazing_beard.jpg"
+    },
+    "koons-rabbit.png": {
+      "description": "Jeff Koons met Rabbit, 1986",
+      "source": "The New York Times",
+      "license": "In Copyright",
+      "page_url": "https://www.nytimes.com/2019/05/17/arts/jeff-koons-auction-christies.html"
+    },
+    "normcore.png": {
+      "description": "Normcore — de cast van Friends in effen shirts en jeans",
+      "source": "That Chic Fashion Blog",
+      "license": "In Copyright",
+      "page_url": "https://thatchicfashionblog.wordpress.com/2014/08/18/normcore-is-anonymous-the-new-fashion-movement/",
+      "file_url": "https://thatchicfashionblog.wordpress.com/wp-content/uploads/2014/08/img_1574-0.jpg"
+    },
+    "rubens.png": {
+      "description": "Peter Paul Rubens, De geboorte van de Melkweg, 1636–1638 — Museo del Prado, Madrid",
+      "source": "The Arts Society",
+      "license": "Werk publiek domein (Rubens † 1640); de bron vermeldt © Photographic Archive, Museo Nacional del Prado",
+      "page_url": "https://theartssociety.org/arts-news-features/become-instant-expert-%E2%80%A6rubens-and-women-his-art",
+      "file_url": "https://theartssociety.org/sites/default/files/The%20Birth%20of%20the%20Milky%20Way.jpg"
+    },
+    "salon-1880.png": {
+      "description": "Édouard Dantan, Un coin du Salon en 1880 — ingelijste reproductie, productfoto",
+      "source": "Amazon",
+      "license": "Werk publiek domein (Dantan † 1897); status van de productfoto onbekend",
+      "page_url": "https://www.amazon.nl/-/en/Framed-Picture-Edouard-High-Quality-Handmade/dp/B017RF7BO8",
+      "file_url": "https://m.media-amazon.com/images/I/71n9vc4ulmL._AC_SL1200_.jpg"
+    },
+    "twiggy.png": {
+      "description": "Twiggy, het eerste Britse supermodel",
+      "source": "Country & Town House (via Wikimedia Commons, volgens de bron)",
+      "license": "Public domain",
+      "author": "KRLA Beat / Beat Publications, Inc.",
+      "page_url": "https://www.countryandtownhouse.com/style/fashion/twiggy-facts/",
+      "file_url": "https://www.countryandtownhouse.com/wp-content/uploads/2025/07/Twiggy-c-Wikimedia.jpg"
+    },
+    "warhol-dollar.png": {
+      "description": "Andy Warhol, Printed Dollar #6 — zeefdruk van één dollarbiljet",
+      "source": "Sotheby’s",
+      "license": "In Copyright",
+      "page_url": "https://www.sothebys.com/en/slideshows/12-interpretations-of-andy-warhol",
+      "file_url": "https://sothebys-com.brightspotcdn.com/0a/17/16588f7f4c99849d7f47f189398d/andy-warhol-printed-dollar-6-estimate-200-000-300-000.jpg"
+    },
+    "warhol-dollars.png": {
+      "description": "Dollarbiljetten, elk door Andy Warhol gesigneerd — veilinglot",
+      "source": "Invaluable (Aste Arcadia)",
+      "license": "In Copyright",
+      "page_url": "https://www.invaluable.com/auction-lot/andy-warhol-pitsburg-1928-new-york-1987-32-times--83-c-ed94bb3a68",
+      "file_url": "https://image.invaluable.com/housePhotos/AsteArcadia/98/772298/H20048-L373691615.jpg"
+    },
+    "white-cube.png": {
+      "description": "Lege witte tentoonstellingszaal met banken — de white cube",
+      "source": "Artsy",
+      "license": "In Copyright",
+      "page_url": "https://www.artsy.net/article/artsy-editorial-white-cube-dominate-art"
+    }
+  }
+}

@@ -16,15 +16,19 @@
 //   3. elke `figures:`- en `videos:`-key komt minstens één keer in de body voor;
 //   4. elke `fig:`/`video:`-verwijzing in de body heeft een key in de
 //      frontmatter;
-//   5. het header-beeld (`image:`) bestaat als bestand onder `public/`.
+//   5. het header-beeld (`image:`) bestaat als bestand onder `public/`;
+//   6. elk beeld onder `public/images/` dat het hoofdstuk gebruikt (`figures:`
+//      en `image:`) heeft een entry in de `sources.json` van zijn map (#71).
+//      De sleutel is het pad relatief aan die map. Een beeld waarvan de
+//      herkomst niet te vinden is, krijgt een entry met `source: "onbekend"`.
 //
 // En los van de hoofdstukken, altijd over álle bestanden:
-//   6. geen `:root` in `src/styles/themes/*.css`. Die bestanden zitten in de
+//   7. geen `:root` in `src/styles/themes/*.css`. Die bestanden zitten in de
 //      CSS-bundel van élke hoofdstukpagina (ThemeLayout, #120); een
 //      `:root`-blok geldt dus overal én verliest van tokens.css, dat met
 //      dezelfde selector later in de bundel staat. Elke regel hoort onder
 //      `html[data-theme="<id>"]`.
-//   7. geen beeld onder `public/images/` met een EXIF-oriëntatietag ≠ 1 (#70).
+//   8. geen beeld onder `public/images/` met een EXIF-oriëntatietag ≠ 1 (#70).
 //      De browser volgt die tag, maar elk gereedschap dat het beeld later
 //      verkleint of herschrijft zonder hem toe te passen, laat gedraaide
 //      pixels achter zonder tag. Zo zijn de beelden van #70 ontstaan: camera-
@@ -32,6 +36,9 @@
 //      hun EXIF ontdaan. Een beeld hoort met rechtopstaande pixels in de repo
 //      te staan. Wat deze controle níet ziet, is precies die eindtoestand:
 //      gedraaide pixels zonder tag. Dat vangt alleen het oog.
+//   9. elke entry in een `sources.json` onder `public/images/` wijst naar een
+//      bestand dat bestaat (#71). Omgekeerd eist het script niets van beelden
+//      die geen hoofdstuk gebruikt, zoals de deck-eigen beelden.
 //
 // Aanroep: `npm run check:chapters` (alle hoofdstukken) of
 // `npm run check:chapters -- belgisch-experiment` (één of meer thema's).
@@ -73,9 +80,6 @@ const AANVAARD = {
     { probleem: 'pianola: geen source: bij /images/instrumentontwikkeling/pianola-2.png', reden: 'herkomst nog uit te zoeken (#53)' },
     { probleem: 'pianola: geen source: bij /images/instrumentontwikkeling/pianola-3.png', reden: 'herkomst nog uit te zoeken (#53)' },
   ],
-  'onderwerpen-en-themas': [
-    { probleem: 'banksy: geen source: bij /images/onderwerpen-en-themas/banksy-removal.jpg', reden: 'herkomst nog uit te zoeken (#53)' },
-  ],
   'smaak-klasse-macht': [
     { probleem: 'cattelan: geen source: bij /images/smaak-klasse-macht/cattelan-parody.png', reden: 'herkomst nog uit te zoeken (#53)' },
   ],
@@ -104,6 +108,35 @@ function publicPathOf(src) {
   return join(publicDir, src.replace(/^\//, '').split('/').join('/'));
 }
 
+// ---- Beeldmanifesten (punt 6 en 9) ----
+// Eén `sources.json` per map direct onder `public/images/`. Een manifest dat
+// ontbreekt of niet te lezen is, telt als leeg; `error` zegt dan waarom.
+const manifests = new Map();
+
+function manifestOf(folder) {
+  if (!manifests.has(folder)) {
+    const file = join(imagesDir, folder, 'sources.json');
+    let entries = {};
+    let error = null;
+    if (existsSync(file)) {
+      try {
+        entries = JSON.parse(readFileSync(file, 'utf8')).images ?? {};
+      } catch (cause) {
+        error = `niet te lezen — ${cause.message}`;
+      }
+    }
+    manifests.set(folder, { entries, error });
+  }
+  return manifests.get(folder);
+}
+
+// Of een sitepad een manifest-entry heeft. Alleen beelden onder
+// `/images/<map>/` horen in een manifest; andere paden gaan vrijuit.
+function hasManifestEntry(src) {
+  const match = /^\/?images\/([^/]+)\/(.+)$/.exec(src);
+  return !match || Object.hasOwn(manifestOf(match[1]).entries, match[2]);
+}
+
 function referencesIn(body) {
   const figures = new Set();
   const videos = new Set();
@@ -127,7 +160,7 @@ function rootSelectorLinesIn(css) {
   return lines;
 }
 
-// ---- EXIF-oriëntatie (punt 7) ----
+// ---- EXIF-oriëntatie (punt 8) ----
 // Een eigen lezer in plaats van sharp: sharp zit alleen transitief in het
 // project (een optionele dependency van astro), en voor één tag uit de kop van
 // een bestand is dat geen afhankelijkheid waard. De lezer herkent het formaat
@@ -256,6 +289,7 @@ for (const themeId of themes) {
   const used = referencesIn(body);
 
   let imageCount = 0;
+  const usedImages = new Set(data.image ? [data.image] : []);
 
   for (const [key, group] of Object.entries(figures)) {
     for (const image of group?.images ?? []) {
@@ -265,6 +299,7 @@ for (const themeId of themes) {
         problems.push(`${key}: beeld zonder src:`);
         continue;
       }
+      usedImages.add(src);
       if (!existsSync(publicPathOf(src))) {
         problems.push(`${key}: bestand ontbreekt onder public/ — ${src}`);
       }
@@ -297,6 +332,12 @@ for (const themeId of themes) {
 
   if (data.image && !existsSync(publicPathOf(data.image))) {
     problems.push(`header-beeld ontbreekt onder public/ — ${data.image}`);
+  }
+
+  for (const src of usedImages) {
+    if (!hasManifestEntry(src)) {
+      problems.push(`geen entry in sources.json voor ${src}`);
+    }
   }
 
   const aanvaard = AANVAARD[themeId] ?? [];
@@ -339,7 +380,7 @@ for (const themeId of themes) {
   if (open.length > 0 || accepted.length > 0) console.log('');
 }
 
-// ---- Hoofdstukstylesheets (punt 6) ----
+// ---- Hoofdstukstylesheets (punt 7) ----
 // Altijd over alle bestanden, ook als er maar één hoofdstuk gevraagd is: een
 // `:root` in welk bestand ook raakt élke hoofdstukpagina.
 const stylesheets = existsSync(themeStylesDir)
@@ -362,7 +403,7 @@ for (const file of stylesheets) {
   }
 }
 
-// ---- Beeldoriëntatie (punt 7) ----
+// ---- Beeldoriëntatie (punt 8) ----
 // Altijd over alle beelden: de mappen onder public/images/ lopen niet één op
 // één gelijk met de hoofdstuk-id's.
 const images = existsSync(imagesDir) ? [...imagesUnder(imagesDir)] : [];
@@ -395,8 +436,41 @@ for (const problem of orientationProblems) {
   console.log(`    ${problem}`);
 }
 
+// ---- Manifest-entries zonder bestand (punt 9) ----
+// Altijd over alle manifesten, om dezelfde reden als de oriëntatie.
+const manifestProblems = [];
+let manifestCount = 0;
+
+for (const entry of existsSync(imagesDir) ? readdirSync(imagesDir, { withFileTypes: true }) : []) {
+  if (!entry.isDirectory() || !existsSync(join(imagesDir, entry.name, 'sources.json'))) continue;
+  manifestCount++;
+  const path = `public/images/${entry.name}/sources.json`;
+  const { entries, error } = manifestOf(entry.name);
+  if (error) manifestProblems.push(`${path}: ${error}`);
+  for (const key of Object.keys(entries)) {
+    if (!existsSync(join(imagesDir, entry.name, key))) {
+      manifestProblems.push(`${path}: entry zonder bestand — ${key}`);
+    }
+  }
+}
+
+const manifestsLabel = 'sources.json'.padEnd(28);
+console.log(
+  manifestProblems.length === 0
+    ? `${manifestsLabel}  ${manifestCount} manifest(en), elke entry heeft een bestand`
+    : `${manifestsLabel}  ${manifestProblems.length} probleem/problemen`
+);
+for (const problem of manifestProblems) {
+  console.log(`    ${problem}`);
+}
+
 console.log('');
-if (chaptersWithProblems === 0 && stylesheetProblems === 0 && orientationProblems.length === 0) {
+if (
+  chaptersWithProblems === 0 &&
+  stylesheetProblems === 0 &&
+  orientationProblems.length === 0 &&
+  manifestProblems.length === 0
+) {
   const aanvaardTotaal = Object.values(AANVAARD).flat().length;
   const geheel = `Alle ${themes.length} hoofdstuk(ken), ${stylesheets.length} stylesheet(s) en ${images.length} beeld(en) in orde`;
   console.log(
@@ -416,6 +490,9 @@ if (stylesheetProblems > 0) {
 }
 if (orientationProblems.length > 0) {
   summary.push(`${orientationProblems.length} beeld(en) met een EXIF-oriëntatie ≠ 1 onder public/images/`);
+}
+if (manifestProblems.length > 0) {
+  summary.push(`${manifestProblems.length} probleem/problemen in de manifesten onder public/images/`);
 }
 console.log(`${summary.join('; ')}.`);
 process.exit(1);

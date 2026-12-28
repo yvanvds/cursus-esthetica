@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "images": {
+    "cattelan-1.jpg": {
+      "description": "Maurizio Cattelan, Comedian, 2019",
+      "source": "ArtDependence",
+      "license": "In Copyright",
+      "page_url": "https://artdependence.com/articles/it-s-not-art-it-s-bananas/",
+      "file_url": "https://artdependence.com/media/vaogajqy/banana.jpeg"
+    },
+    "cattelan-2.jpg": {
+      "description": "David Datuna met de banaan van Cattelans Comedian, Art Basel Miami Beach, 2019 — het hoofdstuk noemt alleen de startpagina van Sky News",
+      "source": "onbekend",
+      "license": "In Copyright"
+    },
+    "header.jpg": {
+      "description": "Maurizio Cattelan, Comedian, 2019 — headerbeeld, uitsnede uit cattelan-1.jpg",
+      "source": "ArtDependence",
+      "license": "In Copyright",
+      "page_url": "https://artdependence.com/articles/it-s-not-art-it-s-bananas/",
+      "file_url": "https://artdependence.com/media/vaogajqy/banana.jpeg"
+    },
+    "last-supper.png": {
+      "description": "Leonardo da Vinci, Het Laatste Avondmaal, 1495–1498 — Santa Maria delle Grazie, Milaan",
+      "source": "onbekend",
+      "license": "Werk publiek domein (Leonardo † 1519); status van de reproductie onbekend"
+    },
+    "medieval_icon.png": {
+      "description": "Christus Pantocrator, icoon uit Svanetië, 13de eeuw",
+      "source": "American Association of Iconographers",
+      "license": "Icoon publiek domein (13de eeuw); status van de foto onbekend",
+      "page_url": "https://americanassociationoficonographers.com/tag/anglican-icons/",
+      "file_url": "https://americanassociationoficonographers.com/wp-content/uploads/2023/10/img_2864.jpg"
+    },
+    "monalisa.png": {
+      "description": "Leonardo da Vinci, Mona Lisa, 1503–1506 — Louvre, Parijs",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg"
+    },
+    "mondriaan.png": {
+      "description": "Piet Mondriaan, Compositie met groot rood vlak, geel, zwart, grijs en blauw, 1921 — Kunstmuseum Den Haag",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1921_-_Composition_en_rouge,_jaune,_bleu_et_noir.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Piet_Mondriaan%2C_1921_-_Composition_en_rouge%2C_jaune%2C_bleu_et_noir.jpg"
+    },
+    "picasso_guernica.jpg": {
+      "description": "Pablo Picasso, Guernica, 1937",
+      "source": "Museo Reina Sofía, Madrid",
+      "license": "In Copyright",
+      "page_url": "https://www.museoreinasofia.es/en/collections/artwork/guernica-0",
+      "file_url": "https://recursos.museoreinasofia.es/styles/large_landscape/public/Obra/DE00050_2.jpg.webp"
+    },
+    "pollock.png": {
+      "description": "Jackson Pollock, Convergence, 1952",
+      "source": "TheArtist.me",
+      "license": "In Copyright",
+      "page_url": "https://www.theartist.me/artwork/convergence/"
+    },
+    "school-of-athens.png": {
+      "description": "Rafaël, De school van Athene, 1509–1511 — Vaticaanse Musea",
+      "source": "Singulart",
+      "license": "Public domain (Rafaël † 1520)",
+      "page_url": "https://www.singulart.com/blog/en/2023/10/24/raphael-paintings/",
+      "file_url": "https://www.singulart.com/blog/wp-content/uploads/2023/09/The_School_of_Athens__by_Raffaello_Sanzio_da_Urbino-1024x795.jpg"
+    },
+    "van_gogh_starry_night.jpg": {
+      "description": "Vincent van Gogh, De sterrennacht, 1889 — Museum of Modern Art, New York",
+      "source": "Google Arts & Culture (Google Art Project)",
+      "license": "Public domain (Van Gogh † 1890)",
+      "page_url": "https://artsandculture.google.com/asset/the-starry-night/bgEuwDxel93-Pg"
+    },
+    "Vermeer_Girl_with_a_Pearl_Earring.jpg": {
+      "description": "Johannes Vermeer, Meisje met de parel, 1665 — Mauritshuis, Den Haag",
+      "source": "onbekend",
+      "license": "Werk publiek domein (Vermeer † 1675); status van de reproductie onbekend"
+    }
+  }
+}
