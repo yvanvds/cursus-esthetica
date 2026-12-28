@@ -59,6 +59,9 @@ skill verwijst hiernaar).
   uitsluitingsgrond: dit is een open-source educatieve cursus. (Vastgelegd
   okt 2026 bij #171, de foto's van Arts et Métiers van On the Luce; de
   skill zei tot dan "no reuse"-sites vermijden.)
+- **De licentie van de cursus dekt de beelden van derden niet.** CC BY-SA 4.0
+  geldt alleen voor de eigen inhoud; beelden en video's houden de rechten van
+  hun makers. Zie `README.md` § Licentie.
 - **Lange video's (20+ min) alleen als optioneel extraatje** in de
   leerlijn; trailers en korte fragmenten (met start/end) mogen gewoon.
   Geldt ook buiten de skill, bv. bij powerpoints.

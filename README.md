@@ -119,6 +119,37 @@ Zie [`slides/README.md`](slides/README.md) voor verdere details.
 Slidev-decks krijgen `--base /cursus-esthetica/slides/<id>/` mee in
 `slides/build-all.mjs`.
 
+## Licentie
+
+© 2026 yvan vander sanden. De repo heeft twee licenties, een voor de inhoud en
+een voor de code. Materiaal van derden valt daar niet onder.
+
+| Wat | Licentie |
+| :-- | :-- |
+| Eigen inhoud: cursustekst, slides, sprekersnotities, eigen schema's en downloads (`src/content/`, `slides/<theme-id>/*.md`, `public/downloads/`), ook eigen lesinhoud die in een component staat | [CC BY-SA 4.0](LICENSE-CONTENT) |
+| Code: componenten, layouts, stylesheets, scripts en configuratie (`src/` buiten `src/content/`, `slides/theme/`, `slides/*.mjs`, `scripts/`, configuratiebestanden) | [MIT](LICENSE) |
+| Beelden van derden, ook in de slides | Verschilt per beeld, **niet** CC BY-SA |
+| Ingesloten video's | Rechten bij de makers, **niet** CC BY-SA |
+| Fonts | SIL Open Font License 1.1, zie [`public/fonts/OFL.txt`](public/fonts/OFL.txt) |
+| Slidev-documentatie in `.claude/skills/slidev/references/` | [MIT](https://github.com/slidevjs/slidev/blob/main/LICENSE), van de makers van Slidev |
+
+Je mag de inhoud delen en bewerken, ook commercieel, als je de maker vermeldt,
+aangeeft wat je gewijzigd hebt en je bewerking onder dezelfde licentie deelt.
+Een naamsvermelding kan er zo uitzien:
+
+> Gebaseerd op [Cursus Esthetica](https://yvanvds.github.io/cursus-esthetica)
+> van yvan vander sanden, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl).
+> Ingekort en aangepast.
+
+### Beelden van derden
+
+Een deel van de beelden is publiek domein of heeft een vrije licentie. Andere
+zijn auteursrechtelijk beschermd en staan in de cursus op basis van het
+citaatrecht. Dat recht hangt af van de context en gaat niet automatisch over
+op wie de cursus hergebruikt. Ga dus zelf na of je een beeld mag gebruiken, of
+vervang het. De herkomst staat bij `source:` in de frontmatter van het hoofdstuk
+en voor de meeste hoofdstukken ook in `sources.json` in de beeldmap.
+
 ## Verder lezen
 
 - [`docs/BRIEFING.md`](docs/BRIEFING.md) — complete technische en design-spec
