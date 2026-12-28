@@ -149,6 +149,14 @@ const videos = (theme.data as any).videos ?? null;
     body:has(.theme-grid) .site-footer {
       margin-top: 0;
     }
+
+    /* Below the desktop layout the fixed #toc-toggle sits in the bottom right
+       corner: keep the last footer line clear of it at the end of the page */
+    @media (max-width: 1023px) {
+      body:has(.theme-grid) .site-footer {
+        padding-bottom: var(--space-xl);
+      }
+    }
   </style>
 
   <div class="theme-grid">

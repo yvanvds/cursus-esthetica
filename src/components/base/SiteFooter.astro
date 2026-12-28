@@ -6,6 +6,11 @@
     <p class="site-footer__copy">
       Cursus Esthetica — nieuwe manieren van kijken.
     </p>
+    <p class="site-footer__license">
+      Tekst en slides: © 2026 yvan vander sanden,
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.nl" rel="license">CC BY-SA 4.0</a>.
+      Beelden en video’s: rechten bij de makers.
+    </p>
   </div>
 </footer>
 
@@ -26,5 +31,26 @@
     font-size: var(--step--1);
     color: var(--color-text-whisper);
     letter-spacing: 0.05em;
+  }
+
+  /* `-muted`, not a quieter step: several chapter stylesheets redefine the
+     text tokens, and the quieter ones can drop below 4.5:1 there. */
+  .site-footer__license {
+    max-width: none;
+    margin-top: var(--space-xs);
+    font-family: var(--font-mono);
+    font-size: var(--step--1);
+    color: var(--color-text-muted);
+  }
+
+  .site-footer__license a {
+    color: inherit;
+    text-decoration: underline;
+    white-space: nowrap;
+    transition: color var(--transition-color);
+  }
+
+  .site-footer__license a:hover {
+    color: var(--color-text);
   }
 </style>
