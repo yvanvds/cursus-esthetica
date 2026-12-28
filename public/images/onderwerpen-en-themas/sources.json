@@ -58,12 +58,15 @@
       "downloaded": "2026-05-10T15:07:17Z"
     },
     "lege-zaal-barberini.jpg": {
-      "description": "Daniel Naber — lege tentoonstellingszaal, Museum Barberini Potsdam (2016); klikbeeld voor Wooclap",
+      "description": "Lege tentoonstellingszaal, Museum Barberini Potsdam (2016)",
       "source": "Wikimedia Commons",
-      "license": "CC BY 4.0 (Daniel Naber)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Daniel Naber",
       "page_url": "https://commons.wikimedia.org/wiki/File:Museum_Barberini_Innenraum_leer.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Museum_Barberini_Innenraum_leer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "downloaded": "2026-11-30T15:35:25Z"
+      "downloaded": "2026-11-30T15:35:25Z",
+      "note": "klikbeeld voor Wooclap"
     },
     "malevich-0-10.jpg": {
       "description": "Atelier Bulla — installatiefoto van de tentoonstelling 0,10 (Petrograd, december 1915), met het Zwart Vierkant in de bovenhoek",
@@ -100,10 +103,13 @@
     "rivera-controller-of-the-universe.jpg": {
       "description": "Diego Rivera — Man, Controller of the Universe (Palacio de Bellas Artes Mexico-Stad, 1934)",
       "source": "Wikimedia Commons",
-      "license": "Public domain",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "author": "Éclusette",
       "page_url": "https://commons.wikimedia.org/wiki/File:Mexico_-_Bellas_Artes_-_Fresque_Riviera_%C2%AB_Man_at_the_Crossroads_%C2%BB.JPG",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Mexico_-_Bellas_Artes_-_Fresque_Riviera_%C2%AB_Man_at_the_Crossroads_%C2%BB.JPG",
-      "downloaded": "2026-05-10T15:33:11Z"
+      "downloaded": "2026-05-10T15:33:11Z",
+      "note": "De CC-licentie geldt voor de foto. De muurschildering is van Rivera († 1957); Commons toont ze op basis van de Mexicaanse panoramavrijheid."
     },
     "rivera-crossroads-bloch.jpg": {
       "description": "Lucienne Bloch — foto van Diego Rivera, Man at the Crossroads (Rockefeller Center New York, 1933)",
@@ -146,11 +152,12 @@
       "downloaded": "2026-11-30T13:58:23Z"
     },
     "banksy-removal.jpg": {
-      "description": "Een man verwijdert Banksy’s muurschildering aan de Royal Courts of Justice, Londen, 10 september 2025 (foto Danny Halpin / PA via AP) — zelfde foto als bij Al Jazeera, in een iets andere uitsnede",
+      "description": "Een man verwijdert Banksy’s muurschildering aan de Royal Courts of Justice, Londen, 10 september 2025 (foto Danny Halpin / PA via AP)",
       "source": "Al Jazeera",
       "license": "In Copyright",
       "page_url": "https://www.aljazeera.com/news/2025/9/10/banksy-mural-of-uk-judge-hitting-protester-scrubbed-from-london-court-wall",
-      "file_url": "https://www.aljazeera.com/wp-content/uploads/2025/09/AP25253372286154-1757526291.jpg"
+      "file_url": "https://www.aljazeera.com/wp-content/uploads/2025/09/AP25253372286154-1757526291.jpg",
+      "note": "zelfde foto als bij Al Jazeera, in een iets andere uitsnede"
     }
   }
 }

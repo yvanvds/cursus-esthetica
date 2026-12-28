@@ -225,7 +225,7 @@
       "downloaded": "2026-05-20T14:32:35Z"
     },
     "tuymans-mwana-kitoko-3.jpg": {
-      "description": "Tuymans, Mwana Kitoko-serie, 2000 — zijaanzicht in de gallerij, foto Jason Schmidt",
+      "description": "Tuymans, Mwana Kitoko-serie, 2000 — zijaanzicht in de galerij, foto Jason Schmidt",
       "source": "directe URL",
       "license": "In Copyright",
       "page_url": "https://smak.be/en/exhibitions/mwana-kitoko-beautiful-white-man",
@@ -233,14 +233,16 @@
       "downloaded": "2026-05-20T14:32:41Z"
     },
     "charlier-vernissage-1.png": {
-      "description": "Bezoekers op een vernissage bij een groot geschilderd portret — in het hoofdstuk bij Jacques Charlier, Photographies de vernissage; het beeld staat niet op de bronpagina uit het hoofdstuk",
+      "description": "Bezoekers op een vernissage bij een groot geschilderd portret — in het hoofdstuk bij Jacques Charlier, Photographies de vernissage",
       "source": "onbekend",
-      "license": "In Copyright"
+      "license": "In Copyright",
+      "note": "het beeld staat niet op de bronpagina uit het hoofdstuk"
     },
     "charlier-vernissage-2.png": {
-      "description": "Bezoekers op een vernissage, met een fotograaf op een ladder — in het hoofdstuk bij Jacques Charlier, Photographies de vernissage; het beeld staat niet op de bronpagina uit het hoofdstuk",
+      "description": "Bezoekers op een vernissage, met een fotograaf op een ladder — in het hoofdstuk bij Jacques Charlier, Photographies de vernissage",
       "source": "onbekend",
-      "license": "In Copyright"
+      "license": "In Copyright",
+      "note": "het beeld staat niet op de bronpagina uit het hoofdstuk"
     },
     "charlier-vernissage-3.png": {
       "description": "Jacques Charlier, Photographies de vernissage — negen opnames uit de reeks",

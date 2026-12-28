@@ -13,29 +13,33 @@
       "description": "Olafur Eliasson, The Weather Project, Tate Modern, 2003",
       "source": "Wikimedia Commons",
       "license": "Public domain",
-      "page_url": "https://commons.wikimedia.org/wiki/Category:The_Weather_Project",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Waetherprojectpd.JPG",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Waetherprojectpd.JPG",
       "downloaded": "2026-05-10T10:18:38Z"
     },
     "flavin-1.png": {
       "description": "Dan Flavin, Untitled (In Honor of Leo at the 30th Anniversary of his Gallery), 1987",
+      "license": "In Copyright",
       "page_url": "https://www.lacma.org/art/exhibition/dan-flavin-retrospective"
     },
     "flavin-2.png": {
       "description": "Dan Flavin, Untitled, 1969. Installation view",
+      "license": "In Copyright",
       "page_url": "https://narmassociation.org/dan-flavin-works-from-the-dia-art-foundation-collection/"
     },
     "flavin-3.png": {
       "description": "Dan Flavin, monument 1 for V. Tatlin, 1964",
+      "license": "In Copyright",
       "page_url": "https://www.davidzwirner.com/artists/dan-flavin/survey"
     },
     "flavin-diagonal.jpg": {
-      "description": "Dan Flavin, the diagonal of May 25, 1963 (to Constantin Brancusi), 1963 — gele fluorescentiebuis, 244 cm op de diagonaal. Deck-eigen lesmateriaal: staat niet in figures: van het hoofdstuk.",
-      "source": "https://www.davidzwirner.com/artists/dan-flavin/survey",
-      "license": "Auteursrechtelijk beschermd — citaatrecht voor onderwijs (docs/REDACTIE.md)",
+      "description": "Dan Flavin, the diagonal of May 25, 1963 (to Constantin Brancusi), 1963 — gele fluorescentiebuis, 244 cm op de diagonaal",
+      "source": "David Zwirner",
+      "license": "In Copyright",
       "page_url": "https://www.davidzwirner.com/artists/dan-flavin/survey",
       "file_url": "https://cdn.sanity.io/images/juzvn5an/release-adp/eb6bd2885fe97f336f85cf169a685cafdfd7cbb2-1440x1920.jpg",
-      "downloaded": "2026-09-01T20:09:18Z"
+      "downloaded": "2026-09-01T20:09:18Z",
+      "note": "Deck-eigen lesmateriaal: staat niet in figures: van het hoofdstuk"
     },
     "hiroshige-1.jpg": {
       "description": "Utagawa Hiroshige, Plotse stortbui boven de Shin-Ōhashi-brug en Atake, 1857",
@@ -47,25 +51,31 @@
     },
     "hiroshige-2.png": {
       "description": "Ishiyakushi, 1842-3, Utagawa Hiroshige",
+      "license": "Werk publiek domein (Hiroshige † 1858); status van de reproductie onbekend",
       "page_url": "https://www.britishmuseumshoponline.org/ishiyakushi-utagawa-hiroshige.html"
     },
     "hiroshige-3.png": {
       "description": "Utagawa Hiroshige 歌川広重, Japanese Crane and Wave, Edo Period.",
+      "license": "Werk publiek domein (Hiroshige † 1858); status van de reproductie onbekend",
       "page_url": "https://risdmuseum.org/exhibitions-events/exhibitions/hiroshige"
     },
     "keulen-buiten.jpg": {
-      "description": "Het Richter-raam in de zuidgevel van de Dom van Keulen, van buiten gefotografeerd — het glas is dof en grijs zolang het licht van de andere kant komt. Foto Raimond Spekking, 26 september 2008. Deck-eigen lesmateriaal: staat niet in figures: van het hoofdstuk.",
-      "source": "https://commons.wikimedia.org/wiki/File:Richter-Fenster_von_aussen_-_Kolner_Dom.jpg",
-      "license": "CC BY-SA 4.0 — Raimond Spekking",
+      "description": "Het Richter-raam in de zuidgevel van de Dom van Keulen, van buiten gefotografeerd, 26 september 2008 — het glas is dof en grijs zolang het licht van de andere kant komt",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "© Raimond Spekking",
       "page_url": "https://commons.wikimedia.org/wiki/File:Richter-Fenster_von_aussen_-_Kolner_Dom.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Richter-Fenster_von_aussen_-_Kolner_Dom.jpg",
-      "downloaded": "2026-09-01T20:09:22Z"
+      "downloaded": "2026-09-01T20:09:22Z",
+      "note": "Deck-eigen lesmateriaal: staat niet in figures: van het hoofdstuk"
     },
     "michelangelo-1.png": {
       "description": "Michelangelo, Sistine Chapel",
-      "source": "Wikimedia Commons",
+      "source": "History.com",
       "license": "Public domain",
-      "page_url": "https://www.history.com/articles/7-things-you-may-not-know-about-the-sistine-chapel"
+      "page_url": "https://www.history.com/articles/7-things-you-may-not-know-about-the-sistine-chapel",
+      "note": "stond als \"Wikimedia Commons\" in het manifest, maar de bronpagina is die van History.com"
     },
     "rembrandt-1.jpg": {
       "description": "Rembrandt van Rijn, Zelfportret, 1660",
@@ -96,33 +106,41 @@
     "richter-1.jpg": {
       "description": "Gerhard Richter, Domfenster, Köln, 2007, lichtval en schaduwval op de vloer",
       "source": "Wikimedia Commons",
-      "license": "CC BY-SA",
-      "page_url": "https://commons.wikimedia.org/wiki/Category:Richter_Window_in_the_Cologne_Cathedral",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Geolina163",
+      "page_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_Richter_Fenster.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/K%C3%B6lner_Dom_Richter_Fenster.jpg",
       "downloaded": "2026-05-10T10:18:18Z"
     },
     "richter-2.jpg": {
       "description": "Gerhard Richter, Domfenster Köln, 2007 — het raam van buitenaf, in de gotische tracering",
       "source": "Wikimedia Commons",
-      "license": "CC BY-SA",
-      "page_url": "https://commons.wikimedia.org/wiki/Category:Richter_Window_in_the_Cologne_Cathedral",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Geolina163",
+      "page_url": "https://commons.wikimedia.org/wiki/File:WLM13_K_Richter_Fenster.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/WLM13_K_Richter_Fenster.jpg",
       "downloaded": "2026-05-10T10:18:20Z"
     },
     "richter-3.png": {
       "description": "Gerhard Richter, Domfenster Köln, frontaal, 2007, detail",
+      "license": "In Copyright",
       "page_url": "https://www.derix.com/portfolio-items/richterfenster-koelner-dom",
       "downloaded": "2026-05-10T10:18:20Z"
     },
     "richter-4.png": {
       "description": "Gerhard Richter, Domfenster Köln, 2007 — het raam frontaal, 11.263 vierkanten in 72 kleuren",
+      "license": "In Copyright",
       "page_url": "https://publicdelivery.org/gerhard-richter-cathedral/",
       "downloaded": "2026-05-10T10:18:20Z"
     },
     "sainte-chapelle-1.jpg": {
       "description": "Sainte-Chapelle, Parijs, interieur, ingewijd in 1248",
       "source": "Wikimedia Commons",
-      "license": "CC BY-SA",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "author": "Pedro Szekely",
       "page_url": "https://commons.wikimedia.org/wiki/File:Interior_of_Sainte-Chapelle,_Paris_28_April_2018.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Interior_of_Sainte-Chapelle%2C_Paris_28_April_2018.jpg",
       "downloaded": "2026-05-10T10:18:30Z"
@@ -130,18 +148,21 @@
     "sainte-chapelle-2.png": {
       "description": "Sainte-Chapelle, Parijs, buitenkant",
       "source": "cities to travel",
+      "license": "onbekend — citaatrecht",
       "page_url": "https://www.citiestotravel.com/en/visiting-sainte-chapelle-in-paris/"
     },
     "sainte-chapelle-3.png": {
       "description": "Sainte-Chapelle, Parijs, Roosvenster",
+      "license": "onbekend — citaatrecht",
       "page_url": "https://www.meisterdrucke.be/fijne-kunsten-afdruk/French-School/439925/Roosvenster-met-negentiende-eeuws-glas-naar-een-middeleeuws-ontwerp.html"
     },
     "background.png": {
-      "description": "Rembrandt van Rijn, Belshazzar’s feast, 1636 — sterk verdonkerde bewerking (zie rembrandt-2.png), achtergrond van het hoofdstuk",
+      "description": "Rembrandt van Rijn, Belshazzar’s feast, 1636 — sterk verdonkerde bewerking, achtergrond van het hoofdstuk",
       "source": "Wikimedia Commons",
       "license": "Public domain",
       "page_url": "https://commons.wikimedia.org/wiki/File:Belshazzar%E2%80%99s_feast,_by_Rembrandt.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Belshazzar%E2%80%99s_feast%2C_by_Rembrandt.jpg"
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Belshazzar%E2%80%99s_feast%2C_by_Rembrandt.jpg",
+      "note": "bewerking van rembrandt-2.png"
     }
   }
 }

@@ -14,9 +14,10 @@
       "license": "onbekend — citaatrecht"
     },
     "duchamp.png": {
-      "description": "Marcel Duchamp, Fountain, 1917 (replica) — museumopname; het beeld staat niet op de bronpagina uit het hoofdstuk (Tate)",
+      "description": "Marcel Duchamp, Fountain, 1917 (replica) — museumopname",
       "source": "onbekend",
-      "license": "In Copyright"
+      "license": "In Copyright",
+      "note": "het beeld staat niet op de bronpagina uit het hoofdstuk (Tate)"
     },
     "haacke.png": {
       "description": "Hans Haacke, Shapolsky et al. Manhattan Real Estate Holdings, 1971",

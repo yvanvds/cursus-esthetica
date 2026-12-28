@@ -84,6 +84,11 @@ For each beat that needs a visual or audio anchor, research and acquire the asse
 5. **Acquire the binary.** Gebruik de `image-downloader` MCP (`download_image`) om beelden op te halen; `curl` kan als fallback. Bestanden landen in `public/images/<theme-id>/`.
 6. **Filename convention.** Lowercase, hyphenated, identifier-N pattern: `cattelan-1.jpg`, `pozzo-2.png`, `riley-3.png`. The identifier is short — usually artist surname or work-shorthand — and the number disambiguates when multiple images of the same work or artist appear.
 7. **Capture the source URL** that points at the *page* the image came from (the Wikimedia Commons file page, the museum object page) — not the raw image URL. This goes into the frontmatter `source:` field.
+   **Vul daarnaast de entry in `sources.json` van de beeldmap aan.** De pagina `/beeldbronnen/` wordt daaruit opgebouwd:
+   - `license`: de licentie van de bestandspagina, met versienummer (`CC BY-SA 4.0`), niet "Fair use". Een beschermd beeld krijgt `In Copyright`, een onbekende status `onbekend — citaatrecht`.
+   - `author` en `license_url`: verplicht bij CC BY en CC BY-SA (`npm run check:chapters` weigert de entry anders). `author` is de maker van de *foto*, niet van het kunstwerk, in de vorm die de bron voorschrijft. Noemt de bron niemand, schrijf dan `onbekend` en meld het; vul niets aannemelijks in.
+   - `description`: wat een lezer ziet staan. Interne opmerkingen ("deck-eigen beeld", "ongebruikt") horen in `note`, dat de pagina niet toont.
+   - `source: "onbekend"` als de herkomst niet te vinden is.
 8. **Write the caption.** Format: `<Artist>, <Title>, <year>`. Year format follows existing usage: a single year (`1907`), a range (`1495 tot 1498`), or an approximation (`rond 1290`). Use `,` as separator. Captions are in Dutch.
 9. **Bronbeleid: citaatrecht als uitgangspunt.** Expliciete beslissing van de projecteigenaar (juli 2026): copyright is voor deze educatieve cursus geen selectiecriterium — citaatrecht dekt het gebruik. Beschermde persfoto's zijn toegestaan als ze sterker zijn dan het vrije aanbod. Bron altijd netjes in frontmatter `source:`. Ook een expliciete "no reuse"-notice sluit een beeld niet uit (eigenaar, oktober 2026, bij #171: open-source educatieve cursus); zie `docs/REDACTIE.md` § Media.
 #### Video research

@@ -20,7 +20,8 @@
     "cristofori-1.jpg": {
       "description": "Bartolomeo Cristofori — pianoforte (Metropolitan Museum of Art, 1720)",
       "source": "Met Museum",
-      "license": "CC0",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "page_url": "https://www.metmuseum.org/art/collection/search/501788",
       "file_url": "https://images.metmuseum.org/CRDImages/mi/original/DP300941.jpg",
       "downloaded": "2026-06-10T13:05:44Z"
@@ -44,7 +45,9 @@
     "fryingpan-1.jpg": {
       "description": "Rickenbacker — A-22 \"Frying Pan\", lapsteelgitaar (1934)",
       "source": "Wikimedia Commons",
-      "license": "CC BY-SA",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "author": "doryfour",
       "page_url": "https://commons.wikimedia.org/wiki/File:Rickenback_Frying_Pan_aluminum-cast_guitar_(1934).jpg",
       "file_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rickenback_Frying_Pan_aluminum-cast_guitar_(1934).jpg",
       "downloaded": "2026-06-10T13:05:30Z"
@@ -93,6 +96,8 @@
       "description": "Izabella — de witte Fender Stratocaster van Woodstock (MoPOP, Seattle)",
       "source": "Wikimedia Commons",
       "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "author": "Mark Tyra",
       "page_url": "https://commons.wikimedia.org/wiki/File:Jimi_hendrix_woodstock.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Jimi_hendrix_woodstock.jpg",
       "downloaded": "2026-06-10T13:05:39Z"
@@ -100,7 +105,8 @@
     "klavecimbel-1.jpg": {
       "description": "Jan Couchet — klavecimbel (Metropolitan Museum of Art, ca. 1650)",
       "source": "Met Museum",
-      "license": "CC0",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "page_url": "https://www.metmuseum.org/art/collection/search/503614",
       "file_url": "https://images.metmuseum.org/CRDImages/mi/original/DT684a.jpg",
       "downloaded": "2026-06-10T13:05:40Z"
@@ -116,7 +122,8 @@
     "luit-1.jpg": {
       "description": "Pietro Railich — luit (Metropolitan Museum of Art, 1669)",
       "source": "Met Museum",
-      "license": "CC0",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "page_url": "https://www.metmuseum.org/art/collection/search/505741",
       "file_url": "https://images.metmuseum.org/CRDImages/mi/original/DP168858.jpg",
       "downloaded": "2026-06-10T13:05:13Z"
@@ -124,7 +131,8 @@
     "luit-2.jpg": {
       "description": "Johannes Vermeer — Vrouw met luit (Metropolitan Museum of Art, ca. 1662-1663)",
       "source": "Met Museum",
-      "license": "CC0",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "page_url": "https://www.metmuseum.org/art/collection/search/437880",
       "file_url": "https://images.metmuseum.org/CRDImages/ep/original/DP354965.jpg",
       "downloaded": "2026-06-10T13:05:23Z"
@@ -133,6 +141,8 @@
       "description": "Vroege Moog modulaire synthesizer (National Music Centre, Calgary)",
       "source": "Wikimedia Commons",
       "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "author": "sf-dvs",
       "page_url": "https://commons.wikimedia.org/wiki/File:Early_Moog_(28443801887).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Early_Moog_%2828443801887%29.jpg",
       "downloaded": "2026-06-10T13:06:23Z"
@@ -140,7 +150,9 @@
     "nancarrow-1.jpg": {
       "description": "Conlon Nancarrow, persconferentie in Nederland (Anefo / Nationaal Archief, 1987)",
       "source": "Wikimedia Commons",
-      "license": "CC0",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Bart Molendijk / Anefo",
       "page_url": "https://commons.wikimedia.org/wiki/File:Persconferntie_van_Amerikaanse_componist_Conlon_Nancarrow_voorafgaand_aan_concer,_Bestanddeelnr_934-0175.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Persconferntie_van_Amerikaanse_componist_Conlon_Nancarrow_voorafgaand_aan_concer%2C_Bestanddeelnr_934-0175.jpg",
       "downloaded": "2026-06-10T13:06:08Z"
@@ -148,7 +160,9 @@
     "pianola-1.jpg": {
       "description": "Steinway-pianola (Bayernhof Museum, Pittsburgh)",
       "source": "Wikimedia Commons",
-      "license": "CC0",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Daderot",
       "page_url": "https://commons.wikimedia.org/wiki/File:Steinway_player_piano_-_Bayernhof_Museum_-_DSC06126.JPG",
       "file_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steinway_player_piano_-_Bayernhof_Museum_-_DSC06126.JPG",
       "downloaded": "2026-06-10T13:05:56Z"
@@ -165,6 +179,8 @@
       "description": "Sister Rosetta Tharpe — optreden in Helsinki (JOKA / Finnish Heritage Agency, 1964)",
       "source": "Wikimedia Commons",
       "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kalervo Manninen (JOKA, Finnish Heritage Agency)",
       "page_url": "https://commons.wikimedia.org/wiki/File:Sister_Rosetta_Tharpe_at_Helsinki_Jazz_Festival_1964_(JOKAOM14AiV_mkk03A-6).tif",
       "file_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sister_Rosetta_Tharpe_at_Helsinki_Jazz_Festival_1964_(JOKAOM14AiV_mkk03A-6).tif?width=2000",
       "downloaded": "2026-06-10T13:06:54Z"
@@ -180,7 +196,9 @@
     "thething-1.jpg": {
       "description": "Opengewerkte replica van het afgeluisterde Grootzegel (National Cryptologic Museum)",
       "source": "Wikimedia Commons",
-      "license": "CC BY-SA",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "author": "Austin Mills",
       "page_url": "https://commons.wikimedia.org/wiki/File:Bugged-great-seal-open.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Bugged-great-seal-open.jpg",
       "downloaded": "2026-06-10T13:06:20Z"
@@ -188,7 +206,9 @@
     "torres-1.jpg": {
       "description": "Antonio de Torres — gitaar, ex-Miquel Llobet (Museu de la Música, Barcelona)",
       "source": "Wikimedia Commons",
-      "license": "CC BY-SA",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "sguastevi",
       "page_url": "https://commons.wikimedia.org/wiki/File:Guitarra_d%27Antonio_de_Torres,_MDMB_626,_al_Museu_de_la_M%C3%BAsica_de_Barcelona.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Guitarra_d%27Antonio_de_Torres%2C_MDMB_626%2C_al_Museu_de_la_M%C3%BAsica_de_Barcelona.jpg",
       "downloaded": "2026-06-10T13:05:26Z"
@@ -196,25 +216,30 @@
     "vleugel-1.jpg": {
       "description": "Gietijzeren frame en snaren van een Steinway-concertvleugel",
       "source": "Wikimedia Commons",
-      "license": "CC0",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Kjethdubns",
       "page_url": "https://commons.wikimedia.org/wiki/File:Steinway_grand_piano_interior.JPG",
       "file_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steinway_grand_piano_interior.JPG",
       "downloaded": "2026-06-10T13:05:52Z"
     },
     "logos-1.png": {
-      "description": "De Logos-tetraëder, Bomastraat, Gent — gevel met driehoekig raam; het beeld staat niet op de bronpagina uit het hoofdstuk",
+      "description": "De Logos-tetraëder, Bomastraat, Gent — gevel met driehoekig raam",
       "source": "onbekend",
-      "license": "In Copyright"
+      "license": "In Copyright",
+      "note": "het beeld staat niet op de bronpagina uit het hoofdstuk"
     },
     "logos-2.png": {
-      "description": "Het robotorkest van Stichting Logos, Gent, opgesteld in de tetraëder; het beeld staat niet op de bronpagina uit het hoofdstuk",
+      "description": "Het robotorkest van Stichting Logos, Gent, opgesteld in de tetraëder",
       "source": "onbekend",
-      "license": "In Copyright"
+      "license": "In Copyright",
+      "note": "het beeld staat niet op de bronpagina uit het hoofdstuk"
     },
     "logos-3.png": {
-      "description": "Godfried-Willem Raes tussen zijn robots, Stichting Logos, Gent; het beeld staat niet op de bronpagina uit het hoofdstuk",
+      "description": "Godfried-Willem Raes tussen zijn robots, Stichting Logos, Gent",
       "source": "onbekend",
-      "license": "In Copyright"
+      "license": "In Copyright",
+      "note": "het beeld staat niet op de bronpagina uit het hoofdstuk"
     },
     "pianola-2.png": {
       "description": "Pianola met de papierrol achter een venster in de voorkant",
@@ -227,9 +252,10 @@
       "license": "onbekend — citaatrecht"
     },
     "theremin-1.png": {
-      "description": "Léon Theremin bespeelt zijn instrument; een andere foto dan theremin-1.jpg, waarnaar de bron uit het hoofdstuk verwijst",
+      "description": "Léon Theremin bespeelt zijn instrument",
       "source": "onbekend",
-      "license": "onbekend — citaatrecht"
+      "license": "onbekend — citaatrecht",
+      "note": "een andere foto dan theremin-1.jpg, waarnaar de bron uit het hoofdstuk verwijst"
     }
   }
 }

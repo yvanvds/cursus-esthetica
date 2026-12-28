@@ -39,6 +39,13 @@
 //   9. elke entry in een `sources.json` onder `public/images/` wijst naar een
 //      bestand dat bestaat (#71). Omgekeerd eist het script niets van beelden
 //      die geen hoofdstuk gebruikt, zoals de deck-eigen beelden.
+//  10. geen entry met "fair use" als licentie en Wikimedia Commons als bron
+//      (#205). Commons neemt alleen vrije beelden op, dus dat label is daar
+//      altijd fout: de echte licentie staat op de bestandspagina.
+//  11. elke entry met een CC BY- of CC BY-SA-licentie heeft een `author`, een
+//      `license_url` en een versienummer in `license` (#205). Die licenties
+//      vragen dat; `/beeldbronnen/` toont het. `author` is de maker van de
+//      foto. Noemt de bron er geen, dan is het `author: "onbekend"`.
 //
 // Aanroep: `npm run check:chapters` (alle hoofdstukken) of
 // `npm run check:chapters -- belgisch-experiment` (één of meer thema's).
@@ -108,7 +115,7 @@ function publicPathOf(src) {
   return join(publicDir, src.replace(/^\//, '').split('/').join('/'));
 }
 
-// ---- Beeldmanifesten (punt 6 en 9) ----
+// ---- Beeldmanifesten (punt 6, 9, 10 en 11) ----
 // Eén `sources.json` per map direct onder `public/images/`. Een manifest dat
 // ontbreekt of niet te lezen is, telt als leeg; `error` zegt dan waarom.
 const manifests = new Map();
@@ -135,6 +142,24 @@ function manifestOf(folder) {
 function hasManifestEntry(src) {
   const match = /^\/?images\/([^/]+)\/(.+)$/.exec(src);
   return !match || Object.hasOwn(manifestOf(match[1]).entries, match[2]);
+}
+
+// Wat er schort aan de licentiegegevens van een manifest-entry (punt 10 en 11).
+function licenseProblemsOf(entry) {
+  const problems = [];
+  const license = entry.license ?? '';
+  const origin = [entry.source, entry.page_url, entry.file_url].join(' ');
+  if (/fair use/i.test(license) && /wikimedia/i.test(origin)) {
+    problems.push('"fair use" bij een beeld van Wikimedia Commons — neem de licentie van de bestandspagina over (#205)');
+  }
+  if (/\bCC[ -]BY\b/i.test(license)) {
+    if (!entry.author?.trim()) problems.push(`${license} zonder author (#205)`);
+    if (!entry.license_url?.trim()) problems.push(`${license} zonder license_url (#205)`);
+    if (!/\bCC[ -]BY(-[A-Z]{2})* \d\.\d\b/i.test(license)) {
+      problems.push(`${license} zonder versienummer (#205)`);
+    }
+  }
+  return problems;
 }
 
 function referencesIn(body) {
@@ -436,7 +461,7 @@ for (const problem of orientationProblems) {
   console.log(`    ${problem}`);
 }
 
-// ---- Manifest-entries zonder bestand (punt 9) ----
+// ---- Manifest-entries: bestand en licentie (punt 9, 10 en 11) ----
 // Altijd over alle manifesten, om dezelfde reden als de oriëntatie.
 const manifestProblems = [];
 let manifestCount = 0;
@@ -447,9 +472,12 @@ for (const entry of existsSync(imagesDir) ? readdirSync(imagesDir, { withFileTyp
   const path = `public/images/${entry.name}/sources.json`;
   const { entries, error } = manifestOf(entry.name);
   if (error) manifestProblems.push(`${path}: ${error}`);
-  for (const key of Object.keys(entries)) {
+  for (const [key, image] of Object.entries(entries)) {
     if (!existsSync(join(imagesDir, entry.name, key))) {
       manifestProblems.push(`${path}: entry zonder bestand — ${key}`);
+    }
+    for (const problem of licenseProblemsOf(image)) {
+      manifestProblems.push(`${path}: ${key} — ${problem}`);
     }
   }
 }
@@ -457,7 +485,7 @@ for (const entry of existsSync(imagesDir) ? readdirSync(imagesDir, { withFileTyp
 const manifestsLabel = 'sources.json'.padEnd(28);
 console.log(
   manifestProblems.length === 0
-    ? `${manifestsLabel}  ${manifestCount} manifest(en), elke entry heeft een bestand`
+    ? `${manifestsLabel}  ${manifestCount} manifest(en), bestanden en licentiegegevens in orde`
     : `${manifestsLabel}  ${manifestProblems.length} probleem/problemen`
 );
 for (const problem of manifestProblems) {
