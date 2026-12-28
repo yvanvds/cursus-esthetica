@@ -211,7 +211,16 @@ tot ze groen zijn.
    - elke `figures:`- en `videos:`-key wordt minstens één keer in de body
      gebruikt, en elke `[tekst](fig:key)`/`[tekst](video:key)` in de body heeft
      een key in de frontmatter;
-   - elke figuurafbeelding heeft een `source:`.
+   - elke figuurafbeelding heeft een `source:`;
+   - elk gebruikt beeld (`figures:` en `image:`) heeft een entry in de
+     `sources.json` van zijn map (#71).
+
+   En altijd over alle bestanden, los van het gevraagde hoofdstuk:
+   - geen `:root` in `src/styles/themes/*.css` (#120);
+   - geen beeld met een EXIF-oriëntatie ≠ 1 (#70);
+   - elke entry in een `sources.json` wijst naar een bestaand bestand (#71);
+   - geen "fair use" bij een beeld van Wikimedia Commons, en elke CC BY- of
+     CC BY-SA-entry heeft `author`, `license_url` en een versienummer (#205).
 
    Eén hoofdstuk nakijken kan met `npm run check:chapters -- <theme-id>`. Dit
    werd tot #43 met de hand gedaan en is toen drie keer gemist — draai het

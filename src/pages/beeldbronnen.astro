@@ -1,0 +1,197 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { imageCreditsByTheme } from '../lib/image-credits';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const allModules = await getCollection('modules');
+const allThemes = await getCollection('themes');
+
+const moduleOrder = new Map(allModules.map(m => [m.id, m.data.order]));
+const orderOf = (moduleId: string) => moduleOrder.get(moduleId) ?? Number.MAX_SAFE_INTEGER;
+
+const credits = imageCreditsByTheme(allThemes.map(t => t.id));
+
+const chapters = [...allThemes]
+  .sort((a, b) => orderOf(a.data.module) - orderOf(b.data.module) || a.data.order - b.data.order)
+  .flatMap(theme => {
+    const images = credits.get(theme.id);
+    return images ? [{ id: theme.id, title: theme.data.title, images }] : [];
+  });
+---
+
+<BaseLayout
+  title="Beeldbronnen — Cursus Esthetica"
+  description="Maker, licentie en bron van de beelden in de cursus en de slides, per hoofdstuk."
+>
+  <header class="intro">
+    <h1 class="intro__title">Beeldbronnen</h1>
+    <p>
+      Hier staat per hoofdstuk waar de beelden in de tekst en de slides vandaan
+      komen. Elk beeld houdt zijn eigen rechten: de licentie van de cursus
+      geldt er niet voor.
+    </p>
+    <p>
+      De maker is wie de foto of de reproductie maakte, niet wie het
+      afgebeelde kunstwerk of gebouw maakte. Ook de licentie gaat over dat ene
+      beeld. Wat erop staat, kan daarnaast zelf beschermd zijn.
+    </p>
+    <p>
+      Beelden kunnen verkleind of bijgesneden zijn. Beschermde beelden staan
+      in de cursus op basis van het citaatrecht. Van sommige beelden is de
+      herkomst niet gevonden, en dat staat er dan bij.
+    </p>
+  </header>
+
+  <nav class="chapters" aria-label="Hoofdstukken op deze pagina">
+    <ul>
+      {chapters.map(chapter => (
+        <li><a href={`#${chapter.id}`}>{chapter.title}</a></li>
+      ))}
+    </ul>
+  </nav>
+
+  {chapters.map(chapter => (
+    <section class="chapter" id={chapter.id} aria-labelledby={`${chapter.id}-titel`}>
+      <h2 class="chapter__title" id={`${chapter.id}-titel`}>
+        <a href={`${base}/${chapter.id}/`}>{chapter.title}</a>
+      </h2>
+      <ul>
+        {chapter.images.map(image => (
+          <li class="credit">
+            <p class="credit__description">
+              {image.description}
+              {image.count > 1 && <span class="credit__count">({image.count} beelden)</span>}
+            </p>
+            <dl class="credit__facts">
+              {image.author && (
+                <div>
+                  <dt>Maker</dt>
+                  <dd>{image.author}</dd>
+                </div>
+              )}
+              <div>
+                <dt>Licentie</dt>
+                <dd>
+                  {image.license.url
+                    ? <a href={image.license.url} rel="external">{image.license.label}</a>
+                    : image.license.label}
+                </dd>
+              </div>
+              <div>
+                <dt>Bron</dt>
+                <dd>
+                  {image.source.url
+                    ? <a href={image.source.url} rel="external">{image.source.label}</a>
+                    : image.source.label}
+                </dd>
+              </div>
+            </dl>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</BaseLayout>
+
+<style>
+  .intro {
+    padding-block: var(--space-lg);
+  }
+
+  .intro__title {
+    font-size: var(--step-4);
+    font-style: italic;
+    margin-bottom: var(--space-md);
+  }
+
+  .intro p {
+    color: var(--color-text-muted);
+    line-height: 1.7;
+    margin-bottom: var(--space-sm);
+  }
+
+  .chapters {
+    border-block: 1px solid var(--color-border-subtle);
+    padding-block: var(--space-md);
+  }
+
+  .chapters ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: var(--space-xs) var(--space-md);
+  }
+
+  .chapters a {
+    color: var(--color-text-muted);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    transition: color var(--transition-color);
+  }
+
+  .chapters a:hover {
+    color: var(--color-accent);
+  }
+
+  .chapter {
+    padding-top: var(--space-xl);
+  }
+
+  .chapter__title {
+    font-size: var(--step-3);
+    margin-bottom: var(--space-sm);
+  }
+
+  .credit {
+    padding-block: var(--space-sm);
+    border-top: 1px solid var(--color-border-subtle);
+    /* Bron en maker zijn soms één lang woord: een domein, een doi. */
+    overflow-wrap: anywhere;
+  }
+
+  .credit__description {
+    max-width: 80ch;
+  }
+
+  .credit__count {
+    color: var(--color-text-dim);
+  }
+
+  /* Geen scheidingstekens tussen de gegevens, alleen ruimte: er kan er dus ook
+     geen blijven zweven als een veld ontbreekt of de regel breekt. */
+  .credit__facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--space-md);
+    margin-top: calc(var(--space-xs) / 2);
+    font-size: var(--step--1);
+    color: var(--color-text-muted);
+  }
+
+  .credit__facts div {
+    display: flex;
+    gap: var(--space-xs);
+    min-width: 0;
+  }
+
+  .credit__facts dt {
+    flex-shrink: 0;
+    font-family: var(--font-mono);
+    color: var(--color-text-dim);
+  }
+
+  .credit__facts dd {
+    min-width: 0;
+  }
+
+  .credit__facts a {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    transition: color var(--transition-color);
+  }
+
+  .credit__facts a:hover {
+    color: var(--color-accent);
+  }
+</style>

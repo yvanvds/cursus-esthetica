@@ -18,35 +18,41 @@
       "downloaded": "2026-09-07T13:35:40Z"
     },
     "borrell-ontsnapping.png": {
-      "description": "Pere Borrell del Caso, Escapando de la crítica (Ontsnappen aan de kritiek), 1874 — trompe-l'œil: een jongen klimt uit zijn eigen lijst. Deck-eigen lesbeeld voor de kaderslide over gezichtsbedrog in het perspectief-deck.",
-      "source": "Wikimedia Commons (foto: Elke Wetzig)",
-      "license": "Publiek domein (schilderij 1874); foto vrijgegeven onder CC BY-SA 4.0",
+      "description": "Pere Borrell del Caso, Escapando de la crítica (Ontsnappen aan de kritiek), 1874 — trompe-l'œil: een jongen klimt uit zijn eigen lijst",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "Elke Wetzig",
       "page_url": "https://commons.wikimedia.org/wiki/File:Flucht_vor_der_Kritik,_Pere_Borrell_del_Caso_-_9626.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Flucht_vor_der_Kritik%2C_Pere_Borrell_del_Caso_-_9626.jpg",
-      "downloaded": "2026-09-07T13:26:46Z"
+      "downloaded": "2026-09-07T13:26:46Z",
+      "note": "Deck-eigen lesbeeld voor de kaderslide over gezichtsbedrog in het perspectief-deck; Het schilderij (1874) is publiek domein, de foto heeft de CC-licentie; de Commons-API meldt alleen de status van het schilderij."
     },
     "braque-gitaar.png": {
-      "description": "Georges Braque, Femme à la guitare, 1913 — analytisch kubisme: de gitaar blijft als vorm herkenbaar in het midden terwijl figuur en ruimte in facetten uiteenvallen. Gekozen door de eigenaar boven de MoMA-alternatieven, die leesbaar maar minder sprekend zijn.",
-      "source": "Musée National d'Art Moderne, Centre Pompidou (reproductie via en.wikipedia; Pompidou geeft zelf geen beeld vrij)",
-      "license": "Auteursrechtelijk beschermd (Braque † 1963, ADAGP). Gebruikt onder citaatrecht conform docs/REDACTIE.md; geen vrije licentie.",
+      "description": "Georges Braque, Femme à la guitare, 1913 — analytisch kubisme: de gitaar blijft als vorm herkenbaar in het midden terwijl figuur en ruimte in facetten uiteenvallen.",
+      "source": "Musée National d'Art Moderne, Centre Pompidou (reproductie via Wikipedia)",
+      "license": "In Copyright (Braque † 1963, ADAGP)",
       "page_url": "https://en.wikipedia.org/wiki/File:Georges_Braque,_1913,_Femme_%C3%A0_la_guitare_(Woman_with_Guitar),_oil_and_charcoal_on_canvas,_130_%C3%97_73_cm,_Mus%C3%A9e_National_d%27Art_Moderne,_Centre_Pompidou.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/en/6/66/Georges_Braque%2C_1913%2C_Femme_%C3%A0_la_guitare_%28Woman_with_Guitar%29%2C_oil_and_charcoal_on_canvas%2C_130_%C3%97_73_cm%2C_Mus%C3%A9e_National_d%27Art_Moderne%2C_Centre_Pompidou.jpg",
-      "downloaded": "2026-09-07T13:40:08Z"
+      "downloaded": "2026-09-07T13:40:08Z",
+      "note": "Gekozen door de eigenaar boven de MoMA-alternatieven, die leesbaar maar minder sprekend zijn. Gebruikt onder citaatrecht conform docs/REDACTIE.md; geen vrije licentie. Pompidou geeft zelf geen beeld vrij."
     },
     "duchamp-trap.png": {
       "description": "Marcel Duchamp, Nude Descending a Staircase (No. 2), 1912 — niet alleen meerdere standpunten maar meerdere momenten tegelijk: dezelfde figuur in opeenvolgende posities over de trap.",
       "source": "Philadelphia Museum of Art, The Louise and Walter Arensberg Collection, 1950-134-59",
-      "license": "Auteursrechtelijk beschermd (Duchamp † 1968, ADAGP/ARS). PMA deelt de afbeelding voor educatief gebruik; hier onder citaatrecht conform docs/REDACTIE.md.",
+      "license": "In Copyright (Duchamp † 1968, ADAGP/ARS)",
       "page_url": "https://www.philamuseum.org/collection/object/51449",
       "file_url": "https://iiif.micr.io/CjRvz/full/max/0/default.jpg",
-      "downloaded": "2026-09-07T13:40:16Z"
+      "downloaded": "2026-09-07T13:40:16Z",
+      "note": "PMA deelt de afbeelding voor educatief gebruik; hier onder citaatrecht conform docs/REDACTIE.md."
     },
     "demoiselles.png": {
       "description": "Pablo Picasso, Les Demoiselles d’Avignon, 1907 — Museum of Modern Art, New York",
       "source": "Wikipedia (en)",
-      "license": "In Copyright (Picasso † 1973); en.wikipedia markeert het bestand als PD-US",
+      "license": "In Copyright (Picasso † 1973); volgens Wikipedia publiek domein in de VS",
       "page_url": "https://en.wikipedia.org/wiki/File:Les_Demoiselles_d%27Avignon.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/en/4/4c/Les_Demoiselles_d%27Avignon.jpg"
+      "file_url": "https://upload.wikimedia.org/wikipedia/en/4/4c/Les_Demoiselles_d%27Avignon.jpg",
+      "note": "en.wikipedia markeert het bestand als PD-US"
     },
     "herpen-1.png": {
       "description": "Iris van Herpen met een model op de catwalk",
@@ -68,10 +74,11 @@
       "page_url": "https://www.irisvanherpen.com/"
     },
     "image.png": {
-      "description": "Hans Haacke, Shapolsky et al. Manhattan Real Estate Holdings, 1971 — identiek aan smaak-klasse-macht/haacke.png; ongebruikt",
+      "description": "Hans Haacke, Shapolsky et al. Manhattan Real Estate Holdings, 1971",
       "source": "Places Journal",
       "license": "In Copyright",
-      "page_url": "https://placesjournal.org/article/hans-haacke-a-system-is-not-imagined/"
+      "page_url": "https://placesjournal.org/article/hans-haacke-a-system-is-not-imagined/",
+      "note": "identiek aan smaak-klasse-macht/haacke.png; ongebruikt"
     },
     "klint-1.png": {
       "description": "Hilma af Klint – The Ten Largest, Moderna Museet, Stockholm, 2022 — zaalzicht (foto Åsa Lundén / Moderna Museet)",
@@ -161,9 +168,10 @@
       "page_url": "https://annamanukyan.com/blogs/art-blog/mark-rothko-the-depths-of-silence-and-light"
     },
     "skyspace-1.png": {
-      "description": "James Turrell, Skyspace, Tremenheere Sculpture Garden — het beeld staat niet op de bronpagina uit het hoofdstuk",
+      "description": "James Turrell, Skyspace, Tremenheere Sculpture Garden",
       "source": "onbekend",
-      "license": "In Copyright"
+      "license": "In Copyright",
+      "note": "het beeld staat niet op de bronpagina uit het hoofdstuk"
     },
     "skyspace-2.png": {
       "description": "James Turrell, Skyspace, Rocky Mountains",

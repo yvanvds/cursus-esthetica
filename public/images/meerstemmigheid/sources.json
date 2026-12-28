@@ -91,16 +91,21 @@
     },
     "magnus-liber-1.jpg": {
       "description": "Folio uit het Magnus Liber Organi, 13de eeuw",
-      "source": "Wikimedia Commons",
-      "license": "Public domain",
+      "source": "Wikimedia Commons, naar Centennial Library, Cedarville University",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "onbekend",
       "page_url": "https://commons.wikimedia.org/wiki/File:Magnus_Liber_Organi.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Magnus_Liber_Organi.jpg",
-      "downloaded": "2026-05-11T16:53:57Z"
+      "downloaded": "2026-05-11T16:53:57Z",
+      "note": "Commons noemt geen fotograaf (\"anonymous\"); 13de-eeuws handschrift, de uploader koos CC BY-SA 4.0 voor de reproductie."
     },
     "notre-dame-1.jpg": {
       "description": "Interieur van Notre-Dame de Paris, vóór de brand van 2019",
       "source": "Wikimedia Commons",
-      "license": "Public domain",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "author": "Jorge Láscar",
       "page_url": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_-_Nave_HDR.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Notre-Dame_de_Paris_-_Nave_HDR.jpg",
       "downloaded": "2026-05-11T16:34:29Z"
@@ -124,7 +129,8 @@
     "pythagoras-1.png": {
       "description": "Pythagoras en de smeden — handschriftillustratie bij Boethius' De musica",
       "source": "Wikimedia Commons",
-      "license": "Public domain",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "page_url": "https://commons.wikimedia.org/wiki/File:Pythagoras.In.Der.Schmiede.De.musica.png",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Pythagoras.In.Der.Schmiede.De.musica.png",
       "downloaded": "2026-05-11T16:34:31Z"

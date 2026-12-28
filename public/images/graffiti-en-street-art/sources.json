@@ -5,6 +5,8 @@
       "description": "5Pointz, Long Island City, New York — gevels vol pieces, vóór de witwas van 2013 (foto Aaron Harewood, 2008)",
       "source": "Wikimedia Commons",
       "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "author": "Aaron Harewood",
       "page_url": "https://commons.wikimedia.org/wiki/File:5pointz_graffiti.jpg",
       "file_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5pointz_graffiti.jpg",
       "downloaded": "2026-07-27T10:41:16Z"
@@ -13,6 +15,8 @@
       "description": "5Pointz, Long Island City, New York, 20 januari 2013 (foto Ezmosis)",
       "source": "Wikimedia Commons",
       "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Ezmosis",
       "page_url": "https://commons.wikimedia.org/wiki/File:View_of_5_Pointz,_January_20,_2013.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/View_of_5_Pointz%2C_January_20%2C_2013.jpg",
       "downloaded": "2026-09-21T12:51:22Z"
@@ -37,6 +41,8 @@
       "description": "Pixação op de gevel van een leegstaand hoogbouwpand, São Paulo — elke verdieping getagd (foto Panoptico)",
       "source": "Wikimedia Commons",
       "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "author": "Panoptico",
       "page_url": "https://commons.wikimedia.org/wiki/File:Saopaulo_pixacao002.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Saopaulo_pixacao002.jpg",
       "downloaded": "2026-07-27T10:42:46Z"
@@ -45,6 +51,8 @@
       "description": "Pixação — de karakteristieke hoekige lettervormen van dichtbij, Centro, São Paulo (foto Marco Gomes)",
       "source": "Wikimedia Commons",
       "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "author": "Marco Gomes",
       "page_url": "https://commons.wikimedia.org/wiki/File:Pixa%C3%A7%C3%A3o_(3228399292).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Pixa%C3%A7%C3%A3o_%283228399292%29.jpg",
       "downloaded": "2026-07-27T10:42:51Z"
@@ -69,6 +77,8 @@
       "description": "Tag in wit op een muur in het centrum van München, oktober 2023 (foto Pittigrilli)",
       "source": "Wikimedia Commons",
       "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "Pittigrilli",
       "page_url": "https://commons.wikimedia.org/wiki/File:Tag_(graffiti)_in_white_on_wall_in_the_center_of_Munich,_Germany,_October_2023.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Tag_%28graffiti%29_in_white_on_wall_in_the_center_of_Munich%2C_Germany%2C_October_2023.jpg",
       "downloaded": "2026-09-21T12:50:49Z"
@@ -93,57 +103,65 @@
       "description": "Throw-up in Montreal, 2016 (foto Coastal Elite, Flickr)",
       "source": "Wikimedia Commons",
       "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "author": "Coastal Elite",
       "page_url": "https://commons.wikimedia.org/wiki/File:Montreal_Throw_Up_(31463501360).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Montreal_Throw_Up_%2831463501360%29.jpg",
       "downloaded": "2026-09-21T12:50:57Z"
     },
     "smole-1.jpg": {
-      "description": "SMOLE, vier cartoon-kippen over de flank van een TER-rijtuig, Zuid-Frankrijk, ca. 2001 (\"Captain Chicken C4\") — fotograaf onbekend, geplaatst in het ekosystem.org-archief op 28 december 2001; deck-eigen beeld, niet in de figures van het hoofdstuk",
+      "description": "SMOLE, vier cartoon-kippen over de flank van een TER-rijtuig, Zuid-Frankrijk, ca. 2001 (\"Captain Chicken C4\") — fotograaf onbekend, geplaatst in het ekosystem.org-archief op 28 december 2001",
       "source": "ekosystem.org",
       "license": "In Copyright — citaatrecht",
       "page_url": "https://www.ekosystem.org/photo/936887",
       "file_url": "https://www.ekosystem.org/0_Images_v2/7/xl/936887.jpg",
-      "downloaded": "2026-09-21T16:26:08Z"
+      "downloaded": "2026-09-21T16:26:08Z",
+      "note": "deck-eigen beeld, niet in de figures van het hoofdstuk"
     },
     "cornbread-lives.jpg": {
-      "description": "\"Cornbread Lives\" op de flank van Burma de olifant, Philadelphia Zoo — postkaart naar de foto uit 1971, niet het origineel; deck-eigen beeld (#114), niet in de figures van het hoofdstuk",
+      "description": "\"Cornbread Lives\" op de flank van Burma de olifant, Philadelphia Zoo — postkaart naar de foto uit 1971, niet het origineel",
       "source": "Artsy",
       "license": "In Copyright — citaatrecht",
       "page_url": "https://www.artsy.net/artwork/cornbread-burma-the-indian-elephant-at-americas-first-zoo-postcard",
       "file_url": "",
-      "downloaded": "2026-09-21T19:03:56Z"
+      "downloaded": "2026-09-21T19:03:56Z",
+      "note": "deck-eigen beeld (#114), niet in de figures van het hoofdstuk"
     },
     "muur-2.jpg": {
-      "description": "Gevel met brandtrap, dichtgeschreven tot op de hoogste verdieping — Dreamstime-stockfoto, preview met watermerk; deck-eigen beeld (#114) voor de plek-is-tekst-vraag",
+      "description": "Gevel met brandtrap, dichtgeschreven tot op de hoogste verdieping — Dreamstime-stockfoto, preview met watermerk",
       "source": "Dreamstime",
-      "license": "stockfoto-preview met watermerk, bewust gebruikt (#114)",
+      "license": "In Copyright",
       "page_url": "",
       "file_url": "",
-      "downloaded": "2026-09-21T19:03:56Z"
+      "downloaded": "2026-09-21T19:03:56Z",
+      "note": "stockfoto-preview met watermerk, bewust gebruikt; deck-eigen beeld voor de plek-is-tekst-vraag (#114)"
     },
     "smole-2.jpg": {
-      "description": "SMOLE, piece op een muur — de letters van de naam met kippenkammen, ogen en snavels; plaats en jaar onbekend; deck-eigen beeld (#114)",
+      "description": "SMOLE, piece op een muur — de letters van de naam met kippenkammen, ogen en snavels; plaats en jaar onbekend",
       "source": "onbekend — overgenomen uit eerder lesmateriaal",
       "license": "onbekend — citaatrecht",
       "page_url": "",
       "file_url": "",
-      "downloaded": "2026-09-21T19:03:56Z"
+      "downloaded": "2026-09-21T19:03:56Z",
+      "note": "deck-eigen beeld (#114)"
     },
     "smole-3.jpg": {
-      "description": "SMOLE, piece langs het spoor met een vogelfiguur links van de naam; plaats en jaar onbekend; deck-eigen beeld (#114)",
+      "description": "SMOLE, piece langs het spoor met een vogelfiguur links van de naam; plaats en jaar onbekend",
       "source": "onbekend — overgenomen uit eerder lesmateriaal",
       "license": "onbekend — citaatrecht",
       "page_url": "",
       "file_url": "",
-      "downloaded": "2026-09-21T19:03:56Z"
+      "downloaded": "2026-09-21T19:03:56Z",
+      "note": "deck-eigen beeld (#114)"
     },
     "traincar-2.jpg": {
-      "description": "SMOLE, paarse piece met krokodil op een getagd treinrijtuig, Frankrijk (\"smole train france crocodile\") — fotograaf onbekend, ekosystem.org-archief; het bestand komt uit eerder lesmateriaal en werd bij #109 als dezelfde foto herkend (#112)",
+      "description": "SMOLE, paarse piece met krokodil op een getagd treinrijtuig, Frankrijk (\"smole train france crocodile\") — fotograaf onbekend, ekosystem.org-archief",
       "source": "ekosystem.org",
       "license": "In Copyright — citaatrecht",
       "page_url": "https://www.ekosystem.org/photo/936890",
       "file_url": "https://www.ekosystem.org/0_Images_v2/0/xl/936890.jpg",
-      "downloaded": "2026-08-31T17:48:33Z"
+      "downloaded": "2026-08-31T17:48:33Z",
+      "note": "het bestand komt uit eerder lesmateriaal en werd bij #109 als dezelfde foto herkend (#112)"
     },
     "header.jpg": {
       "description": "Tags in verschillende handschriften op baksteen en een rolluik, plaats en jaar onbekend — headerbeeld",

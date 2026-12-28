@@ -1,4 +1,5 @@
 ---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <footer class="site-footer">
@@ -9,7 +10,8 @@
     <p class="site-footer__license">
       Tekst en slides: © 2026 yvan vander sanden,
       <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.nl" rel="license">CC BY-SA 4.0</a>.
-      Beelden en video’s: rechten bij de makers.
+      Beelden en video’s: rechten bij de makers, zie
+      <a href={`${base}/beeldbronnen/`}>Beeldbronnen</a>.
     </p>
   </div>
 </footer>

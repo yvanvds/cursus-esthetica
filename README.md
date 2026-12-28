@@ -147,8 +147,11 @@ Een deel van de beelden is publiek domein of heeft een vrije licentie. Andere
 zijn auteursrechtelijk beschermd en staan in de cursus op basis van het
 citaatrecht. Dat recht hangt af van de context en gaat niet automatisch over
 op wie de cursus hergebruikt. Ga dus zelf na of je een beeld mag gebruiken, of
-vervang het. De herkomst staat bij `source:` in de frontmatter van het hoofdstuk
-en voor de meeste hoofdstukken ook in `sources.json` in de beeldmap.
+vervang het.
+
+Maker, licentie en bron van elk gebruikt beeld staan per hoofdstuk op
+[Beeldbronnen](https://yvanvds.github.io/cursus-esthetica/beeldbronnen/). Die
+pagina wordt bij de build gemaakt uit `public/images/<map>/sources.json`.
 
 ## Verder lezen
 

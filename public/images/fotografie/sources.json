@@ -20,7 +20,9 @@
     "daguerre-3.jpg": {
       "description": "Daguerreotypiecamera uit 1839, bewaard in Barcelona",
       "source": "Wikimedia Commons",
-      "license": "Public domain",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "Carlos Teixidor Cadenas",
       "page_url": "https://commons.wikimedia.org/wiki/File:C%C3%A1mara_para_obtener_vistas_al_daguerrotipo,_original_del_a%C3%B1o_1839,_conservada_en_Barcelona,_Espa%C3%B1a,_Spain.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/C%C3%A1mara_para_obtener_vistas_al_daguerrotipo%2C_original_del_a%C3%B1o_1839%2C_conservada_en_Barcelona%2C_Espa%C3%B1a%2C_Spain.jpg",
       "downloaded": "2026-08-31T18:02:32Z"
@@ -28,7 +30,9 @@
     "daumier-1.jpg": {
       "description": "Honoré Daumier — Nadar élevant la Photographie à la hauteur de l'Art (1862), National Gallery of Art",
       "source": "Wikimedia Commons (NGA)",
-      "license": "Public domain",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Adam Cuerden (restauratie)",
       "page_url": "https://commons.wikimedia.org/wiki/File:Honor%C3%A9_Daumier,_Nadar_%C3%A9levant_la_Photographie_%C3%A0_la_hauteur_de_l%27Art,_1862,_NGA_42966.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Honor%C3%A9_Daumier%2C_Nadar_%C3%A9levant_la_Photographie_%C3%A0_la_hauteur_de_l%27Art%2C_1862%2C_NGA_42966.jpg",
       "downloaded": "2026-08-31T18:02:24Z"

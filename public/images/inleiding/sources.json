@@ -9,16 +9,18 @@
       "file_url": "https://artdependence.com/media/vaogajqy/banana.jpeg"
     },
     "cattelan-2.jpg": {
-      "description": "David Datuna met de banaan van Cattelans Comedian, Art Basel Miami Beach, 2019 — het hoofdstuk noemt alleen de startpagina van Sky News",
+      "description": "David Datuna met de banaan van Cattelans Comedian, Art Basel Miami Beach, 2019",
       "source": "onbekend",
-      "license": "In Copyright"
+      "license": "In Copyright",
+      "note": "het hoofdstuk noemt alleen de startpagina van Sky News"
     },
     "header.jpg": {
-      "description": "Maurizio Cattelan, Comedian, 2019 — headerbeeld, uitsnede uit cattelan-1.jpg",
+      "description": "Maurizio Cattelan, Comedian, 2019 — headerbeeld, uitsnede",
       "source": "ArtDependence",
       "license": "In Copyright",
       "page_url": "https://artdependence.com/articles/it-s-not-art-it-s-bananas/",
-      "file_url": "https://artdependence.com/media/vaogajqy/banana.jpeg"
+      "file_url": "https://artdependence.com/media/vaogajqy/banana.jpeg",
+      "note": "uitsnede uit cattelan-1.jpg"
     },
     "last-supper.png": {
       "description": "Leonardo da Vinci, Het Laatste Avondmaal, 1495–1498 — Santa Maria delle Grazie, Milaan",
